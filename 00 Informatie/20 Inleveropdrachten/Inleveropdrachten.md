@@ -3,7 +3,7 @@
 
 Tijdens de laptopcolleges werken we aan verschillende opdrachten. Hieronder vind je een overzicht van wanneer de modules moeten worden ingeleverd. <br>
 
-De inleveropdrachten tellen voor 80% mee voor je eindcijfer.<br>
+De inleveropdrachten tellen voor 50% mee voor je eindcijfer.<br>
 Je moet een gemiddelde van een 5.5 halen voor de inlevertoetsen om het vak te halen. <br>
 
 
@@ -16,15 +16,15 @@ Je moet een gemiddelde van een 5.5 halen voor de inlevertoetsen om het vak te ha
 
 **Inleveren laptopcollege opdrachten**<br>
 Voor het inleveren van de opgaves maak je gebruik van templates die je vindt bij de instructies van de opgaves. Hier kun je alle resultaten en code invullen. Het werk kun je vervolgens op [ANS](https://ans.app) inleveren. 
-**Let hierbij even op**, je moet steeds een ingevuld template **als pdf inleveren** en de code van alle opdrachten van de module. [Hier vind je een instructie voor het uploaden](https://das.proglab.nl/course/00%20Informatie/20%20Inleveropdrachten/ANSInstructie.pdf) . 
+**Let hierbij even op**, je moet steeds een ingevuld template **als pdf inleveren** en de code van alle opdrachten van de module. [Hier vind je een instructie voor het uploaden in ANS](https://das.proglab.nl/course/00%20Informatie/20%20Inleveropdrachten/ANSInstructie.pdf) . 
 
 
-**De deadlines van de inleveropdrachten voor DAS 23/24:**
+**De deadlines van de inleveropdrachten voor DAS 26/27:**
 
 |     | Module 1 | Module 2 | Module 3 | Module 4 |
 |------|-------|--------|--------|--------|
-| Werkcolleges | LC 1, LC 2 | LC 3, LC 4 | LC 5, LC 6 | LC 7 | 
-| Deadlines | vr 12 jan 18:00 | vr 19 jan 18:00 | vr 26 jan 18:00 | vr 2 feb 18:00 |
+| Werkcolleges | LC 1, LC 2 | LC 3, LC 4 | LC 5 | LC 6 | 
+| Deadlines | vr 8 jan 17:30 | vr 15 jan 17:30 | vr 22 jan 17:30 | ma 25 jan 17:30 |
 | Gewicht| 1 | 1 | 1 | 1 |
 
 
