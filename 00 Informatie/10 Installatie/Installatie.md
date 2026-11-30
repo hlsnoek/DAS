@@ -4,17 +4,17 @@
 1. Ordered TOC
 {:toc}
 
-In dit vak gaan we met Python werken. We werken met scripts en macro's. 
+In dit vak gaan we met Python werken. 
 
 Hieronder staan instructies om de Python-omgeving die je voor dit vak nodig hebt te installeren. 
 Hierbij hoort ook een testbestand om te kijken of alle pakketten goed zijn geïnstalleerd. 
 
 ## Installeer uv
-Als je het vak Inleiding Programmeren hebt gevolgd in 2026 dan kun je direct door naar het maken van de DAS omgeving. 
+Als je het vak Inleiding Programmeren hebt gevolgd in 2026, dan kun je direct door naar het maken van de DAS omgeving. 
 
-Start de[tutorial](https://www.proglab.nl/welkom/install/uv/nl/) op en lees over uv en het gebruiken van de terminal. 
+Start de [tutorial](https://www.proglab.nl/welkom/install/uv/nl/) op en lees over uv en het gebruiken van de terminal. 
 
-Zorg dat je uv installeert en lees hoe de mappen in de terminal/powershell omgeving moeten worden aangemaakt.
+Zorg dat je uv installeert en lees hoe de mappen in de terminal/PowerShell omgeving moeten worden aangemaakt.
 
 
 ## Maak de DAS omgeving aan
@@ -32,7 +32,7 @@ Voor Windows:
 	mkdir C:\programming\DAS
 	cd C:\programming\DAS
 
-**2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** 
+**2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** <br>
 Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap staan en **niet** in een subfolder DASFiles. <br>
 
 **3. Controleer je folder**<br>
@@ -49,11 +49,11 @@ Voor Windows:
 
 Het resultaat hoort er zo uit te zien.  <br>
 XXXX Voorbeeld<br>
-Ziet het er zo uit  (in plaats van hierboven)? <br>
+Ziet het er bij zo uit? <br>
 XXXX Voorbeeld fout<br> 
 Sleep dan de bestanden die in DASFiles staan direct naar de DAS-vakmap. Voer de commando's nogmaals uit en controleer of het er nu wel goed uitziet.
 
-**4. Maak nu de DAS uv omgeving aan.** <br> Voer het volgende commando uit:
+**4. Maak nu de DAS omgeving aan.** <br> Voer het volgende commando uit:
 
 	uv sync
 
@@ -65,7 +65,7 @@ Voer het volgende commando uit:
 Als je niet geslaagd bent voor de test, controleer dan of je de stappen hiervoor goed hebt uitgevoerd. Vraag een medestudent of de assistent om je te helpen.
 
 ## Installeer Visual Studio Code
-Mocht je dit niet al eerder hebben gedaan, dan kun je [hier](https://code.visualstudio.com/) het VSCode pakket installeren.
+Mocht je dit niet al eerder hebben gedaan, dan kun je [hier](https://code.visualstudio.com/) het VSCode-pakket installeren.
 
 Open vervolgens de vakmap folder in VSCode en controleer of het "test.py" programma ook werkt in VSCode. 
 
