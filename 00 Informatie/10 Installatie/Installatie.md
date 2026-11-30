@@ -24,13 +24,13 @@ Volg nu volgende stappen om de DAS omgeving aan te maken.
 
 > Voor MacOS en Linux: 
 > 
-> mkdir -p ~/Programming/DAS
-> cd ~/Programming/DAS
+> 	mkdir -p ~/Programming/DAS
+> 	cd ~/Programming/DAS
 >
 > Voor Windows: 
 > 
-> mkdir C:\programming\DAS
-> cd C:\programming\DAS
+> 	mkdir C:\programming\DAS
+> 	cd C:\programming\DAS
 
 **2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** 
 Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap folder staan en **niet** in een subfolder DASFiles. <br>
@@ -38,11 +38,11 @@ Controleer je folder. Voor de volgende commando's uit:
 
 > Voor MacOS en Linux: 
 > 
-> ls 
+> 	ls 
 > 
 > Voor Windows: 
 > 
-> dir
+> 	dir
 
 **3. Controleer je folder**<br>
 Het resultaat hoort er zo uit te zien.  <br>
@@ -53,12 +53,12 @@ Sleep dan de bestanden die in DASFiles staan direct naar de DAS vakmap. Voer de 
 
 **4. Maak nu de uv omgeving aan.** <br> Voor het volgende commando uit:
 
-> uv sync
+	uv sync
 
 **5. Test je omgeving.**
 Voer het volgende commando uit: 
 
-> uv run test.py
+	uv run test.py
 
 Als je niet geslaagd bent voor de test controleer dan of je de stappen hiervoor goed hebt uitgevoerd. Vraag een medestudent of de assistent om je te helpen.
 
