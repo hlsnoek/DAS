@@ -16,7 +16,7 @@ Voor dit vak moet je minimaal een 5,5 halen voor zowel het gemiddelde van de inl
 In dit vak gaan we aan de slag met opdrachten waarbij we Python programma's gebruiken.
 Bereid je vast voor op dit vak door te zorgen dat Python goed geïnstalleerd is en dat je je kennis hierover even opfrist.<br>
 Bijvoorbeeld: Zorg dat je weet hoe for-loops werken en hoe je een functie definieert. <br>
-Voor de installatie zelf kun je de [instructies](/informatie/installatie) volgen. Als de [test van de omgeving](/informatie/omgevingtest) werkt zonder foutmeldingen, dan kun je straks meteen aan de slag.<br>
+Voor de installatie zelf kun je de [instructies](/informatie/installatie) volgen. Als de test werkt zonder foutmeldingen, dan kun je straks meteen aan de slag.<br>
 
 
 #### Docenten
