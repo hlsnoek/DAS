@@ -6,19 +6,19 @@
 
 In dit vak gaan we met Python werken. We werken met scripts en macro's. 
 
-Hieronder staan instructies om een nieuwe Python omgeving die nodig is voor dit vak te installeren. 
-Hierbij hoort ook een testfile om te kijken of alle pakketten goed zijn geïnstalleerd. 
+Hieronder staan instructies om de Python-omgeving die je voor dit vak nodig hebt te installeren. 
+Hierbij hoort ook een testbestand om te kijken of alle pakketten goed zijn geïnstalleerd. 
 
 ## Installeer uv
-Als je inleiding programmeren hebt gevolgd in 2026 dan kun je direct door naar het maken van de DAS omgeving. 
+Als je het vak Inleiding Programmeren hebt gevolgd in 2026 dan kun je direct door naar het maken van de DAS omgeving. 
 
-Start de tutorial op [instructies](https://www.proglab.nl/welkom/install/uv/nl/) en lees over uv en het gebruiken van de terminal. 
+Start de[tutorial](https://www.proglab.nl/welkom/install/uv/nl/) op en lees over uv en het gebruiken van de terminal. 
 
-Zorg dat je uv installeert en lees of de folders en mappen in de terminal/powershell omgeving.
+Zorg dat je uv installeert en lees hoe de mappen in de terminal/powershell omgeving moeten worden aangemaakt.
 
 
 ## Maak de DAS omgeving aan
-Volg nu volgende stappen om de DAS omgeving aan te maken. 
+Volg nu de volgende stappen om de DAS omgeving aan te maken. 
 
 **1. Maak een vakmap aan voor DAS:**
 
@@ -33,8 +33,10 @@ Voor Windows:
 	cd C:\programming\DAS
 
 **2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** 
-Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap folder staan en **niet** in een subfolder DASFiles. <br>
-Controleer je folder. Voor de volgende commando's uit: 
+Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap staan en **niet** in een subfolder DASFiles. <br>
+
+**3. Controleer je folder**<br>
+Voer de volgende commando's uit: 
 
 Voor MacOS en Linux: 
 
@@ -44,14 +46,14 @@ Voor Windows:
 
 	dir
 
-**3. Controleer je folder**<br>
+
 Het resultaat hoort er zo uit te zien.  <br>
 XXXX Voorbeeld<br>
-Klopt dit niet en ziet het er zo uit: <br>
+Ziet het er zo uit  (in plaats van hierboven)? <br>
 XXXX Voorbeeld fout<br> 
-Sleep dan de bestanden die in DASFiles staan direct naar de DAS vakmap. Voer de commando's nogmaals uit en controleer of het er nu wel goed uitziet.
+Sleep dan de bestanden die in DASFiles staan direct naar de DAS-vakmap. Voer de commando's nogmaals uit en controleer of het er nu wel goed uitziet.
 
-**4. Maak nu de uv omgeving aan.** <br> Voor het volgende commando uit:
+**4. Maak nu de DAS uv omgeving aan.** <br> Voer het volgende commando uit:
 
 	uv sync
 
@@ -60,8 +62,10 @@ Voer het volgende commando uit:
 
 	uv run test.py
 
-Als je niet geslaagd bent voor de test controleer dan of je de stappen hiervoor goed hebt uitgevoerd. Vraag een medestudent of de assistent om je te helpen.
+Als je niet geslaagd bent voor de test, controleer dan of je de stappen hiervoor goed hebt uitgevoerd. Vraag een medestudent of de assistent om je te helpen.
 
-## Installeer Visual Studio code
-Mocht je dit niet al eerder hebben gedaan dan kun je [hier](https://code.visualstudio.com/) het VSCode pakket installeren.
+## Installeer Visual Studio Code
+Mocht je dit niet al eerder hebben gedaan, dan kun je [hier](https://code.visualstudio.com/) het VSCode pakket installeren.
+
+Open vervolgens de vakmap folder in VSCode en controleer of het "test.py" programma ook werkt in VSCode. 
 
