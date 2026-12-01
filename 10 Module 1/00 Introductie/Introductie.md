@@ -1,16 +1,16 @@
 # Introductie Module 1
 <!--REF\label{/module-1/introductie}-->
-Statistische data analyse is een belangrijk onderdeel in vele werk- en onderzoeksvelden.
-Als student, en later wellicht ook als wetenschapper, zal je te maken krijgen met het verzamelen en interpreteren van data bij het practicum, bij het doen van onderzoek, of juist bij het begrijpen van de interpretatie van andermans resultaten.
+Statistische data-analyse is een belangrijk onderdeel in vele werk- en onderzoeksvelden.
+Als student, en later wellicht ook als wetenschapper, zul je te maken krijgen met het verzamelen en interpreteren van data bij het practicum, bij het doen van onderzoek, of juist bij het begrijpen van de interpretatie van andermans resultaten.
 
 - Hoe interpreteer je de meetgegevens van een experiment?
 - Hoe moet je inschatten of je meetnauwkeurigheid goed genoeg is?
 Wanneer heb je eigenlijk genoeg data verzameld? 
-- Hoe kun je een experiment zo ontwerpen dat je een hypothese kunt onderzoeken. 
-- Hoe kom je erachter wat jouw hypothese toetsbaar maakt - in welke observabele onderscheidt zij zich voldoende van andere hypotheses?
+- Hoe kun je een experiment zo ontwerpen dat je een hypothese kunt onderzoeken?
+- Hoe kom je erachter wat jouw hypothese toetsbaar maakt: in welke observabele(n) onderscheidt zij zich voldoende van andere hypotheses?
 
-Alle kennis die we tot nu toe hebben over de Natuur- en Sterrenkunde is tot stand gekomen met het uitvoeren van experimenten en het analyseren van de uitkomsten hiervan.
-Voor het bestuderen van Natuurkundige en Sterrenkundige theorieën is niet persé kennis nodig van de statistiek en van data analyse technieken. 
+Alle kennis die we tot nu toe hebben over de natuur- en sterrenkunde is tot stand gekomen met het uitvoeren van experimenten en het analyseren van de uitkomsten hiervan.
+Voor het bestuderen van natuurkundige en sterrenkundige theorieën is niet per se kennis nodig van de statistiek en van data-analyse-technieken. 
 Voor het uitvoeren van wetenschap, het vinden van bewijzen voor nieuwe theorieën is kennis hiervan echter essentieel. 
 
 
@@ -28,13 +28,12 @@ Dat klinkt heel omslachtig, maar het is belangrijk in de wetenschap om heel prec
 
 
 Bij het presenteren van onderzoeksresultaten is het belangrijk om helder uit te kunnen leggen hoe het onderzoek precies is uitgevoerd, hoe de metingen zijn verkregen en wat de resultaten zijn. 
-Vaak maken we hierbij gebruik van histogrammen, grafieken en tabellen. Om een hypothese te toetsen moeten we metingen ook kunnen interpreteren. Hiervoor zijn verschillende methodes, bijvoorbeeld kunnen we de data proberen te 'fitten' met een functie, een wiskundige vergelijking. Bij al deze methodes speelt statistiek een belangrijke rol.  
+Vaak maken we hierbij gebruik van histogrammen, grafieken en tabellen. Om een hypothese te toetsen moeten we metingen ook kunnen interpreteren. Hiervoor zijn verschillende methoden, bijvoorbeeld kunnen we de data proberen te 'fitten' met een functie, een wiskundige vergelijking. Bij al deze methoden speelt statistiek een belangrijke rol.  
 
 
-In deze cursus zullen we vaardigheden gaan leren voor data analyse en statistiek. 
-We beginnen deze week met een aantal [basisbegrippen](/module-1/basisbegrippen) in de beschrijvende statistiek. We gaan kijken naar het gemiddelde, variantie, de standaardafwijking, en coëfficiënt van variantie. We leren over hoe we meetresultaten moeten presenteren, het gebruik van de wetenschappelijke [notatie](/module-1/notatie) en hoe we ze kunnen [visualiseren](/module-1/data-visualiseren). We gaan in op het begrip [meetonzekerheid](/module-1/meetonzekerheid). Ook maken we een begin met [kansrekening](/module-1/kanstheorie) en [kansdichtheidsverdelingen](/module-1/verdelingsfuncties). We leren hoe we [onzekerheden kunnen doorrekenen](/module-1/foutenpropagatiei) in vergelijkingen.
+In dit vak zullen we vaardigheden gaan leren voor data-analyse en statistiek. 
+We beginnen deze week met een aantal [basisbegrippen](/module-1/basisbegrippen) in de beschrijvende statistiek. We gaan kijken naar het gemiddelde, de variantie, de standaardafwijking, en de variatiecoëfficiënt. We leren hoe we meetresultaten moeten presenteren, het gebruik van de wetenschappelijke [notatie](/module-1/notatie) en hoe we ze kunnen [visualiseren](/module-1/data-visualiseren). We gaan in op het begrip [meetonzekerheid](/module-1/meetonzekerheid). Ook maken we een begin met [kansrekening](/module-1/kanstheorie) en [kansdichtheidsverdelingen](/module-1/verdelingsfuncties). We leren hoe we [onzekerheden kunnen doorrekenen](/module-1/foutenpropagatiei) in vergelijkingen.
 Let goed op dat je genoeg tijd overhoudt om de introductie van de kanstheorie te bestuderen.
 
 
-We werken in de werkcolleges aan de opdrachten van deze module [M1](/opdrachten-module-1/opdrachten). Je vindt in het [schema](/informatie/inleveropdrachten) wanneer je deze moet inleveren.
-Vergeet ook niet te kijken naar het [oefenmateriaal](/module-1/tussentoets-i/inhoud) voor de eerste verplichte tussentoets.
+We werken in de laptopcolleges aan de opdrachten van  [module M1](/opdrachten-module-1/opdrachten). Je vindt in het [schema](/informatie/inleveropdrachten) wanneer je deze moet inleveren.

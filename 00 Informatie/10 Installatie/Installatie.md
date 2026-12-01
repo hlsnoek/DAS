@@ -33,9 +33,9 @@ Voor Windows:
 	cd C:\programming\DAS
 
 **2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** <br>
-Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap staan en **niet** in een subfolder DASFiles. <br>
+Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap staan en **niet** in een submap DASFiles. <br>
 
-**3. Controleer je folder**<br>
+**3. Controleer je map**<br>
 Voer de volgende commando's uit: 
 
 Voor MacOS en Linux: 
@@ -49,7 +49,7 @@ Voor Windows:
 
 Het resultaat hoort er zo uit te zien.  <br>
 XXXX Voorbeeld<br>
-Ziet het er bij zo uit? <br>
+Ziet het er bij jou zo uit? <br>
 XXXX Voorbeeld fout<br> 
 Sleep dan de bestanden die in DASFiles staan direct naar de DAS-vakmap. Voer de commando's nogmaals uit en controleer of het er nu wel goed uitziet.
 
@@ -67,5 +67,5 @@ Als je niet geslaagd bent voor de test, controleer dan of je de stappen hiervoor
 ## Installeer Visual Studio Code
 Mocht je dit niet al eerder hebben gedaan, dan kun je [hier](https://code.visualstudio.com/) het VSCode-pakket installeren.
 
-Open vervolgens de vakmap folder in VSCode en controleer of het "test.py" programma ook werkt in VSCode. 
+Open vervolgens de vakmap in VSCode en controleer of het "test.py" programma ook werkt in VSCode. 
 
