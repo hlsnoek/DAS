@@ -10,9 +10,9 @@ In dit hoofdstuk leren we hoe je wetenschappelijke resultaten goed onder woorden
 
 Stel dat je de radioactiviteit van een banaan hebt gemeten en je wilt dit resultaat rapporteren. Er zijn verschillende manieren om dat te doen:
 
-> *"We hebben aangetoond dat bananen radioactief zijn."*
-> *"Het lijkt er een beetje op dat de banaan misschien iets radioactief zou kunnen zijn."*
-> *"We meten een activiteit van 120 ± 11 tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."*
+> *"We hebben aangetoond dat bananen radioactief zijn."*<br>
+> *"Het lijkt er een beetje op dat de banaan misschien iets radioactief zou kunnen zijn."*<br>
+> *"We meten een activiteit van 120 ± 11 tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."*<br>
 
 De eerste zin is te sterk: één meting *toont* niets aan. De tweede is te zwak: je hebt een duidelijk signaal gemeten en dat mag je zeggen. De derde zin is de juiste: het resultaat wordt genoemd mét onzekerheid, en de conclusie is voorzichtig maar duidelijk.
 
@@ -32,7 +32,7 @@ Noem altijd:
 *   de twee grootheden (of meer, bij meerdere datasets),
 *   de eenheden,
 *   het type plot (grafiek, scatterplot, staafdiagram of histogram) en eventueel waarom je dit type hebt gekozen,
-*   het gemeten bereik en eventuele uitschieters,
+*   het gemeten bereik en eventuele uitschieters.
 
 
 ### Trends en verloop benoemen
@@ -86,12 +86,12 @@ Niet elke waarneming rechtvaardigt dezelfde conclusie. Gebruik de volgende *ladd
 
 Hoe hoger op de ladder, hoe meer voorwaarden er aan je meting en je redenering moeten voldoen. De onderste trede is vrijwel nooit haalbaar: één experiment kan een hypothese ondersteunen of weerleggen, maar "bewijzen" in de wiskundige zin kan zelden.
 
-Denk terug aan de correlatie tussen het ijsverkoop en de buitentemperatuur: je mag zeggen dat de twee gecorreleerd zijn en zelfs dat de buitentemperatuur een oorzaak is, want er is een plausibele, bekende verklaring. Maar bij het voorbeeld van de reddingsvesten uit de [Simpson-paradox](/module-2/meerdimensionale-data) leek het op het eerste gezicht alsof reddingsvesten gevaarlijk waren; de juiste bewoording had vanaf het begin voorzichtig moeten zijn: "er is een correlatie tussen het dragen van reddingsvesten en verdrinking; dit suggereert dat een verborgen parameter een rol speelt."
+Denk terug aan de correlatie tussen de ijsverkoop en de buitentemperatuur: je mag zeggen dat de twee gecorreleerd zijn en zelfs dat de buitentemperatuur een oorzaak is, want er is een plausibele, bekende verklaring. Maar bij het voorbeeld van de reddingsvesten uit de [Simpson-paradox](/module-2/meerdimensionale-data) leek het op het eerste gezicht alsof reddingsvesten gevaarlijk waren; de juiste bewoording had vanaf het begin voorzichtig moeten zijn: "er is een correlatie tussen het dragen van reddingsvesten en verdrinking; dit suggereert dat een verborgen parameter een rol speelt."
 
 Vermijd in elk geval:
 
-*   **te sterk taalgebruik** zonder onderbouwing: "duidelijk", "bewijst", "zonder twijfel";
-*   **te vage termen**: "heel significant" (significant heeft in de statistiek een specifieke betekenis, die later terugkomt), "een groot effect" (groot ten opzichte waarvan?);
+*   **te sterk taalgebruik zonder onderbouwing**: "duidelijk", "bewijst", "zonder twijfel";
+*   **te vage termen**: "heel significant" (significant heeft in de statistiek een specifieke betekenis, die later terugkomt), "een groot effect" (groot ten opzichte van wat?);
 *   **causale claims zonder mechanisme**: "x veroorzaakt y" alleen als je een plausibel mechanisme kunt geven.
 
 ### Voorbeeld: formuleringen oordelen
@@ -110,7 +110,7 @@ Antwoord: b en c zijn correct (b beschrijft de figuur, c is de voorzichtige verb
 
 Een goede resultatenparagraaf heeft een vaste opbouw:
 
-1.  **Wat is gemeten en hoe.** Eén zin over de methode ("We hebben met een Geiger-Müllertelbuis de activiteit gemeten in intervallen van 5 minuten.").
+1.  **Wat is gemeten en hoe.** Eén zin over de methode ("We hebben met een Geiger-Müllertelbuis de activiteit gemeten in intervallen van 2 minuten.").
 2.  **Wat zie je.** Eén à twee zinnen over het resultaat, met verwijzing naar de figuur en de trend ("Figuur 2 toont ...").
 3.  **Welke onzekerheid.** Eén zin met de meetwaarde en de onzekerheid.
 4.  **Wat concluderen we.** Eén zin op de juiste trede van de ladder.
