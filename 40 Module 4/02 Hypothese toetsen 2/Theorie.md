@@ -1,4 +1,4 @@
-# Hypothese toetsen II
+# De Wald test
 <!--REF\label{/module-4/hypothese-toetsen-2}-->
 
 1. Ordered TOC

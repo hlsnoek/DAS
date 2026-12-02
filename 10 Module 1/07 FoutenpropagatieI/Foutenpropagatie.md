@@ -148,7 +148,7 @@ Ofwel de relatieve fout $$\frac{\Delta q}{q}$$ is gelijk aan de kwadratische som
 >
 > We ronden dit nog niet af, dat doen we pas als we de absolute fout hebben:
 >
-> $$\begin{aligned} \Delta V &= \frac{\Delta V}{|V|} \cdot |V| \\ &= 0.11204 \dots \times 62.32 \\ &= 6.8923 \dots \\ &\approx 6.98\end{aligned}$$
+> $$\begin{aligned} \Delta V &= \frac{\Delta V}{|V|} \cdot |V| \\ &= 0.11204 \dots \times 62.32 \text{ cm}^3 \\ &= 6.8923 \dots \text{ cm}^3 \\ &\approx 6.98 \text{ cm}^3 \end{aligned}$$
 >
 > Het gemeten volume van het blokje is dus $$V = 62.3 \pm 7.0 \text{ cm}^3$$
 

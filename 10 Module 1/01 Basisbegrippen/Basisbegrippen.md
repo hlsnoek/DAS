@@ -43,21 +43,21 @@ Het gemiddelde van een dataset geeft een maat voor het centrum van de waarden di
 Het gemiddelde kun je berekenen door alle waarden in de dataset te sommeren en te delen door de grootte van de dataset. We maken onderscheid in de notatie voor het gemiddelde van een steekproef en die van het populatiegemiddelde.
 
 
-Het steekproef gemiddelde $$\bar{x}$$ (x-streep of in het Engels: x-bar) van een dataset is de som van de waarden $$x_1,\dots,x_n$$ in de set gedeeld door het aantal datapunten in de steekproef: $$n$$:
+Het steekproef gemiddelde $$\bar{X}$$ (x-streep of in het Engels: x-bar) van een dataset is de som van de waarden $$X_1,\dots,X_n$$ in de set gedeeld door het aantal datapunten in de steekproef: $$n$$:
 
-$$\bar{x}=\frac{1}{n}{\displaystyle \sum_{i=1}^{n}x_{i}}$$
+$$\bar{X}=\frac{1}{n}{\displaystyle \sum_{i=1}^{n}X_{i}}$$
 
 Het steekproefgemiddelde wordt zo vaak gebruikt dat dit veelal wordt aangeduid als 'het gemiddelde'. 
-Voor het gemiddelde wordt ook vaak de 'vishaak-notatie' gebruikt: $$< {x} >.$$
+Voor het gemiddelde wordt ook vaak de 'vishaak-notatie' gebruikt: $$< {X} >.$$
 
 
 Het populatiegemiddelde wordt als volgt genoteerd: 
 
-$$\mu = \frac{1}{N}{\displaystyle \sum_{i=1}^{N}x_{i}}$$
+$$\mu = \frac{1}{N}{\displaystyle \sum_{i=1}^{N}X_{i}}$$
 
-Hierbij is $$N$$ het aantal elementen in de populatie, en zijn $$x_i,\dots,x_N$$ de waarden van de grootheid in de populatie. Let op dat voor de steekproefgrootte $$n$$ wordt gebruikt en voor de populatiegrootte $$N.$$ Een andere veel gebruikte notatie voor het populatiegemiddelde is $$E(x)$$ waar de E van het Engelse woord *expectation* komt. Ook kun je een subscript toevoegen om aan te geven van welke grootheid je het gemiddelde berekent, bijvoorbeeld hier $$\mu_x.$$
+Hierbij is $$N$$ het aantal elementen in de populatie, en zijn $$X_i,\dots,X_N$$ de waarden van de grootheid in de populatie. Let op dat voor de steekproefgrootte $$n$$ wordt gebruikt en voor de populatiegrootte $$N.$$ Een ander begrip die nauw verwant is aan het populatiegemiddelde, is de verwachtingswaarde $$E(X)$$ vernoemd naar het Engelse woord *expectation*. Dit is de Ook kun je een subscript toevoegen om aan te geven van welke grootheid je het gemiddelde berekent, bijvoorbeeld hier $$\mu_X.$$
 
-Je ziet dat het steekproefgemiddelde erg lijkt op de uitdrukking voor het populatiegemiddelde. Het verschil is dat het steekproefgemiddelde niet persé gelijk is aan de verwachtingswaarde van de populatie. Het is wel zo dat, hoe beter de steekproef overeenkomt met de populatie, des te dichter ligt het steekproef gemiddelde bij de verwachtingswaarde van de populatie. Met behulp van een goed uitgevoerde steekproef kan het statistische gedrag van een populatie dus benaderd worden.
+Je ziet dat het steekproefgemiddelde erg lijkt op de uitdrukking voor het populatiegemiddelde. Het verschil is dat het steekproefgemiddelde niet per se gelijk is aan de verwachtingswaarde van de populatie. Het is wel zo dat, hoe beter de steekproef overeenkomt met de populatie, des te dichter ligt het steekproef gemiddelde bij de verwachtingswaarde van de populatie. Met behulp van een goed uitgevoerde steekproef kan het statistische gedrag van een populatie dus benaderd worden.
 
 > **Voorbeeld** Stel je voor dat we de volgende steekproef hebben:
 > 
@@ -65,7 +65,7 @@ Je ziet dat het steekproefgemiddelde erg lijkt op de uitdrukking voor het popula
 > 
 > De gemiddelde waarde voor de data is nu dus 
 > 
-> $$ \bar{x} = \frac{1}{5} \cdot ( -5 + 1+ 14+12+0)= \frac{1}{5} \cdot 22 = 4.4$$
+> $$ \bar{X} = \frac{1}{5} \cdot ( -5 + 1+ 14+12+0)= \frac{1}{5} \cdot 22 = 4.4$$
 
 
 
@@ -157,17 +157,17 @@ De variantie, *var*, is direct gerelateerd aan de standaardafwijking, namelijk d
 
 De variantie en standaardafwijking van een populatie kunnen worden berekend met de volgende formule:
 
-$$var = \sigma^2 = \displaystyle \frac{1}{N} \sum_{i=1}^{N}(x_i - \mu)^2$$
+$$var = \sigma^2 = \displaystyle \frac{1}{N} \sum_{i=1}^{N}(X_i - \mu)^2$$
 
 of in het geval van de steekproef: 
 
-$$s^2 = \frac{1}{n} \sum_{i=1}^{n}(x_i - \bar{x})^2 $$
+$$s^2 = \frac{1}{n} \sum_{i=1}^{n}(X_i - \bar{X})^2 $$
 
-Let op dat de eenheid van de variantie het kwadraat is van de eenheid van $$x.$$ In het geval dat je bijvoorbeeld lengtes van luciferstokjes hebt opgemeten, dan zullen de waarden in cm zijn genoteerd. De variantie heeft dan de eenheid cm$$^2.$$ Dat kan soms best onhandig zijn, vandaar dat we vaker de standaardafwijking gebruiken. De standaardafwijking heeft altijd dezelfde eenheid als de originele elementen van de dataset. 
+Let op dat de eenheid van de variantie het kwadraat is van de eenheid van $$X.$$ In het geval dat je bijvoorbeeld lengtes van luciferstokjes hebt opgemeten, dan zullen de waarden in cm zijn genoteerd. De variantie heeft dan de eenheid cm$$^2.$$ Dat kan soms best onhandig zijn, vandaar dat we vaker de standaardafwijking gebruiken. De standaardafwijking heeft altijd dezelfde eenheid als de originele elementen van de dataset. 
 
 Je kunt wiskundig aantonen dat je voor het berekenen van de variantie ook de volgende formule mag gebruiken: 
 
-$$s_x^2 = \overline{x^2}-{\overline{x}}^2.$$
+$$s_X^2 = \overline{X^2}-{\overline{X}}^2.$$
 
 Soms is deze formule makkelijker in het gebruik.
 
@@ -185,9 +185,9 @@ Met $$\sigma$$ de standaardafwijking van de populatie en $$\mu$$ het populatiege
 De steekproefvariantie $$\hat{~c_v}$$ wordt gegeven door:
 
 
-$$\hat{~c_v} = \frac{~s~}{\bar{x}}.$$
+$$\hat{~c_v} = \frac{~s~}{\bar{X}}.$$
 
-Met $$s$$ de standaardafwijking van de steekproef en $$\bar{x}$$ het steekproefgemiddelde.
+Met $$s$$ de standaardafwijking van de steekproef en $$\bar{X}$$ het steekproefgemiddelde.
 
 Het verschil met de variantie en de standaardafwijking is dat de variatiecoëfficiënt dimensieloos is. Dit is bijvoorbeeld handig als er meerdere datasets vergeleken moeten worden die verschillende eenheden hebben. Ook als de gemiddelde waarden van verschillende datasets erg uiteenliggen is het beter om de variatiecoëfficiënt te gebruiken i.p.v. de standaardafwijking.
 
@@ -200,10 +200,10 @@ Een nadeel van het gebruik van de variatiecoëfficiënt is dat er gedeeld wordt 
 | kenmerk | populatie (*parameter*)| steekproef (*statistiek*) | 
 |----|----|----|
 | grootte |  $$N$$ | $$n$$ |
-| gemiddelde | $$\mu = \frac{1}{N} \sum_i^N x_i$$ | $$\bar{x} = \frac{1}{n} \sum_i^n x_i$$ |
-| standaardafwijking | $$\sigma = \sqrt{\frac{1}{N} \sum_i^N \left( x_i - \mu \right)^2}$$ | $$s = \sqrt{\frac{1}{n} \sum_i^n \left( x_i - \bar{x} \right)^2}$$ | 
+| gemiddelde | $$\mu = \frac{1}{N} \sum_i^N X_i$$ | $$\bar{X} = \frac{1}{n} \sum_i^n X_i$$ |
+| standaardafwijking | $$\sigma = \sqrt{\frac{1}{N} \sum_i^N \left( X_i - \mu \right)^2}$$ | $$s = \sqrt{\frac{1}{n} \sum_i^n \left( X_i - \bar{X} \right)^2}$$ | 
 | variantie | $$ var = \sigma^2 $$ | $$s^2$$ |
-|variatiecoëfficiënt | $$c_{v} = \frac{~\sigma~}{\mu}$$| $$\hat{~c_v} = \frac{~s~}{\bar{x}}$$|
+|variatiecoëfficiënt | $$c_{v} = \frac{~\sigma~}{\mu}$$| $$\hat{~c_v} = \frac{~s~}{\bar{X}}$$|
 
 
 ## Voorbeelden

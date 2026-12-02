@@ -33,10 +33,10 @@ We gaan het experiment nu 500 keer herhalen en kijken naar de distributie van de
 > 
 > - **M2.3d) Bepaal nu het gemiddelde van de meetuitkomsten en de standaardafwijking van de distributie.**<br><br>
 > 
-> - **M2.3e) Zeggen deze getallen ook iets of de gemeten waardes systematisch te hoog of te laag uitkomen. Beredeneer je antwoord.**
+> - **M2.3e) Zeggen deze getallen ook iets of de gemeten waarden systematisch te hoog of te laag uitkomen. Beredeneer je antwoord.**
 
  
-We gaan nu bekijken hoe zuiver de meting is. Lees hiervoor eerst het hoofdstuk [schatmethodes](/module-2/schatmethodes).
+We gaan nu bekijken hoe zuiver de meting is. Lees hiervoor eerst het hoofdstuk [schatmethoden](/module-2/schatmethoden).
 
 De zuiverheid is gedefinieerd als het verschil tussen de verwachtingswaarde van een schatter en de 'echte' waarde van de te meten parameter. Het symbool voor de zuiverheid is $$b$$ (van het Engelse bias). De formule van de onzuiverheid is: 
 
@@ -44,7 +44,7 @@ $${\displaystyle b = {\text{gemeten waarde}} - {\text{echte waarde}}}.$$
 
 
 Hoe groter dit verschil, hoe meer vertekend (onzuiver) de meting is. In ons geval is de onzuiverheid het verschil tussen de gemiddelde gemeten $$d_{\mathrm{half}}$$ en de 'echte' halfwaardedikte.
-Bij gesimuleerde data kunnen we dit onderzoeken. We kunnen de verwachtingswaarde van de schatter vergelijken met de initiële waardes die we hebben gebruikt om in de simulatie de dataset aan te maken.
+Bij gesimuleerde data kunnen we dit onderzoeken. We kunnen de verwachtingswaarde van de schatter vergelijken met de initiële waarden die we hebben gebruikt om in de simulatie de dataset aan te maken.
 
 
 
@@ -60,15 +60,15 @@ Bij gesimuleerde data kunnen we dit onderzoeken. We kunnen de verwachtingswaarde
 > 
 > - Kijk eerst eens naar wat de *true* waarde was in je datasets die je hierboven hebt gebruikt! Als je voor **`d_input`** nu -1 invult krijg je de halfwaardedikte terug die gebruikt is voor het genereren van de 500 datasets die je eerder in deze opdracht hebt gebruikt. Het maakt hierbij niet uit wat voor waarde je aan de seed meegeeft, maar je moet wel iets meegeven, gebruik bijvoorbeeld **`s=1`**.<br><br>
 >
-> - **M2.3f) Hoe groot is de onzuiverheid van ons experiment? Vergelijk hiervoor de gemiddelde bepaalde halfwaardediktes van de 500 experimenten met de `d_true`.** Zorg nu dat je wel verschillende waardes voor de seed meegeeft, zoals je ook voor M2.3b hebt gedaan.
+> - **M2.3f) Hoe groot is de onzuiverheid van ons experiment? Vergelijk hiervoor de gemiddelde bepaalde halfwaardediktes van de 500 experimenten met de `d_true`.** Zorg nu dat je wel verschillende waarden voor de seed meegeeft, zoals je ook voor M2.3b hebt gedaan.
 
 
-Nu kun je het gedrag bekijken over meerdere waardes rond de **`d_true`** waarde. 
+Nu kun je het gedrag bekijken over meerdere waarden rond de **`d_true`** waarde. 
 
 
-> - Pas nu je code aan en varieer de **`d_input`** waarde bijvoorbeeld met 5 of 10 procent rond de aanvankelijke waarde. Voor elke setting van **`d_input`** bepaal je over 500 experimenten het gemiddelde van de bepaalde waardes van $$\text{d}_{\text{half}}.$$<br><br> 
+> - Pas nu je code aan en varieer de **`d_input`** waarde bijvoorbeeld met 5 of 10 procent rond de aanvankelijke waarde. Voor elke setting van **`d_input`** bepaal je over 500 experimenten het gemiddelde van de bepaalde waarden van $$\text{d}_{\text{half}}.$$<br><br> 
 >
-> - **M2.3g) Zet de gevonden gemiddelde waardes in een grafiek uit tegen de gekozen waardes van `d_input`. Let goed op de leesbaarheid van je grafiek.**<br>
+> - **M2.3g) Zet de gevonden gemiddelde waarden in een grafiek uit tegen de gekozen waarden van `d_input`. Let goed op de leesbaarheid van je grafiek.**<br>
 > Tip: Bedenk hoe je de lezer helpt om makkelijk af te lezen waar de zuivere meting zou liggen (dus als `d_half = d_input`).<br><br>
 >
 > - **M2.3h) Is de onzuiverheid altijd constant of varieert die afhankelijk van de waarde van de halfwaardedikte?**<br><br>
