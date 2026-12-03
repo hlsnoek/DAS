@@ -27,23 +27,23 @@ Een kans van 1 zegt dat het **zeker** zal gebeuren en een kans van 0 dat het **z
 
 >  **Voorbeeld** We kijken naar een dobbelsteen. 
 Wat is de kans dat je een 4 gooit als je de dobbelsteen 1 keer gooit? 
-Voor een normale dobbelsteen kunnen we deze kans uitrekenen met behulp van de volgende formule: 
+Voor een gewone dobbelsteen kunnen we deze kans uitrekenen met behulp van de volgende formule: 
 >
 > $${\displaystyle P(\text{aantal worpen met uitkomst }4) = {\displaystyle \frac{\text{aantal uitkomsten met een 4}}{\text{totaal aantal uitkomsten}} = \frac{1}{6}.}}$$ 
 >
 
-Dit is de kans voor een normale eerlijke dobbelsteen. Met eerlijk bedoelen we hier dat de dobbelsteen niet gemanipuleerd is en dat elk vlak van de dobbelsteen evenveel kans heeft om boven te eindigen. 
+Dit is de kans voor een gewone eerlijke dobbelsteen. Met eerlijk bedoelen we hier dat de dobbelsteen niet gemanipuleerd is en dat elk vlak van de dobbelsteen evenveel kans heeft om boven te eindigen. 
 
 Stel nu dat we een speciale, maar wel eerlijke, dobbelsteen zouden hebben met de volgende vlakken: {1,2,2,3,4,4}. De mogelijke uitkomsten bij een dobbelsteenworp zijn nu: {1,2,3,4}. Dit noemen we ook de **uitkomstenverzameling** waarbij alle elementen uniek zijn, en dus maar 1 keer voorkomen. 
 
-De kans om nu een 4 te gooien is groter dan met een normale eerlijke dobbelsteen. Dit werken we uit in het volgende voorbeeld.
+De kans om nu een 4 te gooien is groter dan met een gewone eerlijke dobbelsteen. Dit werken we uit in het volgende voorbeeld.
 
 > **Voorbeeld** Als we de kans nu berekenen voor de speciale dobbelsteen met vlakken {1,2,2,3,4,4} dan is de kans om vier te gooien: 
 > 
 > $${ \displaystyle P(\text{uitkomst is }4) = \frac{\text{aantal uitkomsten met een 4}}{\text{totale aantal uitkomsten}} = \frac{2}{6}.}$$ 
 >
 
-En stel nu dat we een normale dobbelsteen hebben die gemanipuleerd is? Dan zal de kans om een 4 te gooien anders zijn. Een goede manier om dan de kans te bepalen is met behulp van de **frequentistformule**. 
+En stel nu dat we een gewone dobbelsteen hebben die gemanipuleerd is? Dan zal de kans om een 4 te gooien anders zijn. Een goede manier om dan de kans te bepalen is met behulp van de **frequentistformule**. 
 De algemene formule voor de **frequentistdefinitie** van kans is: <br><br>
 
 $${\displaystyle P(\text{uitkomst A}) = \lim_{n \to \infty} \frac{\text{aantal uitkomsten A}}{n}.}$$

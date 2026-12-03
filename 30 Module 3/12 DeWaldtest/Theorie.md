@@ -1,5 +1,5 @@
 # De Wald test
-<!--REF\label{/module-4/hypothese-toetsen-2}-->
+<!--REF\label{/module-3/de-wald-test}-->
 
 1. Ordered TOC
 {:toc}

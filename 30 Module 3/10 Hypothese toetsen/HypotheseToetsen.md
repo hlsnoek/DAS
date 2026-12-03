@@ -1,4 +1,4 @@
-# Hypothese toetsen I
+# Hypothese toetsen
 <!--REF\label{/module-3/hypothese-toetsen}-->
 
 1. Ordered TOC
@@ -102,10 +102,10 @@ Na het kiezen van het significantieniveau, bepalen (of meten) we de *p-waarde* b
 
 <!--De p-waarde is dus eigenlijk het laagste niveau van significantie waarop de nulhypothese verworpen kan worden. vinden we bijvoorbeeld een p-waarde van 10%-->   
 
-Er zijn verscheidene methodes voor het hypothese toetsen. In deze sectie behandelen we het bepalen van de p-waarde voor een Normaal verdeelde dataset, met de zogenoemde 
+Er zijn verscheidene methodes voor het hypothese toetsen. In deze sectie behandelen we het bepalen van de p-waarde voor een normaalverdeelde dataset, met de zogenoemde 
 *z-toets*. 
 
-Ook voor data met een andere distributie kan de p-waarde bepaald worden via de z-toets voor een Normale verdeling zolang de kansdichtheidsdistributie van de test-statistiek bekend is. 
+Ook voor data met een andere distributie kan de p-waarde bepaald worden via de z-toets voor een normaalverdeling zolang de kansdichtheidsdistributie van de test-statistiek bekend is. 
 
 
 Afhankelijk van de manier waarop de nulhypothese en alternatieve hypothese opgesteld zijn, bepalen we de *eenzijdige overschrijdingskans* of de *tweezijdige overschrijdingskans*. Is de nulhypothese opgesteld met de formulering 'is gelijk aan' of 'is ongelijk aan', dan bepalen we de tweezijdige overschrijdingskans. Is de nulhypothese opgesteld met de formulering 'groter/kleiner dan' of 'groter/kleiner of gelijk aan' dan is het noodzakelijk om de eenzijdige overschrijdingskans te bepalen. Dus:
@@ -134,7 +134,7 @@ Afhankelijk van de manier waarop de nulhypothese en alternatieve hypothese opges
 Hebben we bijvoorbeeld de nulhypothese dat het percentage mensen met blauwe ogen geen 50% is, dan -->
 
 Zoals eerder vermeld geeft de p-waarde de kans aan dat de waargenomen uitkomst gevonden kan worden onder de aanname dat de nulhypothese correct is. 
-De p-waarde is dus gelijk aan een zeker oppervlak onder de Normaalkromme. Deze kun je berekenen met de $$z$$-score.
+De p-waarde is dus gelijk aan een zeker oppervlak onder de normaalverdeling. Deze kun je berekenen met de $$z$$-score.
 
 
 ## Conclusie trekken
@@ -150,7 +150,7 @@ Dit bekijken we aan de hand van een paar voorbeelden:
 >
 > Bij voorbaat kiezen we als significantieniveau $$\alpha=5\%$$.
 >
-> We meten de staartlengte van 300 lapjeskatten in Nederland (met alle gevolgen van dien voor de onderzoekers), en zetten het resultaat uit in een histogram. Dit resulteert in een Normale verdeling met gemiddelde $$\mu=25$$ cm en een standaardafwijking $$5$$ cm.
+> We meten de staartlengte van 300 lapjeskatten in Nederland (met alle gevolgen van dien voor de onderzoekers), en zetten het resultaat uit in een histogram. Dit resulteert in een normaalverdeling met gemiddelde $$\mu=25$$ cm en een standaardafwijking $$5$$ cm.
 >
 > De nulhypothese stelde dat de lengte van de staart van een volgroeide lapjeskat kleiner is dan 10 cm. We bepalen dus de p-waarde die hierbij hoort:
 >
@@ -173,7 +173,7 @@ Het is goed om te beseffen dat we **niet** kunnen zeggen dat onze alternatieve h
 >
 > Bij voorbaat kiezen we als significantieniveau $$\alpha=5\%$$.
 >
-> We meten de lengte van 500 Nederlandse vrouwen boven de 18 jaar. De resultaten volgen een Normale verdeling met gemiddelde $$\mu=165$$ cm en een standaardafwijking $$10$$ cm.
+> We meten de lengte van 500 Nederlandse vrouwen boven de 18 jaar. De resultaten volgen een normaalverdeling met gemiddelde $$\mu=165$$ cm en een standaardafwijking $$10$$ cm.
 >
 > De nulhypothese stelde dat de gemiddelde lengte van de Nederlandse vrouwen hoger is dan 180 cm. We bepalen dus de p-waarde die hierbij hoort:
 >

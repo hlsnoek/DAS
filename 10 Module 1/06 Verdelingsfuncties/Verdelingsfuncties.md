@@ -118,7 +118,7 @@ In het figuur hier<!--FIG , in Fig. \ref{fig:BinomiaalDistributie},--> zie je ee
 Het voorbeeld van daarnet is uitgedrukt in de oranje lijn. Kijk ook eens goed naar de blauwe lijn. De kans $$p=1$$ zegt dat de uitkomst altijd 'succes' is. Als je het experiment twee keer uitvoert, zijn ze dus gegarandeerd allebei succesvol. En de kans is 0 dat je maar 1 uit 2 $$(n=2,k=1)$$ positieve uitslagen hebt. Dat kan immers ook niet, je kunt alleen maar succes hebben, er bestaan in dit geval geen andere uitslagen van het experiment.
 
 
-### Poisson
+### Poisson-verdeling
 <a name="Poisson"></a>
 De Poisson-verdeling is een discrete verdelingsfunctie die, in veel gevallen, de onzekerheid weergeeft op tel-experimenten (experimenten waarbij je het aantal gebeurtenissen telt). Het aantal geobserveerde gebeurtenissen ($$k$$) is gerelateerd aan het verwachte aantal gebeurtenissen ($$\lambda$$) via de Poisson-verdeling: 
 
@@ -137,25 +137,25 @@ Dat is ook geen toeval, de Poisson-vergelijking is een speciale vorm van de bino
 
 
 
-### Normaal (ofwel Gauss)
+### Normaal-verdeling (ookwel Gauss)
 <a name="Normaal"></a>
 Stochastische variabelen zijn normaalverdeeld (ook wel Gaussisch) als ze door de volgende functie worden beschreven:
 
 $${\displaystyle f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{-\frac{1}{2}(\frac{x-\mu}{\sigma})^2} }.$$
 
-De functie heeft twee parameters, $$\mu$$ en $$\sigma$$, de notatie is niet toevallig. De verwachtingswaarde van de Normaalverdeling is precies $$\mu$$ en de standaardafwijking is precies $$\sigma$$. <!--Dat is zeker geen toevalligheid.--> 
+De functie heeft twee parameters, $$\mu$$ en $$\sigma$$, de notatie is niet toevallig. De verwachtingswaarde van de normaalverdeling is precies $$\mu$$ en de standaardafwijking is precies $$\sigma$$. <!--Dat is zeker geen toevalligheid.--> 
 
-Over de mathematische beginselen van de Normale verdelingsfunctie gaan we hier verder niet in. Het is wel goed om te weten dat de Normale verdelingsfunctie zonder twijfel de meest belangrijke functie is in de statistische data analyse. De verdelingsfunctie komt erg vaak voor. Dat is geen toevalligheid, we zullen later in module 3 zien waarom dit zo is.
+Over de mathematische beginselen van de normaalverdelingsfunctie gaan we hier verder niet in. Het is wel goed om te weten dat de normaalverdelingsfunctie zonder twijfel de meest belangrijke functie is in de statistische data analyse. De verdelingsfunctie komt erg vaak voor. Dat is geen toevalligheid, we zullen later in module 3 zien waarom dit zo is.
 
 
 
-In het figuur hier<!--FIG , Fig. \ref{fig:NormaleDistributie}--> zie je enkele voorbeelden van de Normale verdeling met verschillende waarden voor $$\mu$$ en $$\sigma$$. 
+In het figuur hier<!--FIG , Fig. \ref{fig:NormaleDistributie}--> zie je enkele voorbeelden van de normaalverdeling met verschillende waarden voor $$\mu$$ en $$\sigma$$. 
 
 ![Normaalverdeelde kansdichtheidsverdelingen.](NormaleDistributie.png){:width="60%"}
 
-Het is goed om op te merken dat de Normaalverdeling een symmetrische continue verdeling is. Bij de Normaalverdeling zijn de meeste uitkomstwaarden gegroepeerd rond het gemiddelde en hoe meer we van het gemiddelde afwijken, des te kleiner de kans is dat we een meetwaarde aantreffen.
+Het is goed om op te merken dat de normaalverdeling een symmetrische continue verdeling is. Bij de normaalverdeling zijn de meeste uitkomstwaarden gegroepeerd rond het gemiddelde en hoe meer we van het gemiddelde afwijken, des te kleiner de kans is dat we een meetwaarde aantreffen.
 
 
-Voorbeelden van Normaalverdelingen vinden we overal om ons heen. De verdeling van lichaamslengtes van mensen (of bijvoorbeeld olifanten), de grootte van zandkorrels op een strand, de luminositeit van sterren in het melkwegstelsel. 
+Voorbeelden van normaalverdelingen vinden we overal om ons heen. De verdeling van lichaamslengtes van mensen (of bijvoorbeeld olifanten), de grootte van zandkorrels op een strand, de luminositeit van sterren in het melkwegstelsel. 
 
 

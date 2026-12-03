@@ -77,7 +77,7 @@ $$\displaystyle{ Var(G_n) = Var\left( \frac{S_n}{n}\right)  = \frac{Var\left( S_
 > Dit is een belangrijk resultaat. Het zegt dat we het gemiddelde van een steekproef steeds beter kennen als we meer metingen verrichten. 
 
 
-Denk bijvoorbeeld aan de ton met N kogels waarvan de massa's van de kogels een Normale distributie hebben met een gemiddelde $$\mu$$ en een standaardafwijking $$\sigma$$. De onzekerheid op het bepaalde gemiddelde massa van een steekproef is dan gelijk aan $$\sigma/\sqrt{n}$$. Hoe meer kogels we wegen en meenemen in het berekende steekproefgemiddelde, hoe nauwkeuriger we dit gemiddelde kennen. 
+Denk bijvoorbeeld aan de ton met N kogels waarvan de massa's van de kogels een normaalverdeling hebben met een gemiddelde $$\mu$$ en een standaardafwijking $$\sigma$$. De onzekerheid op het bepaalde gemiddelde massa van een steekproef is dan gelijk aan $$\sigma/\sqrt{n}$$. Hoe meer kogels we wegen en meenemen in het berekende steekproefgemiddelde, hoe nauwkeuriger we dit gemiddelde kennen. 
 
 
 ## De wet van grote aantallen
