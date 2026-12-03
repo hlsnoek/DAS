@@ -9,7 +9,7 @@ We hebben in het hoofdstuk [De Centrale Limietstelling](/module-3/de-centrale-li
 
 ## De normaalverdeling
 
-Allereerst herhalen we de formule die jullie ook al in Module 1 hebben gezien. De normaalverdeling is gedefinieerd als:
+Allereerst herhalen we de formule die jullie al in module 1 hebben gezien. De normaalverdeling is gedefinieerd als:
 
 $${\Large \displaystyle f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{-\frac{1}{2}\left( \frac{x-\mu}{\sigma} \right)^2} .}$$
 
@@ -19,19 +19,19 @@ In de figuur hieronder, <!--FIG \ref{fig:NormaleDistributie2},--> zie je enkele 
 
 ![De normaalverdeling.](NormaleDistributie2.png){:width="60%"}
 
-Zoals je ziet is er geen verband tussen het gemiddelde $$\mu$$ en de standaardafwijking $$\sigma$$, zoals bijvoorbeeld bij de Poisson-verdeling wel het geval is. 
+Zoals je ziet is er geen verband tussen het gemiddelde $$\mu$$ en de standaardafwijking $$\sigma$$, in tegenstelling tot bijvoorbeeld bij de Poisson-verdeling. 
 
 > **Voorbeeld** 
 > Stel dat we een meting doen van $$L$$ en we kennen het populatiegemiddelde $$\mu_L = 10.0$$ cm met een spreiding van $$\sigma_L = 2.0$$ cm. De kans dat we een meting doen die $$L=4.0$$ cm oplevert is dan niet zo groot. Als de spreiding rond het populatiegemiddelde daarentegen groter is, bijvoorbeeld $$\sigma=5.0$$ cm dan is de kans veel groter dat de meting een uitkomst van $$L=4.0$$ cm geeft. 
 
-Als de uitkomsten uit een experiment normaalverdeeld zijn, en we kennen $$\mu$$ en $$\sigma$$, dan kunnen we de kans op een bepaalde uitkomst exact berekenen. Hoe grotere de afstand tot $$\mu$$, hoe kleiner de kans op dat meetresultaat. Hoe groter de standaardafwijking $$\sigma$$, hoe meer verspreid de meetuitkomsten zijn en hoe groter de kans op een uitkomst met een grotere afstand ten opzichte van het gemiddelde $$\mu$$. 
+Als de uitkomsten uit een experiment normaalverdeeld zijn, en we kennen $$\mu$$ en $$\sigma$$, dan kunnen we de kans op een bepaalde uitkomst exact berekenen. Hoe groter de afstand tot $$\mu$$, hoe kleiner de kans op dat meetresultaat. Hoe groter de standaardafwijking $$\sigma$$, hoe meer verspreid de meetuitkomsten zijn en hoe groter de kans op een uitkomst met een grotere afstand ten opzichte van het gemiddelde $$\mu$$. 
 Deze uitkomstkansen kunnen we exact berekenen met behulp van de normaalverdeling. 
 
 
 
-## De z-score en waarschijnlijkheden
+## De z-score en kansen
 
-Om de kans op een bepaalde meetuitkomst uit te drukken maken we gebruik van de oppervlaktes onder de normaalverdeling. 
+Om de kans op een bepaalde meetuitkomst uit te drukken maken we gebruik van de oppervlakken onder de normaalverdeling. 
 
 
 ![Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$x < d$$ te vinden.](NormaalLinks.png){:width="90%"}
@@ -44,12 +44,12 @@ Het oppervlak onder de normaalverdeling behorende bij de kans $$P(x < d)$$ om ee
 Het oppervlak onder de normaalverdeling behorende bij de kans $$P(x > d)$$ om een uitkomst $$x$$ boven een drempelwaarde $$d$$ te vinden, is hier schematisch weergegeven <!--FIG in figuur \ref{fig:NormaalRechts}-->. Dit noemen we ook wel de *rechtszijdige overschrijding* en we berekenen hier de zogenoemde *bovenkans*.
  
 
-Het oppervlak onder de kromme van een normaalverdeling is lastig uit te rekenen, zie bijvoorbeeld de uitleg op [wikipedia](https://en.wikipedia.org/wiki/Gaussian_integral). We maken hierom een tussenstap en berekenen eerst een $$z$$-score die we met behulp van een tabel kunnen uitrekenen. 
-Stel een dataset is normaalverdeeld met gemiddelde $$\mu$$ en standaardafwijking $$\sigma$$, de $$z$$-score voor een bepaalde gemeten uitkomst boven een drempelwaarde $$d$$, is dan gelijk aan:
+Het oppervlak onder de kromme van een normaalverdeling is lastig uit te rekenen, zie bijvoorbeeld de uitleg op [Wikipedia](https://en.wikipedia.org/wiki/Gaussian_integral). We maken daarom een tussenstap en berekenen eerst een $$z$$-score die we met behulp van een tabel kunnen uitrekenen. 
+Stel een dataset is normaalverdeeld met gemiddelde $$\mu$$ en standaardafwijking $$\sigma$$, de $$z$$-score voor een bepaalde gemeten uitkomst, is dan gelijk aan:
 
-$$z = \frac{d-\mu}{\sigma}.$$  
+$$z = \frac{x-\mu}{\sigma}.$$  
 
-De kans om een uitkomst $$x < d$$ te vinden is gelijk aan:
+De kans om een uitkomst $$x$$ onder een bepaalde drempelwaarde $$d$$ te vinden is dan gelijk aan:
 
 $$P(x < d) = P\left( z<\frac{d-\mu}{\sigma} \right)$$
 
@@ -65,11 +65,11 @@ Dit kun je zelf nagaan door schetsen te maken van de bijbehorende oppervlakken o
 Hieronder laten we in twee voorbeelden zien hoe je deze methode toepast.
 
 
-> **Voorbeeld Onderkans:** Een stochast $$x$$ is normaalverdeeld met gemiddelde $$\mu = 20$$ en standaardafwijking $$\sigma=2$$. De kans op een uitkomst $$x$$ die onder een drempelwaarde ligt van $$d=16$$, is nu gelijk aan
+> **Voorbeeld Onderkans:** Een stochast $$x$$ is normaalverdeeld met gemiddelde $$\mu = 20$$ en standaardafwijking $$\sigma=2$$. De kans op een uitkomst $$x$$ die onder een drempelwaarde $$d=16$$ ligt, is nu gelijk aan
 > 
 > $$\begin{aligned} P(x<16) &= P\left( z<\frac{d-\mu}{\sigma}\right) \\ &= P\left(z<\frac{16-20}{2}\right) \\ &= P(z<-2). \end{aligned}$$
 >
-> Dit is een linkszijdige overschrijding. In de z-score tabel kunnen we nu de bijbehorende kans opzoeken. Dit is $$P(z<-2) = 0.02275$$.
+> Dit is een linkszijdige overschrijding. In de z-score-tabel kunnen we nu de bijbehorende kans opzoeken. Dit is $$P(z<-2) = 0.02275$$.
 > We schrijven dus 
 >
 > $$P(x<16) = P\left(z<\frac{d-\mu}{\sigma}\right) = 0.02275.$$
@@ -84,7 +84,7 @@ Hieronder laten we in twee voorbeelden zien hoe je deze methode toepast.
 > 
 > $$\begin{aligned}P(x>22) &= 1-P(x<22) \\ &= 1-P\left(z<\frac{d-\mu}{\sigma}\right) \\ &= 1 - P\left(z<\frac{22-20}{2}\right) \\ &= 1 - P(z<1).\end{aligned}$$
 >
-> Dit is een rechtszijdige overschrijding. In de z-score tabel kunnen we nu de bijbehorende kans opzoeken, deze is $$P(z<1) = 0.84134$$.
+> Dit is een rechtszijdige overschrijding. In de z-score-tabel kunnen we nu de bijbehorende kans opzoeken, deze is $$P(z<1) = 0.84134$$.
 We schrijven dus 
 >
 > $$P(x>22) = 1 - P\left(z<\frac{d-\mu}{\sigma}\right) = 1-0.84134 = 0.15866.$$
@@ -95,9 +95,9 @@ We schrijven dus
 
 
 
-Bij een tweezijdige overschrijdingskans bereken we de absolute afstand $$\Delta$$ tot het gemiddelde $$\mu$$ heeft. We berekenen deze tweezijdige overschrijdingkans door de linkszijdige en rechtszijdige kansen op te tellen:
+Bij een tweezijdige overschrijdingskans berekenen we de absolute afstand $$\Delta$$ tot het gemiddelde $$\mu$$. We berekenen deze tweezijdige overschrijdingkans door de linkszijdige en rechtszijdige kansen op te tellen:
 
-$${\displaystyle \begin{aligned}P(|x-\mu|>\delta) &= P\left(z<\frac{\mu - \Delta}{\sigma}\right) + P\left(z>\frac{\mu + \Delta}{\sigma} \right)\\ &= 2\cdot P\left( z>\frac{\mu+\Delta}{\sigma} \right). \end{aligned}}$$ 
+$${\displaystyle \begin{aligned}P(|x-\mu|>\Delta) &= P\left(z<\frac{- \Delta}{\sigma}\right) + P\left(z>\frac{\Delta}{\sigma} \right)\\ &= 2\cdot P\left( z>\frac{\Delta}{\sigma} \right). \end{aligned}}$$ 
 
 
 Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$|x - \mu|> \Delta$$ te vinden, is hier schematisch weergegeven
@@ -111,7 +111,7 @@ Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$
 > 
 > $$\begin{aligned} P(|x-\mu| > 2) &= 2 \times P\left(z > \frac{\mu + \Delta}{\sigma}\right) \\  &= 2 \times P\left(z > \frac{2}{4}\right) \\  &= 2\times P\left( z > 0.5 \right).  \end{aligned}$$ 
 > 
-> In de z-score tabel kunnen we nu de bijbehorende kans opzoeken, deze is $$2\times P\left( z > 0.5 \right)=(2 \times 0.30854) = 0.61708$$.
+> In de z-score-tabel kunnen we nu de bijbehorende kans opzoeken, deze is $$2\times P\left( z > 0.5 \right)=(2 \times 0.30854) = 0.61708$$.
 > We schrijven  
 >
 > $$P(|x - \mu| > \Delta) =  0.61708.$$
