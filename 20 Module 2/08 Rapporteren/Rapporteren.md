@@ -94,12 +94,11 @@ Vermijd in elk geval:
 *   **te vage termen**: "heel significant" (significant heeft in de statistiek een specifieke betekenis, die later terugkomt), "een groot effect" (groot ten opzichte van wat?);
 *   **causale claims zonder mechanisme**: "x veroorzaakt y" alleen als je een plausibel mechanisme kunt geven.
 
-### Voorbeeld: formuleringen beoordelen
-
-![Een voorbeeld van een staafdiagram.](stekkerautos-1-januari.png){:width="60%"}<br>
-
-Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
-
+> **Voorbeeld: formuleringen beoordelen**
+> ![Een staafdiagram met het aantal hybride/elekstrische auto's in Nederland uitgezet per jaar.](stekkerautos-1-januari.png){:width="60%"}<br>
+> 
+> Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
+>
 > a. "Elektrisch rijden is de toekomst."<br>
 > b. "Het aantal elektrische auto's in bezit in Nederland neemt toe over de weergegeven periode."<br>
 > c. "Er is een correlatie tussen het jaar en het aantal auto's."<br>
