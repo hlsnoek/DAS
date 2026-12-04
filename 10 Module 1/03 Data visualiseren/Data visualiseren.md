@@ -59,7 +59,7 @@ Voor het weergeven van grafieken en scatterplots in wetenschappelijke rapporten 
 Als je de incidentie (of frequentie) van meetwaarden wilt laten zien dan gebruik je een histogram of staafdiagram. 
 Een **staafdiagram** gebruik je als de meetwaarden discreet zijn gecategoriseerd, bijvoorbeeld in het autotype of per kleur. Een **histogram** gebruik je voor grootheden die numeriek geordend kunnen worden, zoals bijvoorbeeld een grootheid met integer of continue waarden.
 
-> **Voorbeeld van een staafdiagram** In dit staafdiagram laten we het aantal hybride/elektrische auto's zien die in Nederland in verschillende jaren in omloop waren. De categorieën hybride/plug-in hybride en volledig elektrisch zijn geen numerieke waarden en worden in  een staafdiagram weergegeven. 
+> **Voorbeeld van een staafdiagram** In dit staafdiagram laten we het aantal plug-inhybride/elektrische auto's zien die in Nederland in verschillende jaren in omloop waren. De categorieën plug-inhybride en volledig elektrisch zijn geen numerieke waarden en worden in  een staafdiagram weergegeven. 
 >
 > ![Een voorbeeld van een staafdiagram.](autos-in-nederland.png){:width="60%"}<br>
 

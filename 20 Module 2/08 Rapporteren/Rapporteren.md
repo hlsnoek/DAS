@@ -4,15 +4,15 @@
 1. Ordered TOC
 {:toc}
 
-In dit hoofdstuk leren we hoe je wetenschappelijke resultaten goed onder woorden brengt. Tot nu toe heb je geleerd hoe je data visualiseert, hoe je statistieken berekent en hoe je met onzekerheden rekent. Maar uiteindelijk moet je je resultaten ook *rapporteren*: in een verslag, in een antwoord op een opgave, of later in je bachelor in een wetenschappelijk artikel. De bewoording is daarbij minstens zo belangrijk als de grafiek of de berekening zelf.
+In dit hoofdstuk leren we hoe je wetenschappelijke resultaten goed onder woorden brengt. Tot nu toe heb je geleerd hoe je data visualiseert, hoe je statistieken berekent en hoe je met onzekerheden rekent. Maar uiteindelijk moet je je resultaten ook *rapporteren*: in een verslag, in een antwoord op een opgave, of later voor je bachelorproject. De bewoording is daarbij minstens zo belangrijk als de grafiek of de berekening zelf.
 
 ## Waarom bewoording ertoe doet
 
 Stel dat je de radioactiviteit van een banaan hebt gemeten en je wilt dit resultaat rapporteren. Er zijn verschillende manieren om dat te doen:
 
-> *"We hebben aangetoond dat bananen radioactief zijn."*<br>
+> *"Het experiment toont aan dat bananen radioactief zijn."*<br>
 > *"Het lijkt er een beetje op dat de banaan misschien iets radioactief zou kunnen zijn."*<br>
-> *"We meten een activiteit van 120 ± 11 tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."*<br>
+> *"In het experiment is een activiteit gemeten van 120 ± 11 tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."*<br>
 
 De eerste zin is te sterk: één meting *toont* niets aan. De tweede is te zwak: je hebt een duidelijk signaal gemeten en dat mag je zeggen. De derde zin is de juiste: het resultaat wordt genoemd mét onzekerheid, en de conclusie is voorzichtig maar duidelijk.
 
@@ -63,12 +63,12 @@ Je kunt een grafiek beschrijven in vier stappen:
 
 In het hoofdstuk [Metingen en onzekerheid](/module-1/meetonzekerheid) heb je geleerd dat je een resultaat noteert als centrale waarde plus onzekerheid. In lopende tekst verwoord je dat als volgt:
 
-> **Goed:** "We meten een lengte van 7.60 ± 0.10 cm." of: "De gemiddelde lengte is 7.60 cm met een onzekerheid van 0.10 cm."<br>
+> **Goed:** "De gemiddelde lengte is 7.60 cm met een onzekerheid van 0.10 cm."<br>
 > **Fout:** "De lengte is 7.6 cm." (De onzekerheid is verdwenen, en de lezer kan niet zien hoe nauwkeurig de meting is.)
 
 Soms is de relatieve fout handiger, zoals bij het vergelijken van metingen in een verschillende orde van grootte:
 
-> "De snelheid van het vliegtuig hebben we bepaald op 803 ± 3 km/h, een relatieve onzekerheid van 0.4%. De meting van de hardloper (18.3 ± 0.2 km/h) is met een relatieve onzekerheid van 1% juist minder nauwkeurig."
+> "De snelheid van het vliegtuig is bepaald op 803 ± 3 km/h, een relatieve onzekerheid van 0.4%. De meting van de hardloper (18.3 ± 0.2 km/h) is met een relatieve onzekerheid van 1% juist minder nauwkeurig."
 
 De onzekerheid vermeld je in de tekst op dezelfde manier als in de notatie-afspraken: met twee significante cijfers, en het resultaat met dezelfde precisie als de onzekerheid. Als je uit meerdere onzekerheden hebt gecombineerd met foutenpropagatie, vermeld dan kort welke onzekerheden het sterkst bijdragen:
 
@@ -78,7 +78,7 @@ De onzekerheid vermeld je in de tekst op dezelfde manier als in de notatie-afspr
 
 Niet elke waarneming rechtvaardigt dezelfde conclusie. Gebruik de volgende *ladder van voorzichtigheid*, van voorzichtig naar sterk:
 
-1.  "We zien een correlatie tussen x en y."
+1.  "Er is een correlatie tussen x en y."
 2.  "Dit suggereert een verband tussen x en y."
 3.  "Dit wijst op / is consistent met ..."
 4.  "Dit ondersteunt de hypothese dat ..."
@@ -94,9 +94,9 @@ Vermijd in elk geval:
 *   **te vage termen**: "heel significant" (significant heeft in de statistiek een specifieke betekenis, die later terugkomt), "een groot effect" (groot ten opzichte van wat?);
 *   **causale claims zonder mechanisme**: "x veroorzaakt y" alleen als je een plausibel mechanisme kunt geven.
 
-### Voorbeeld: formuleringen oordelen
+### Voorbeeld: formuleringen beoordelen
 
-![Een voorbeeld van een staafdiagram.](autos-in-nederland2.png){:width="60%"}<br>
+![Een voorbeeld van een staafdiagram.](stekkerautos-1-januari.png.png){:width="60%"}<br>
 
 Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
 
@@ -104,24 +104,23 @@ Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederla
 > b. "Het aantal elektrische auto's in bezit in Nederland neemt toe over de weergegeven periode."<br>
 > c. "Er is een correlatie tussen het jaar en het aantal auto's."<br>
 
-Antwoord: b en c zijn correct (b beschrijft de figuur, c is de voorzichtige verband-formulering). Antwoord a is geen wetenschappelijke uitspraak over de data: het is een mening die niet uit de figuur volgt. Antwoord b geeft de meeste informatie en heeft daardoor de voorkeur.
+Antwoord: Antwoord a is geen wetenschappelijke uitspraak over de data: het is een mening die niet uit de figuur volgt. Antwoord b geeft de meeste informatie en heeft daardoor de voorkeur. Antwoord c is niet volledig: het geeft geen informatie over het interval en ook is het weinig specifiek, de stelling dat er een correlatie is te zwak. 
 
 ## Van figuur naar lopende tekst
 
 Een goede resultatenparagraaf heeft een vaste opbouw:
 
-1.  **Wat is gemeten en hoe.** Eén zin over de methode ("We hebben met een Geiger-Müllertelbuis de activiteit gemeten in intervallen van 2 minuten.").
+1.  **Wat is gemeten en hoe.** Eén zin over de methode ("Met een Geiger-Müllertelbuis is de activiteit gemeten in intervallen van 2 minuten.").
 2.  **Wat zie je.** Eén à twee zinnen over het resultaat, met verwijzing naar de figuur en de trend ("Figuur 2 toont ...").
 3.  **Welke onzekerheid.** Eén zin met de meetwaarde en de onzekerheid.
 4.  **Wat concluderen we.** Eén zin op de juiste trede van de ladder.
 
 Voorbeeld van een complete resultatenparagraaf, over de halfwaardedikte-proef uit [de opdracht uit module 1](/opdrachten-module-1/halfwaardedikte):
 
-> "We hebben de intensiteit van een gamma-bron gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 2 minuten, waarbij we tussen bron en telbuis loodplakken plaatsten met een dikte van 0.3 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het lood, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in lood. We bepalen de halfwaardedikte als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder lood, en vinden 3.2 ± 0.2 cm."
+> "De intensiteit van een gamma-bron is gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 2 minuten, waarbij er tussen bron en telbuis loodplakken geplaatst zijn met een dikte van 0.3 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het lood, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in lood. De halfwaardedikte is bepaald als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder lood, en vinden 3.2 ± 0.2 cm."
 
 ### Veelgemaakte fouten
 
-*   Zinnen zonder onderwerp of met te veel passieve constructies ("Het is gemeten door ons..." → "We hebben gemeten...").
 *   Getallen zonder eenheden in de tekst.
 *   De onzekerheid weglaten "omdat de zin anders zo lang wordt".
 *   Conclusies buiten het gemeten interval extrapoleren.
