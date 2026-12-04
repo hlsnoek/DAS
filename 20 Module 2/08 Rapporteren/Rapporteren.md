@@ -96,7 +96,7 @@ Vermijd in elk geval:
 
 ### Voorbeeld: formuleringen beoordelen
 
-![Een voorbeeld van een staafdiagram.](stekkerautos-1-januari.png.png){:width="60%"}<br>
+![Een voorbeeld van een staafdiagram.](stekkerautos-1-januari.png){:width="60%"}<br>
 
 Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
 

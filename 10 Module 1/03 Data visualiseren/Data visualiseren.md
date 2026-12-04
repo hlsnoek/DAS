@@ -61,7 +61,7 @@ Een **staafdiagram** gebruik je als de meetwaarden discreet zijn gecategoriseerd
 
 > **Voorbeeld van een staafdiagram** In dit staafdiagram laten we het aantal plug-inhybride/elektrische auto's zien die in Nederland in verschillende jaren in omloop waren. De categorieën plug-inhybride en volledig elektrisch zijn geen numerieke waarden en worden in  een staafdiagram weergegeven. 
 >
-> ![Een voorbeeld van een staafdiagram.](autos-in-nederland.png){:width="60%"}<br>
+> ![Een voorbeeld van een staafdiagram.](stekkerautos-1-januari.png){:width="60%"}<br>
 
 Bij het weergeven van data in een histogram wordt de data gegroepeerd in intervallen. De breedte van de staven (in het vervolg 'bins' genoemd) geeft de breedte van de intervallen. 
 
