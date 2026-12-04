@@ -22,7 +22,6 @@ README.md
 
 14 Tussentoets I/10 Inhoud/Inhoud.md
 
-
 20 Module 2/00 Introductie/Introductie.md
 20 Module 2/03 Wet van Grote Aantallen/Wet van Grote Aantallen.md	
 20 Module 2/04 Meerdimensionale data/Theorie 2D datasets.md		
@@ -42,7 +41,7 @@ README.md
 30 Module 3/06 Kleinste kwadraten/KleinsteKwadraten.md		   
 30 Module 3/08 Chi-2/Chi-kwadraat.md				   
 30 Module 3/10 Hypothese toetsen/HypotheseToetsen.md		   
-30 Module 3/12 DeWald/Theorie.md
+30 Module 3/12 De chikwadraat toets/Theorie.md
 32 Opdrachten Module 3/00 Opdrachten/Opdrachten.md		   
 32 Opdrachten Module 3/10 GroteAantallenIII/GroteAantallenIII.md   
 32 Opdrachten Module 3/20 HalfwaardedikteIII/HalfwaardedikteIII.md
