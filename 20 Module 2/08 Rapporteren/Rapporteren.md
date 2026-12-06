@@ -1,5 +1,5 @@
 #Resultaten rapporteren
-<!--REF\label{/module-2/Rapporteren}-->
+<!--REF\label{/module-2/rapporteren}-->
 
 1. Ordered TOC
 {:toc}
