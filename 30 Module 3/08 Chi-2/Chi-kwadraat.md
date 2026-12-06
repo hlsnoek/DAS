@@ -102,15 +102,15 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 
 > **Voorbeeld 1** Stel dat we een dataset hebben met 10 gemeten waarden. We proberen twee functies uit:
 > 
-> * $$f_1(x;a,b) = a\cdot x +b,$$ 
-> * $$f_2(x;a) = a\cdot x.$$
+> * $$f_1(x;a,b) = a\cdot x +b,$$  
+> * $$f_2(x;a) = a\cdot x.$$  
 > 
 > Als geminimaliseerde $$\chi^2$$ voor de twee functies vinden we: $$\chi^2_1 = 4.0$$ en $$\chi^2_2 = 13.0$$. 
 > 
 > De AIC voor de twee functies zijn nu: 
 > 
->  * $$AIC_1 = 4.0 + 4 + 12/7 = 9.7$$
->  * $$AIC_2 = 13.0 + 2 + 4/8 = 15.5.$$
+>  * $$AIC_1 = 4.0 + 4 + 12/7 = 9.7$$  
+>  * $$AIC_2 = 13.0 + 2 + 4/8 = 15.5.$$  
 > 
 > Op basis van het Akaike-informatiecriterium zou je functie $$f_1$$ kiezen. 
 
@@ -118,8 +118,8 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 
 > **Voorbeeld 2** Stel dat we een dataset hebben met 10 gemeten waarden. We proberen twee functies uit:
 > 
-> - $$f_1(x;a,b) = a\cdot x +b,$$ 
-> - $$f_2(x;a) = a\cdot x.$$
+> - $$f_1(x;a,b) = a\cdot x +b$$, 
+> - $$f_2(x;a) = a\cdot x$$.
 > 
 > Als geminimaliseerde $$\chi^2$$ voor de twee functies vinden we: $$\chi^2_1 = 6.0$$ en $$\chi^2_2 = 9.0$$.
 > 
