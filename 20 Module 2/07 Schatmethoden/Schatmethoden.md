@@ -37,7 +37,7 @@ De zuiverheid van een schatter wordt gedefinieerd als:
 
 $$b = E(\bar{x}) - \mu$$
 
-Waarbij $$b$$ de onzuiverheid is, $$E(\bar{x})$$ de verwachtingswaarde van de schatter en $$\mu$$ het populatiegemiddelde die we willen schatten. $$ Een schatter met $$b\isnot 0$$ noemen we onzuiver of vertekend (Engels: biased).
+Waarbij $$b$$ de onzuiverheid is, $$E(\bar{x})$$ de verwachtingswaarde van de schatter en $$\mu$$ het populatiegemiddelde die we willen schatten. Een schatter met $$ b \neq 0 $$ noemen we onzuiver of vertekend (Engels: biased).
 Voor het woord onzuiverheid gebruiken we ook wel *vertekend*. 
 
 Een goede schatter is zuiver. Dat wil zeggen dat de verwachtingswaarde van de schatter gelijk is aan de populatiegrootheid.

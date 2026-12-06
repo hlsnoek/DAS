@@ -39,7 +39,7 @@ $$P(\text{A of B}) = P(A) + P(B) - P(\text{A en B}).$$
 
 > **Voorbeeld** De kans dat een getrokken kaart rood is en een zes als uitkomst heeft is $$\frac{2}{52}$$. De kans dat een getrokken kaart óf rood is óf een zes is nu gelijk aan 
 > 
-> $$P\left(\text{rood}\right) + P\left({\text{zes}\right) - P\left(\text{rood en zes}\right) = \frac{1}{2} + \frac{4}{52} - frac{2}{52} = \frac{28}{52}.$$
+> $$P\left(\text{rood}\right) + P\left(\text{zes}\right) - P\left(\text{rood en zes}\right) = \frac{1}{2} + \frac{4}{52} - frac{2}{52} = \frac{28}{52}.$$
 
 
 

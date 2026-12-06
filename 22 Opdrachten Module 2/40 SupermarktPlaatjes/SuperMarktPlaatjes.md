@@ -1,6 +1,6 @@
 
-## M3.3 - Supermarktplaatjes \*\*\*
-<!--REF\label{/opdrachten-module-3/supermarktplaatjes}-->
+## M2.4 - Supermarktplaatjes \*\*\*
+<!--REF\label{/opdrachten-module-2/supermarktplaatjes}-->
 
 <!--Voor 2024: verander getallen zodat je ook kan zien wanneer de check met de dubbele plaatjes niet is gedaan in de code-->
 

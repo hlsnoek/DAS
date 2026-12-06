@@ -8,9 +8,9 @@ if not os.path.exists(FigDir):
 
     
 print('\n ***** Find all figures ending with png ****** :') 
-for name in glob.glob('*/*/*png'): 
+for name in glob.glob('/Users/snoek/GitHub/DAS/*/*/*png'): 
     print(name)
-    src = '../'+name
+    src = name
     dst = name[name.rfind('/'):]
 #    print(dst)
     dst = FigDir+dst
@@ -20,9 +20,9 @@ for name in glob.glob('*/*/*png'):
         pass
 
 print('\n ***** Find all figures ending with jpeg ****** :') 
-for name in glob.glob('*/*/*jpeg'): 
+for name in glob.glob('/Users/snoek/GitHub/DAS/*/*/*jpeg'): 
     print(name)
-    src = '../'+name
+    src = name
     dst = name[name.rfind('/'):]
 #    print(dst)
     dst = FigDir+dst
@@ -32,9 +32,9 @@ for name in glob.glob('*/*/*jpeg'):
         pass
 
 print('\n ***** Find all figures ending with jpg ****** :') 
-for name in glob.glob('*/*/*jpg'): 
+for name in glob.glob('/Users/snoek/GitHub/DAS/*/*/*jpg'): 
     print(name)
-    src = '../'+name
+    src = name
     dst = name[name.rfind('/'):]
 #    print(dst)
     dst = FigDir+dst

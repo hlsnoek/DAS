@@ -11,7 +11,7 @@ Je moet minimaal een gemiddelde van een 5,5 halen voor de inleveropdrachten om h
 
 - Alle opdrachten moeten worden ingeleverd. 
 - Als je niet alle opdrachten hebt ingeleverd krijg je geen cijfer voor dit vak en kun je ook niet meedoen aan het hertentamen.
-- Als je een deadline niet haalt trekken we 2 punten van het cijfer voor de opdracht per dag af. Met 1 dag te laat kun je maximaal nog een 8 halen voor een opdracht.
+- Als je een deadline niet haalt trekken we 2 punten van het cijfer voor de opdracht per dag af. Met één dag te laat kun je maximaal nog een 8 halen voor een opdracht.
 
 
 **Inleveren Laptopcollege opdrachten**<br>
@@ -20,11 +20,11 @@ Voor het inleveren van de opgaven maak je gebruik van templates die je vindt bij
 
 **De deadlines van de inleveropdrachten voor DAS 26/27:**
 
-|     | Module 1 | Module 2 | Module 3 | Module 4 |
+|     | Module 1 | Module 2 | Module 3 
 |------|-------|--------|--------|--------|
-| Werkcolleges | LC 1, LC 2 | LC 3, LC 4 | LC 5 | LC 6 | 
-| Deadlines | vr 8 jan 17:30 | vr 15 jan 17:30 | vr 22 jan 17:30 | ma 25 jan 17:30 |
-| Gewicht| 1 | 1 | 1 | 1 |
+| Werkcolleges | LC 1, LC 2 | LC 3, LC 4 | LC 5, LC 6 | 
+| Deadlines | vr 8 jan 17:30 | vr 15 jan 17:30 | vr 22 jan 17:30 | 
+| Gewicht| 1 | 1 | 1 |
 
 
 

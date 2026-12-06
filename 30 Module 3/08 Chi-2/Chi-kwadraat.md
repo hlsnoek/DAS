@@ -91,7 +91,7 @@ Stel dat je een dataset hebt waarvan je niet zeker weet door welke functie deze 
 > Op basis van de vuistregel zou je functie $$f_2$$ kiezen. 
 
 
-Deze vuistregel is echter een grove benadering: de χ²ᵥ-verdeling is niet helemaal symmetrisch rond 1, en vooral voor als functies verschillende aantal vrijheidsgraden hebben kan dat uitmaken. Dit is lastig in te schatten zonder de overschrijdingskansen exact uit te rekenen. 
+Deze vuistregel is echter een grove benadering: de $$\chi^2_\nu$$-verdeling is niet helemaal symmetrisch rond 1, en vooral voor als functies verschillende aantal vrijheidsgraden hebben kan dat uitmaken. Dit is lastig in te schatten zonder de overschrijdingskansen exact uit te rekenen. 
 
 Beter is om dan het Akaike-informatiecriterium te gebruiken om uit te vinden welke functie het beste aan een dataset fit. Stel dat je een dataset hebt waarbij je $$n$$ meetwaarden hebt die je beschreven hebt met een functie met $$p$$ vrije parameters met een geminimaliseerde $$\chi^2$$. Dan heeft het Akaike-informatiecriterium de volgende waarde: 
 

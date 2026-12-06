@@ -156,7 +156,7 @@ Dit bekijken we aan de hand van een paar voorbeelden:
 >
 > $$\begin{aligned}P(\bar{x}\geq 25|H_0) &= P\left( z > \frac{25-10}{5} \right)\\ &= P(z > 3) \end{aligned}$$
 >
-> Als we in de [tabel](https://www.ztable.net/) kijken dan hoort er een waarde van $$0.00135$$ bij deze z-score. In de tabel vinden we P(z < 3) = 0.99865, en dus P(z > 3) = 1 − 0.99865 = 0.00135. Dus:
+> Als we in de [tabel](https://www.ztable.net/) kijken dan hoort er een waarde van $$0.00135$$ bij deze z-score. In de tabel vinden we $$P(z < 3) = 0.99865$$, en dus $$P(z > 3) = 1 - 0.99865 = 0.00135$$. Dus:
 >
 > $$P(\bar{x}\geq 25|H_0) = P(z > 3) = 0.00135$$
 > 

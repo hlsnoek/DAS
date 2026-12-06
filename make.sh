@@ -1,7 +1,9 @@
 #!/bin/sh
 
+print "Run this in programming/dasboek " 
+
 # Merge all md files listed in book.txt
-mdmerge -o DASBoek.md --leanpub book.txt
+~/.venvs/mdmerge/bin/mdmerge -o DASBoek.md --leanpub book.txt
 
 # Make soft links to figures for Latex use later
 python createFigureLinks.py

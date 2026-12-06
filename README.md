@@ -1,15 +1,10 @@
 # Studiewijzer
 <!--REF\label{/syllabus}-->
 
-1. Ordered TOC
-{:toc}
-
-## Data Analyse en Statistiek, Januari 2027
-
 
 Welkom bij het vak Data Analyse en Statistiek. In dit vak leer je de basisprincipes van statistiek en leer je deze toe te passen op realistische gemodelleerde datasets. 
 
-Dit vak bestaat uit 4 hoorcolleges en 6 laptopcolleges. Het vak is opgebouwd in 4 modules. Per module wordt er een opdracht ingeleverd die meetelt voor het eindcijfer. Het vak wordt afgesloten in de vierde week met een tentamen. 
+Dit vak bestaat uit 4 hoorcolleges en 6 laptopcolleges. Het vak is opgebouwd in 3 modules. Per module wordt er een opdracht ingeleverd die meetelt voor het eindcijfer. Het vak wordt afgesloten in de vierde week met een tentamen. 
 Voor dit vak moet je minimaal een 5,5 halen voor zowel het gemiddelde van de inleveropdrachten, als voor het tentamen. Beide onderdelen tellen voor 50% mee in het eindcijfer.
 
 #### Voorbereiding en voorkennis

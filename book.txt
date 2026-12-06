@@ -20,8 +20,6 @@ README.md
 12 Opdrachten Module 1/40 GroteAantallen/GroteAantallen.md		
 12 Opdrachten Module 1/50 Halfwaardedikte/Halfwaardedikte.md		
 
-14 Tussentoets I/10 Inhoud/Inhoud.md
-
 20 Module 2/00 Introductie/Introductie.md
 20 Module 2/03 Wet van Grote Aantallen/Wet van Grote Aantallen.md	
 20 Module 2/04 Meerdimensionale data/Theorie 2D datasets.md		
@@ -32,8 +30,7 @@ README.md
 22 Opdrachten Module 2/10 GroteAantallen/GroteAantallen.md	   
 22 Opdrachten Module 2/22 Reigers/Reigers.md			   
 22 Opdrachten Module 2/30 HalfwaardedikteII/HalfwaardedikteII.md   
-
-24 Tussentoets II/10 Inhoud/InhoudToets2.md			   
+22 Opdrachten Module 2/40 SupermarktPlaatjes/SuperMarktPlaatjes.md
 
 30 Module 3/00 Introductie/Introductie.md			   
 30 Module 3/02 De Centrale Limietstelling/CLT.md		   
@@ -45,16 +42,13 @@ README.md
 32 Opdrachten Module 3/00 Opdrachten/Opdrachten.md		   
 32 Opdrachten Module 3/10 GroteAantallenIII/GroteAantallenIII.md   
 32 Opdrachten Module 3/20 HalfwaardedikteIII/HalfwaardedikteIII.md
-32 Opdrachten Module 3/40 SupermarktPlaatjes/SuperMarktPlaatjes.md 
-34 Tussentoets III/10 Inhoud/InhoudToets3.md			   
+32 Opdrachten Module 3/30 EenNieuwDeeltje/EenNieuwDeeltje.md
+
 
 
 31 Appendix/10 Chi-Kwadraat Toets/ChiKwadraatOverschrijdingskansen.md 
 
-40 Module 4/00 Introductie/Introductie.md			   
 
-42 Opdrachten Module 4/00 Opdrachten/Opdrachten.md		   
-42 Opdrachten Module 4/20 EenNieuwDeeltje/EenNieuwDeeltje.md
 
 
 
