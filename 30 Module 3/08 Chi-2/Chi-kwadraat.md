@@ -62,15 +62,15 @@ Stel dat je een dataset hebt waarvan je niet zeker weet door welke functie deze 
 
 > **Voorbeeld 1** Stel dat we een dataset hebben met 10 gemeten waarden. We proberen twee functies uit: 
 > 
-> - $$f_1(x;a,b) = a\cdot x +b,$$ 
-> - $$f_2(x;a) = a\cdot x.$$
+> - $$f_1(x;a,b) = a\cdot x +b$$,
+> - $$f_2(x;a) = a\cdot x$$.
 > 
 > De geminimaliseerde $$\chi^2$$ voor de twee functies zijn: $$\chi^2_1 = 4.0$$ en $$\chi^2_2 = 13.0.$$  
 > 
 > De $$\chi^2_\nu$$  is voor de twee functies:
 > 
-> - $$\chi^2_{\nu,1} = 4.0/(10-2) = 0.50,$$ 
-> - $$\chi^2_{\nu,2} = 13.0/(10-1) = 1.44.$$
+> - $$\chi^2_{\nu,1} = 4.0/(10-2) = 0.50$$, 
+> - $$\chi^2_{\nu,2} = 13.0/(10-1) = 1.44$$.
 > 
 > Op basis van de vuistregel zou je functie $$f_2$$ kiezen. 
 
@@ -78,15 +78,15 @@ Stel dat je een dataset hebt waarvan je niet zeker weet door welke functie deze 
 
 > **Voorbeeld 2** Stel dat we een dataset hebben met 10 gemeten waarden. We proberen twee functies uit:
 > 
-> - $$f_1(x;a,b) = a\cdot x +b,$$ 
-> - $$f_2(x;a) = a\cdot x.$$
+> - $$f_1(x;a,b) = a\cdot x +b$$, 
+> - $$f_2(x;a) = a\cdot x$$.
 > 
 > De geminimaliseerde $$\chi^2$$ voor de twee functies zijn: $$\chi^2_1 = 6.0$$ en $$\chi^2_2 = 9.0$$.
 > 
 > De $$\chi^2_\nu$$  is voor de twee functies:
 > 
-> - $$\chi^2_{\nu,1} = 6.0/(10-2) = 0.75$$ 
-> - $$\chi^2_{\nu,2} = 9.0/(10-1) = 1.0.$$
+> - $$\chi^2_{\nu,1} = 6.0/(10-2) = 0.75$$, 
+> - $$\chi^2_{\nu,2} = 9.0/(10-1) = 1.0$$.
 > 
 > Op basis van de vuistregel zou je functie $$f_2$$ kiezen. 
 
@@ -102,15 +102,15 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 
 > **Voorbeeld 1** Stel dat we een dataset hebben met 10 gemeten waarden. We proberen twee functies uit:
 > 
-> * $$f_1(x;a,b) = a\cdot x +b,$$  
-> * $$f_2(x;a) = a\cdot x.$$  
+> * $$f_1(x;a,b) = a\cdot x +b$$,  
+> * $$f_2(x;a) = a\cdot x$$.  
 > 
 > Als geminimaliseerde $$\chi^2$$ voor de twee functies vinden we: $$\chi^2_1 = 4.0$$ en $$\chi^2_2 = 13.0$$. 
 > 
 > De AIC voor de twee functies zijn nu: 
 > 
->  * $$AIC_1 = 4.0 + 4 + 12/7 = 9.7$$  
->  * $$AIC_2 = 13.0 + 2 + 4/8 = 15.5.$$  
+>  * $$AIC_1 = 4.0 + 4 + 12/7 = 9.7$$, 
+>  * $$AIC_2 = 13.0 + 2 + 4/8 = 15.5$$.  
 > 
 > Op basis van het Akaike-informatiecriterium zou je functie $$f_1$$ kiezen. 
 
@@ -125,8 +125,8 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 > 
 > De $$\chi^2$$ per vrijheidsgraad is voor de twee functies:
 > 
->  - $$AIC_1 = 6.0 + 4 + 12/7 = 11.8$$
->  - $$AIC_2 = 9.0 + 2 + 4/8 = 11.5$$
+>  - $$AIC_1 = 6.0 + 4 + 12/7 = 11.8$$,
+>  - $$AIC_2 = 9.0 + 2 + 4/8 = 11.5$$.
 > 
 > Op basis van de het AIC zou je functie $$f_2$$ kiezen. 
 
