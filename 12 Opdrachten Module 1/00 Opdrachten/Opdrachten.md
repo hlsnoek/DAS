@@ -4,12 +4,13 @@
 Tijdens de laptopcolleges in de eerste week werken we aan de vijf opdrachten van de eerste module.
 
 
-* [Eerste Histogram*](/opdrachten-module-1/mooiplotten)
-* [M1.1 Kansdichtheid-distributies \*\*](/opdrachten-module-1/distributies)
+* [Eerste Histogram](/opdrachten-module-1/mooiplotten)
+* [M1.1 Kansdichtheidsverdelingen \*\*](/opdrachten-module-1/distributies)
 * [M1.2 Eigenschappen van distributies \*\*](/opdrachten-module-1/eigenschappen)
 * [M1.3 Grote Aantallen I \*\*\*](/opdrachten-module-1/groteaantallen)
 * [M1.4 Halfwaarde I \*](/opdrachten-module-1/halfwaarde)
 
+De eerste opdracht hoeft niet te worden ingeleverd, je leert in die opdracht hoe je een histogram netjes plot.
 
 De sterretjes geven een indicatie voor hoeveel werk een opdracht is. 
 

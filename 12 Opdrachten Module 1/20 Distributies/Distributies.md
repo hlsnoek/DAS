@@ -1,4 +1,4 @@
-## M1.1 - Kansdichtheid distributies **
+## M1.1 - Kansdichtheidsverdelingen**
 <!--REF\label{/opdrachten-module-1/distributies}-->
 
 We gaan in deze opgave kijken naar kansdichtheid distributie. 

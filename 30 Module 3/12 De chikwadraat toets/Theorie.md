@@ -9,20 +9,20 @@ In het vorige hoofdstuk hebben we uitgelegd hoe het toetsen van een hypothese in
 In dit hoofdstuk leggen we nu een bijzondere vorm van hypothesetoetsen uit waarbij we gebruik maken van de kleinste-kwadratenmethode en de daarbij berekende $$\chi^2$$. 
 
 
-## De $$\chi^2$$-verschiltoets
-De $$\chi^2$$-verschiltoets is een bijzondere toets die kan worden gebruikt om met behulp van de kleinste-kwadratenmethode een hypothese te toetsen. 
+## Toetsen met $$\Delta\chi^2$$
+De $$\chi^2$$-verschiltoets is een bijzondere toets die kan worden gebruikt om met behulp van de kleinste-kwadratenmethode een hypothese te toetsen. De toets wordt ook wel een *likelihood-ratiotoets* genoemd.
 
 We definiëren twee functies. De eerste functie, $$f_0$$, beschrijft de dataset onder de hypothese $$H_0$$, de tweede functie, $$f_\alpha$$, beschrijft de dataset onder de alternatieve hypothese $$H_\alpha$$. Vervolgens fitten we beide functies aan een gemeten dataset. Het verschil in de geminimaliseerde $$\chi^2$$ voor beide functies definiëren we als 
 
 $$\Delta \chi^2 = \chi^2_0 - \chi^2_\alpha.$$ 
 
-Dit chi-kwadraat verschil ($$\Delta \chi^2$$)  gebruiken we vervolgens om een p-waarde te berekenen, met behulp van een opzoektabel, en de hypothese toets uit te voeren. 
+Dit chi-kwadraatverschil ($$\Delta \chi^2$$)  gebruiken we vervolgens om een p-waarde te berekenen, met behulp van een opzoektabel, en de hypothesetoets uit te voeren. 
 
-Bij de $$\chi^2$$-verschiltoets gelden strikte voorwaarden voor het opstellen van de twee functies. De functies mogen slechts in één vrije parameter verschillen, verder moeten ze volledig identiek zijn. De $$H_0$$ hypothese wordt hierbij beschreven met het *minste* aantal vrije parameters. Alle parameters die $$H_0$$ kent, kent $$H_\alpha$$ ook.
+Bij de $$\chi^2$$-verschiltoets gelden strikte voorwaarden voor het opstellen van de twee functies. De functies mogen slechts in één vrije parameter verschillen, verder moeten ze volledig identiek zijn. De $$H_0$$-hypothese wordt hierbij beschreven met het *minste* aantal vrije parameters. Alle parameters die $$H_0$$ kent, kent $$H_\alpha$$ ook.
 
 > **Voorbeeld: Opstellen functies** Als de nulhypothese wordt beschreven door een functie $$f_0(x;a,b)$$ dan wordt de alternatieve hypothese beschreven door een functie $$f_\alpha(x;a,b,c)$$ waarbij de functies dezelfde parameters $$a$$ en $$b$$ hebben. 
 
-Als aan de bovengenoemde voorwaarde wordt voldaan dan wordt de $$\Delta \chi^2$$ beschreven door een $$\chi^2$$ functie met vrijheidsgraad $$\nu=1$$. En zoals we in het vorige hoofdstuk hebben beschreven is de $$\chi^2$$ zelf een kansdichtheidsverdeling. We kunnen in dat geval de bepaalde $$\Delta \chi^2$$ direct omrekenen naar een waarschijnlijkheid, en deze is gelijk aan de p-waarde van de hypothese toets.
+Als aan de bovengenoemde voorwaarde wordt voldaan dan wordt de $$\Delta \chi^2$$ beschreven door een $$\chi^2$$ functie met vrijheidsgraad $$\nu=1$$. En zoals we in het vorige hoofdstuk hebben beschreven is de $$\chi^2$$ zelf een kansdichtheidsverdeling. We kunnen in dat geval de bepaalde $$\Delta \chi^2$$ direct omrekenen naar een waarschijnlijkheid, en deze is gelijk aan de p-waarde van de hypothesetoets.
 
 > **Voorbeeld: $$\chi^2$$-verschiltoets** Stel dat we met behulp van spectroscopie willen onderzoeken of een chemisch element $$X$$ aanwezig is in een sample. Als het chemische element $$X$$ aanwezig is dan verwachten we een verhoogde intensiteit te zien bij de emissielijn van het specifieke element. We verwachten ook een achtergrondspectrum te zien. Dat wil zeggen: we meten over alle golflengtes normaal gesproken een bepaalde intensiteit, ook zonder dat het chemische element aanwezig is. We kunnen nu de twee functies opstellen, één die het  achtergrondspectrum beschrijft ($$I_0$$) en één die de emissielijn beschrijft ($$I_\alpha$$). 
 > 
@@ -47,11 +47,11 @@ Als aan de bovengenoemde voorwaarde wordt voldaan dan wordt de $$\Delta \chi^2$$
 >
 > ![Het waargenomen spectrum met de gefitte lijn.](Spectrum.png){:width="60%"}
 > <br><br>
-> In de grafiek <!--FIG in figuur \ref{fig:Spectrum}--> zien we een duidelijk piekje rond 930 nm, precies waar $$H_\alpha$$ het signaal van het chemische element $$X$$ voorspelt. De fit resultaten van beide hypotheses zijn in het plaatje weergegeven. Met het verschil in $$\chi^2$$ kunnen we nu een p-waarde uitrekenen. In dit geval is die gelijk aan $$1.6\cdot 10^{-8}$$. Daarmee verwerpen we de nullhypothese en concluderen we dat de meting consistent is met de aanwezigheid van element X.
+> In de grafiek <!--FIG in figuur \ref{fig:Spectrum}--> zien we een duidelijk piekje rond 930 nm, precies waar $$H_\alpha$$ het signaal van het chemische element $$X$$ voorspelt. De fitresultaten van beide hypotheses zijn in het plaatje weergegeven. Met het verschil in $$\chi^2$$ kunnen we nu een p-waarde uitrekenen. In dit geval is die gelijk aan $$1.6\cdot 10^{-8}$$. Daarmee verwerpen we de nulhypothese en concluderen we dat de meting consistent is met de aanwezigheid van element X.
 
-De berekende p-waarde wordt vaak weer omgerekend in een $$z$$-score. De reden waarom dit gedaan wordt is omdat de waarden van de $$z$$-score over het algemeen wat makkelijker liggen. Je kunt het zien als een handige manier om een kans uit te drukken. In het voorbeeld hierboven komt de kans van $$1.6\cdot 10^{-8}$$ overeen met een $$z$$-score van ongeveer 5.6. Ga maar na, het laatste spreekt een stuk makkelijker uit. 
+De berekende p-waarde wordt vaak weer omgerekend in een $$z$$-score. De reden waarom dit gedaan wordt is dat de waarden van de $$z$$-score over het algemeen wat makkelijker liggen. Je kunt het zien als een handige manier om een kans uit te drukken. In het voorbeeld hierboven komt de kans van $$1.6\cdot 10^{-8}$$ overeen met een $$z$$-score van ongeveer 5.6. Ga maar na, het laatste spreekt een stuk makkelijker uit. 
 
-In het voorbeeld hierboven hebben we een nulhypothese (waarbij alleen een achtergrondspectrum aanwezig is) vergeleken met de alternatieve hypothese waarbij een element $$X$$ bestaat en we de emissielijn meten in het spectrum. We hebben een kans gevonden (de p-waarde) van $$1.6\cdot 10^{-8}$$ dat de geobserveerde dataset past bij de nulhypothese. Dit is een uitermate kleine kans en omdat deze kleiner is dan het vooraf afgesproken significantieniveau mogen we de nulhypothese verwerpen. 
+In het voorbeeld hierboven hebben we een nulhypothese (waarbij alleen een achtergrondspectrum aanwezig is) vergeleken met de alternatieve hypothese, waarbij een element $$X$$ bestaat en we de emissielijn meten in het spectrum. We hebben een kans gevonden (de p-waarde) van $$1.6\cdot 10^{-8}$$ dat de geobserveerde dataset past bij de nulhypothese. Dit is een uitermate kleine kans en omdat deze kleiner is dan het vooraf afgesproken significantieniveau mogen we de nulhypothese verwerpen. 
 
 
 
@@ -63,7 +63,7 @@ We moeten ook bij deze toets van tevoren bepalen bij welke p-waarde we de nulhyp
 
 
 > **Voorbeeld: p-waarde scan** 
-> Nu voeren we een vergelijkbaar experiment uit met een spectrometer en is er de spectraallijn van een element Y dat we wellicht kunnen waarnemen. Echter, in dit geval is er geen voorspelde waarde van de golflengte $$\lambda_0$$, ook kennen we de verwachte intensiteit niet. We kunnen de $$\chi^2$$-verschiltoets hierdoor niet zomaar uitvoeren. Immers moeten we precies één vrije parameter extra fitten in de $$H_\alpha$$ hypothese ten opzichte van de $$H_0$$ hypothese, en we zouden nu zowel $$J$$ als $$\lambda_0$$ moeten fitten. 
+> Nu voeren we een vergelijkbaar experiment uit met een spectrometer en is er de spectraallijn van een element Y dat we wellicht kunnen waarnemen. Echter, in dit geval is er geen voorspelde waarde van de golflengte $$\lambda_0$$, ook kennen we de verwachte intensiteit niet. We kunnen de $$\chi^2$$-verschiltoets hierdoor niet zomaar uitvoeren. Immers moeten we precies één vrije parameter extra fitten in de $$H_\alpha$$-hypothese ten opzichte van de $$H_0$$-hypothese, en we zouden nu zowel $$J$$ als $$\lambda_0$$ moeten fitten. 
 > 
 > De oplossing vinden we door één van de parameters te fixeren, deze houden we constant. We kunnen dan de p-waarde scannen als functie van de gefixeerde parameter. In het voorbeeld hier scannen we over de golflengte $$\lambda_0$$. Voor elke gekozen (en gefixeerde) waarde van $$\lambda_0$$ kunnen we de $$\chi^2$$-verschiltoets uitvoeren en de p-waarde berekenen. Door steeds een andere waarde van $$\lambda_0$$ te kiezen en de berekeningen van de $$\chi^2$$-verschiltoets te herhalen, kunnen we langzaam over het gemeten spectrum scannen.
 > 
@@ -77,10 +77,10 @@ We moeten ook bij deze toets van tevoren bepalen bij welke p-waarde we de nulhyp
 > 
 > ![De p-waarde scan van de emissiedata.](pWaardeScan.png){:width="60%"}  
 > 
-> Je ziet nu dat er op een aantal plekken in het spectrum een kleine afwijking van de $$H_0$$ hypothese te zien is. Deze komen allemaal overeen met golflengtes waar op het oog een piekje zichtbaar lijkt. Op slechts één locatie is er een heel duidelijke afwijking zichtbaar, precies bij 968 nm. De $$\Delta \chi^2$$ is op dat punt 21.4  en dit kunnen we omrekenen naar een p-waarde van $$3.7 \cdot 10^{-6}.$$
+> Je ziet nu dat er op een aantal plekken in het spectrum een kleine afwijking van de $$H_0$$-hypothese te zien is. Deze komen allemaal overeen met golflengtes waar op het oog een piekje zichtbaar lijkt. Op slechts één locatie is er een heel duidelijke afwijking zichtbaar, precies bij 968 nm. De $$\Delta \chi^2$$ is op dat punt 21.4  en dit kunnen we omrekenen naar een p-waarde van $$3.7 \cdot 10^{-6}.$$
 > 
 
-Eigenlijk hadden  we van tevoren ook bij dit experiment een significantieniveau moeten afspreken waarbij we de aanwezigheid van het chemische element kunnen aantonen. Zodra de gemeten p-waarde onder deze afgesproken significantie zakt in de p-waarde scan kunnen we claimen dat de meting consistent is met de aanwezigheid van het element. Als we hem weer bij een waarde van $$1 \cdot 10^{-6}$$ hadden afgesproken hadden we geen claim kunnen maken, de p-waarde was dan niet gezakt onder de significantie. 
+Eigenlijk hadden  we van tevoren ook bij dit experiment een significantieniveau moeten afspreken waarbij we de aanwezigheid van het chemische element kunnen aantonen. Zodra de gemeten p-waarde onder dit afgesproken significantieniveau zakt in de p-waarde scan kunnen we claimen dat de meting consistent is met de aanwezigheid van het element. Als we hem weer bij een waarde van $$1 \cdot 10^{-6}$$ hadden afgesproken hadden we geen claim kunnen maken, de p-waarde was dan niet gezakt onder de significantie. 
 
 
 De $$\chi^2$$-verschiltoets is een krachtige methode om hypotheses te toetsen. 

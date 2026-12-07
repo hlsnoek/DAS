@@ -2,14 +2,19 @@
 <!--REF\label{/opdrachten-module-1/mooiplotten}-->
 
 
-We beginnen dit vak met een eenvoudige opdracht. We gaan in deze opdracht een histogram goed leesbaar maken. Lees eerst de hoofdstukken door tot en met [Data visualiseren](/module-1/data-visualiseren).
+We beginnen dit vak met een eenvoudige opdracht waarin je leert een histogram goed leesbaar te maken. 
+De opdracht hoef je niet in te leveren, maar je hebt wel de kennis nodig in de volgende opdrachten.
 
-We gaan ervan uit dat je Anaconda en Visual Studio Code (VSC) hebt geïnstalleerd. Zo niet zie dan [hier](/informatie/installatie) de instructies.
+Lees eerst de hoofdstukken door tot en met [Data visualiseren](/module-1/data-visualiseren).
+
+We gaan ervan uit dat je de DAS omgeving hebt geïnstalleerd. 
+Zo niet, volg dan [de instructies](/informatie/installatie).
 
 
 Voor deze opdracht heb je de volgende twee bestanden nodig in je vakmap: M1_EersteHistogram.py en DAS_DatasetGenerator.py.
 
-Open de bestanden in het VSCode programma en lees de code. We zullen hieronder wat uitleg over de code geven. 
+Open de bestanden in het VSCode programma en lees de code. 
+We zullen hieronder wat uitleg over de code geven. 
 
 In `M1_EersteHistogram.py` wordt eerst een dataset aangemaakt met de volgende regel:
 
@@ -27,8 +32,11 @@ Om dit bestand te kunnen runnen moet je eerst je studentnummer invoeren in de DA
 Nu kun je het bestand `M1_EersteHistogram.py` runnen. Kijk goed naar je output.
 
 Je hebt nu je eerste histogram gemaakt van jouw eigen dataset *x*.
+
+
 Een histogram is een manier om data te presenteren. Er bestaan 1-dimensionale, 2- en 3- dimensionale histogrammen.
 In [hier](/module-1/data-visualiseren) kun je meer lezen over histogrammen. 
+
 
 We gaan nu het histogram zo maken dat de dataset *x* ook goed 'leesbaar' is. Vooralsnog is van het histogram niet heel duidelijk hoe de distributie van *x* eruitziet. De bedoeling is dat als we naar het histogram kijken, we meteen een goed idee krijgen van de distributie van *x*. 
 

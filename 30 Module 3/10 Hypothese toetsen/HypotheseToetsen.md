@@ -1,4 +1,4 @@
-#hypothesetoetsen
+#Hypothesetoetsen
 <!--REF\label{/module-3/hypothese-toetsen}-->
 
 1. Ordered TOC
