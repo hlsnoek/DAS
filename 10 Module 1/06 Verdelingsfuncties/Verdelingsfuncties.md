@@ -77,13 +77,13 @@ $$\sigma = \frac{(b-a)}{\sqrt{12}}.$$
 
 ### Binomiaal
 <a name="Binomiaal"></a>
-Om de binomiale verdelingsfunctie uit te leggen beginnen we eerst met het Bernoulli-experiment. Dit is een experiment met maar twee uitkomsten, 'succes' en 'mislukking'. De kans op succes is $$p$$ en de kans op mislukking $$q$$, is dan dus $$q=1-p.$$ 
+Om de binomiaalverdeling uit te leggen beginnen we eerst met het Bernoulli-experiment. Dit is een experiment met maar twee uitkomsten, 'succes' en 'mislukking'. De kans op succes is $$p$$ en de kans op mislukking $$q$$, is dan dus $$q=1-p.$$ 
 
-Voeren we $$n$$ onafhankelijke Bernoulli-experimenten uit, dan geeft de binomiale verdeling $$P(k; n, p)$$ de kans op precies $$k$$ successen.
-Dit wordt beschreven door de binomiale verdeling: <br>
+Voeren we $$n$$ onafhankelijke Bernoulli-experimenten uit, dan geeft de binomiaalverdeling $$P(k; n, p)$$ de kans op precies $$k$$ successen.
+Dit wordt beschreven door de binomiaalverdeling: <br>
 $${\displaystyle P(k;n,p) = \left( \begin{array}{c} n\\ k \end{array} \right) p^k (1-p)^{n-k} \equiv \frac{n!}{k!(n-k)!} p^k q^{n-k} } .$$
 
-Het gemiddelde en de standaardafwijking van de Binomiale verdeling zijn: <br>
+Het gemiddelde en de standaardafwijking van de binomiaalverdeling zijn: <br>
 $$E(k) = np$$ 
 en 
 $$\sigma = \sqrt{npq}$$.
@@ -97,7 +97,7 @@ $$\sigma = \sqrt{npq}$$.
 > $$0.91 - 0.49 = 0.42.$$ <br>
 > 
 > 
-> We kunnen deze kansen ook met de Binomiaalvergelijking uitrekenen:
+> We kunnen deze kansen ook met de binomiaalvergelijking uitrekenen:
 > 
 >  - 2 trekkingen, 0 gele knikkers: <br>
 > $$P(k;n,p) = P(0;2,0.3) = \frac{2!}{(0! \cdot 2!)} 0.3^0 \cdot 0.7^2 =  0.49 $$
@@ -109,9 +109,9 @@ $$\sigma = \sqrt{npq}$$.
 > Deze kansen staan ook uitgedrukt in de gele lijn in de figuur hieronder.
 
 
-De binomiale verdeling is een discrete verdeling. Deze formule kunnen we niet toepassen op fractionele waarden. Dat is ook logisch want het Bernoulli experiment kunnen we niet een fractioneel aantal keer uitvoeren. De kansverdeling is asymmetrisch voor lage waarden van $$n$$ en wordt voor grotere waarden van $$n$$ steeds meer symmetrisch.
+De binomiaalverdeling is een discrete verdeling. Deze formule kunnen we niet toepassen op fractionele waarden. Dat is ook logisch want het Bernoulli experiment kunnen we niet een fractioneel aantal keer uitvoeren. De kansverdeling is asymmetrisch voor lage waarden van $$n$$ en wordt voor grotere waarden van $$n$$ steeds meer symmetrisch.
 
-In het figuur hier<!--FIG , in Fig. \ref{fig:BinomiaalDistributie},--> zie je een aantal Binomiaalverdelingen.
+In het figuur hier<!--FIG , in Fig. \ref{fig:BinomiaalDistributie},--> zie je een aantal binomiaalverdelingen.
 
 ![Binomiaal kansdichtheidsverdelingen.](BinomiaalDistributie.png){:width="60%"}
 
@@ -124,16 +124,16 @@ De Poisson-verdeling is een discrete verdelingsfunctie die, in veel gevallen, de
 
 $${\displaystyle P(k;\lambda) =  \frac{\lambda^k e^{-\lambda}}{k!}}.$$
 
-De Poisson-verdeling kent, in tegenstelling tot de binomiale verdeling dus maar 1 parameter.
+De Poisson-verdeling kent, in tegenstelling tot de binomiaalverdeling dus maar één parameter.
 De verwachtingswaarde van de Poisson-verdeling (het gemiddelde) is $$\lambda$$ en de variantie is ook $$\lambda$$. De onzekerheid op een stochast, als deze de Poisson-verdeling volgt, is gelijk aan de standaardafwijking: $$\sigma = \sqrt{\text{var}} = \sqrt{\lambda}$$.
 
 Het is dus een bijzondere vergelijking!
 In het figuur hier<!--FIG , Fig. \ref{fig:PoissonDistributie}--> zie je hoe de Poisson-verdeling eruit ziet voor verschillende waarden van $$\lambda$$.
 
-![Poisson-verdeelde kansdichtheidsdistributie.](PoissonDistributie.png){:width="60%"}
+![Poisson-verdeling.](PoissonDistributie.png){:width="60%"}
 
-De Poisson-verdeling is, net als de binomiale verdeling asymmetrisch voor lage waarden van $$\lambda$$ en wordt steeds meer symmetrisch voor hogere waarden van $$\lambda$$. 
-Dat is ook geen toeval, de Poisson-vergelijking is een speciale vorm van de binomiale vergelijking. Als je hier meer over wilt weten kun je [dit filmpje](https://www.youtube.com/watch?v=eexQyHj6hEA) bekijken.
+De Poisson-verdeling is, net als de binomiaalverdeling asymmetrisch voor lage waarden van $$\lambda$$ en wordt steeds meer symmetrisch voor hogere waarden van $$\lambda$$. 
+Dat is ook geen toeval, de Poisson-vergelijking is een speciale vorm van de binomiaalvergelijking. Als je hier meer over wilt weten kun je [dit filmpje](https://www.youtube.com/watch?v=eexQyHj6hEA) bekijken.
 
 
 

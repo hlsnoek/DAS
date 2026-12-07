@@ -16,7 +16,7 @@ plt.hist(x, bins=31, range=(-100,100))
 
 # Genereer as labels
 plt.ylabel('aantal metingen')
-plt.xlabel('waardes')
+plt.xlabel('waarden')
 
 #sla het histogram op als een plaatje:
 #plt.savefig('M1_EersteHistogram.png')
