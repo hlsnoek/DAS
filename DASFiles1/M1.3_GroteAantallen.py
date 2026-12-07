@@ -1,6 +1,5 @@
-
 # Author: Hella Snoek
-# Date: Nov 2019
+# Date: Jan 2021
 # Code for Data Analyse en Statistiek course
 
 import DAS_DatasetGenerator as ds
@@ -16,10 +15,10 @@ def berekenGemiddelde(dataset, n) :
     return gemiddelde
 
 def maakSetGemiddeldes(dataset) :
-    N = []
+    n = []
     gemiddeldes = []
 
-    return N, gemiddeldes
+    return n, gemiddeldes
 
 
 set_gauss = ds.DataSetGroteAantallen() 

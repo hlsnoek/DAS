@@ -7,7 +7,7 @@ We beginnen dit vak met een eenvoudige opdracht. We gaan in deze opdracht een hi
 We gaan ervan uit dat je Anaconda en Visual Studio Code (VSC) hebt geïnstalleerd. Zo niet zie dan [hier](/informatie/installatie) de instructies.
 
 
-Installeer de volgende twee bestanden naar een werkfolder op je computer [M1_EersteHistogram.py](https://das.proglab.nl/course/12%20Opdrachten%20Module%201/10%20MooiPlotten/M1_EersteHistogram.py) en [DAS_DatasetGenerator.py](https://das.proglab.nl/course/12%20Opdrachten%20Module%201/00%20Opdrachten/DAS_DatasetGenerator.py).
+Voor deze opdracht heb je de volgende twee bestanden nodig in je vakmap: M1_EersteHistogram.py en DAS_DatasetGenerator.py.
 
 Open de bestanden in het VSCode programma en lees de code. We zullen hieronder wat uitleg over de code geven. 
 

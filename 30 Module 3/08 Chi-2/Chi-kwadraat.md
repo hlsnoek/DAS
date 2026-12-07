@@ -1,4 +1,4 @@
-# De $$\chi^2$$ distributie
+# De $$\chi^2$$-verdeling
 <!--REF\label{/module-3/chi-2}-->
 
 1. Ordered TOC

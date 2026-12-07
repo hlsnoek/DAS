@@ -4,7 +4,7 @@
 We gaan in deze opgave kijken naar kansdichtheid distributie. 
 Lees eerst [hier](/module-1/verdelingsfuncties) meer over kansdichtheidsdistributies. Er zijn een paar belangrijke en bekende distributies. We gaan in deze opgave aan de slag met de <a href="/module-1/verdelingsfuncties#Poisson">poisson</a>  en  <a href="/module-1/verdelingsfuncties#Uniform">uniforme</a>  distributies.
 
-De dikgedrukte vragen die je in deze opdracht vindt moet je uiteindelijke ook invullen op het [inlevertemplate](https://das.proglab.nl/course/12%20Opdrachten%20Module%201/00%20Opdrachten/InlevertemplateModule1.docx). De rest van de opdracht moet je uitvoeren om de vragen correct te kunnen beantwoorden dus sla de rest niet zomaar over! In deze opdracht zijn er twee dikgedrukte vragen en staan ze helemaal onderaan. In andere opdrachten vind je ze vaak tussendoor.
+De dikgedrukte vragen die je in deze opdracht vindt moet je uiteindelijke ook invullen op het InlevertemplateModule1.docx. De rest van de opdracht moet je uitvoeren om de vragen correct te kunnen beantwoorden dus sla de rest niet zomaar over! In deze opdracht zijn er twee dikgedrukte vragen en staan ze helemaal onderaan. In andere opdrachten vind je ze vaak tussendoor.
 
 
 ### Poisson distributie
@@ -12,7 +12,7 @@ De dikgedrukte vragen die je in deze opdracht vindt moet je uiteindelijke ook in
 > **MM1.1a) Reken (met de hand) de volgende Poisson kansen uit: $$P(k=1, \lambda=4)$$, $$P(k=2, \lambda =4)$$ en $$P(k=3, \lambda=4)$$. Kijk goed wat $$\lambda$$ en $$k$$ eigenlijk betekenen en wat de verwachtingswaarde is en wat de geobserveerde waarde is. Schrijf niet alleen het antwoord op maar begin bij de formule en werk het dan uit. Let ook op de regels van de notatie. Bekijk hiervoor het stukje over significantie in het hoofdstuk [notatie](/module-1/notatie).**
 
 De Poisson distributie is één van de belangrijkste distributies. We zullen hem vaak tegen gaan komen.
-We gaan nu Poisson distributies met python grafisch weergeven. Download het bestand [M1.1_Distributies.py](https://das.proglab.nl/course/12%20Opdrachten%20Module%201/20%20Distributies/M1.1_Distributies.py).
+We gaan nu Poisson distributies met python grafisch weergeven. Open hiervoor het bestand M1.1_Distributies.py in je vakmap.
 
 
 > Maak eerst een functie die de Poisson kans uitrekent. De bedoeling is dat je de functie $$k$$ en $$\lambda$$ meegeeft en deze de Poisson kans teruggeeft. In het bestand vind je al een lege functie die je kunt invullen.  

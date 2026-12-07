@@ -95,7 +95,7 @@ Vermijd in elk geval:
 *   **causale claims zonder mechanisme**: "x veroorzaakt y" alleen als je een plausibel mechanisme kunt geven.
 
 > **Voorbeeld: formuleringen beoordelen**
-> ![Een staafdiagram met het aantal hybride/elekstrische auto's in Nederland uitgezet per jaar.](stekkerautos-1-januari.png){:width="60%"}<br>
+> ![Een staafdiagram met het aantal hybride/elekstrische auto's in Nederland uitgezet per jaar.](stekkerautos-1-januari2.png){:width="60%"}<br>
 > 
 > Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
 >
@@ -114,9 +114,9 @@ Een goede resultatenparagraaf heeft een vaste opbouw:
 3.  **Welke onzekerheid.** Eén zin met de meetwaarde en de onzekerheid.
 4.  **Wat concluderen we.** Eén zin op de juiste trede van de ladder.
 
-Voorbeeld van een complete resultatenparagraaf, over de halfwaardedikte-proef uit [de opdracht uit module 1](/opdrachten-module-1/halfwaardedikte):
+Voorbeeld van een complete resultatenparagraaf over een halfwaarde-proef die wellicht lijkt op [de opdracht uit module 1](/opdrachten-module-1/halfwaarde):
 
-> "De intensiteit van een gamma-bron is gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 2 minuten, waarbij er tussen bron en telbuis loodplakken geplaatst zijn met een dikte van 0.3 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het lood, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in lood. De halfwaardedikte is bepaald als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder lood, en vinden 3.2 ± 0.2 cm."
+> "De intensiteit van een gamma-stralingbron is gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 10 minuten, waarbij er tussen bron en telbuis platen aluminium geplaatst zijn met een dikte van 1.0 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het aluminium, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in aluminium. De halfwaardedikte is bepaald als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder aluminium, en is gevonden bij 13.2 ± 0.2 cm."
 
 ### Veelgemaakte fouten
 
