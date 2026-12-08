@@ -38,7 +38,7 @@ Een histogram is een manier om data te presenteren. Er bestaan 1-dimensionale, 2
 In [hier](/module-1/data-visualiseren) kun je meer lezen over histogrammen. 
 
 
-We gaan nu het histogram zo maken dat de dataset *x* ook goed 'leesbaar' is. Vooralsnog is van het histogram niet heel duidelijk hoe de distributie van *x* eruitziet. De bedoeling is dat als we naar het histogram kijken, we meteen een goed idee krijgen van de distributie van *x*. 
+We gaan het histogram zo maken dat de dataset *x* ook goed 'leesbaar' is. Vooralsnog is van het histogram niet heel duidelijk hoe de distributie van *x* eruitziet. De bedoeling is dat als we naar het histogram kijken, we meteen een goed idee krijgen van de distributie van *x*. 
 
 
 In `M1_EersteHistogram.py` vind je de volgende regel code:
@@ -56,11 +56,11 @@ De **`hist`** functie wordt dus gedefinieerd in de **`matplotlib`** library. Dat
 Je ziet dat behalve de dataset *x* er ook twee opties worden meegegeven (**`bins`** en **`range`**). De range geeft aan welk bereik de x-as van het histogram heeft. De andere variabele, bins, geeft aan in hoeveel delen deze x-as is opgedeeld.  
 Deze twee opties kun je eventueel weglaten. In dat geval zoekt Python zelf, met behulp van een algoritme, een range en aantal bins uit. Je zult zien dat dat niet altijd optimaal werkt. 
 
-> Probeer nu de default binning van de hist functie uit door de **`bins`** en **`range`** opties weg te laten. Kijk goed naar de waarden op de x-as en waar de kolommen precies starten en ophouden. 
+> Probeer de default binning van de hist functie uit door de **`bins`** en **`range`** opties weg te laten. Kijk goed naar de waarden op de x-as en waar de kolommen precies starten en ophouden. 
 
 Ook in dit geval is de representatie van de dataset niet optimaal. We gaan dus de range en de binning zelf optimaliseren. De bedoeling is dat het histogram goed interpreteerbaar wordt. Door te fijne binning (veel bins in een kleine range) wordt de dataset heel grillig, het wordt dan lastig om de distributie te herkennen en trends goed te kunnen zien. Hetzelfde gebeurt als de binning te grof is. Er bestaat meestal niet een enkele goede instelling maar een gebied waarin het goed uitpakt. 
 
-> Pas nu de binning en de range aan zodat de distributie van *x* goed zichtbaar is. Let hierbij goed op of de binning niet te grof of te fijn is. 
+> Pas de binning en de range aan zodat de distributie van *x* goed zichtbaar is. Let hierbij goed op of de binning niet te grof of te fijn is. 
 
 Het is makkelijker om eerst de range goed af te stellen en dan pas de binning waarde te veranderen. Om meer controle te krijgen over waar de assen beginnen en eindigen, gebruik je de **`plt.xlim(min,max)`** functie. 
 

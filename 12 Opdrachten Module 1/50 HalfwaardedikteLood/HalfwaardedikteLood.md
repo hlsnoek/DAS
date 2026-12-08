@@ -19,7 +19,7 @@ Hierbij is de intensiteit $$I$$ gelijk aan het aantal counts per seconde:
 
 $$I = \frac{N}{\Delta T}$$
 
-We gaan het experiment nu simuleren. Open het bestand M1.4_Halfwaardedikte.py in je vakmap.
+We gaan het experiment simuleren. Open het bestand M1.4_Halfwaardedikte.py in je vakmap.
 
 De volgende regel in de code maakt de dataset aan: 
 
@@ -28,7 +28,7 @@ De volgende regel in de code maakt de dataset aan:
 Deze lijsten bevatten de meetwaardes (in counts) en de diktes lood (in cm) die tussen de bron en de telbuis zijn geplaatst. We gaan eerst de meetwaardes met foutenvlaggen in een grafiek plotten.
 
 > - Voor het plotten maak je een lijst aan met voor elk punt de onzekerheden op de gemeten aantal counts. De onzekerheden moet je dus zelf berekenen. <br>
->  Je kan nu met de volgende code de foutenvlaggen plotten.
+>  Je kunt met de volgende code de foutenvlaggen plotten.
 > 
 >         plt.errorbar(diktes,counts, yerr=fouten, fmt = 'o', label='"data"')
 >
@@ -42,13 +42,13 @@ Beantwoord nu de volgende vragen:
 
 > - **M1.4d) Hoe groot denk je dat de onzekerheid is op de bepaalde halfwaardedikte? Probeer dit te kwantificeren, schrijf niet alleen de geschatte waarde op maar leg ook uit hoe je tot die waarde bent gekomen.**<br><br>
 >
-> - **M1.4e) Kun je bedenken wat voor soort kans distributie de onzekerheid op de halfwaardedikte zal beschrijven? Leg uit hoe je tot je antwoord komt en als je het niet weet, beredeneer dan waarom je het niet weet.**<br><br>
+> - **M1.4e) Kun je bedenken wat voor soort kansverdeling de onzekerheid op de halfwaardedikte zal beschrijven? Leg uit hoe je tot je antwoord komt en als je het niet weet, beredeneer dan waarom je het niet weet.**<br><br>
 > 
 > - **M1.4f) Is de methode om de halfwaardedikte te meten zuiver, dat wil zeggen vind je niet steeds juist een te hoge of te lage waarde? Zo nee, waarom denk je dat dit niet zo is. Zo ja, kun je een manier bedenken om de onzuiverheid te verminderen?**<br><br>
 >
-> - **M1.4g) Stel dat de halfwaardedikte veel kleiner is dan de waarde die je nu gevonden hebt. Zou dit experiment dan nog hebben gewerkt? Wanneer wordt dit een probleem, kwantificeer je antwoord?**<br><br>
+> - **M1.4g) Stel dat de halfwaardedikte veel kleiner is dan de waarde die je nu gevonden hebt. Zou dit experiment dan nog hebben gewerkt? Wanneer wordt dit een probleem? Kwantificeer je antwoord.**<br><br>
 > 
-> - **M1.4h) Hoe zou je dit experiment willen verbeteren. Noem een verbetering voor het experiment en een voor de data-analyse.**<br><br>
+> - **M1.4h) Hoe zou je dit experiment kunnen verbeteren. Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
 
 
 Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf formaat** en lever deze samen met de 4 python scriptjes in. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.

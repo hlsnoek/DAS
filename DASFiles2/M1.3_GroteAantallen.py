@@ -14,11 +14,11 @@ def berekenGemiddelde(dataset, n) :
     if n<5 : print('totale som is: %f \n het gemiddelde is: %f' % (som,gemiddelde))
     return gemiddelde
 
-def maakSetGemiddeldes(dataset) :
+def maakSetGemiddelden(dataset) :
     n = []
-    gemiddeldes = []
+    gemiddelden = []
 
-    return n, gemiddeldes
+    return n, gemiddelden
 
 
 set_gauss = ds.DataSetGroteAantallen() 
