@@ -6,7 +6,7 @@
 
 We gaan nu kijken naar kansverdelingen. In het voorbeeld van de simpele dobbelsteen zou je kunnen kijken hoe de kansen verdeeld zijn over de verschillende uitkomsten. Voor een gewone dobbelsteen is dit misschien een beetje saai, voor elke uitkomst verwacht je dezelfde kans. Voor de speciale dobbelsteen die we eerder beschreven ziet het er al wat interessanter uit. 
 
-Om over kansverdelingen te kunnen leren moeten we eerst weten wat stochasten zijn. Daarna introduceren we enkele veelgebruikte kansdichtheidsverdelingen.
+Om over kansverdelingen te kunnen leren moeten we eerst weten wat stochasten zijn. Daarna introduceren we enkele veelgebruikte kansverdelingen.
 
 
 ## Wat is een stochast?
@@ -25,15 +25,15 @@ Continue verdelingen worden beschreven met een **kansdichtheidsfunctie** (Engels
 De kans dat we $$x$$ terugvinden in een interval $$[a,b]$$ is gelijk aan: <br>
 $${\displaystyle P(a\leq x \leq b) = \int_a^b f(x) dx}.$$
 
-Er zijn **twee belangrijke voorwaarden** aan een kansverdelingen: <br>
+Er zijn **twee belangrijke voorwaarden** aan kansverdelingen: <br>
 1. De kans is nergens negatief. <br>
 2. De kansdichtheidsverdeling moet genormaliseerd zijn op 1. <br>
 
-In formule notatie is dit voor kansfuncties $$\sum P(x_i) = 1$$ en $$x\geq 0, \forall x$$, en voor kansdichtheidsfuncties  $$f(x) \geq 0$$ en $$\int^\infty_{-\infty} f(x) dx =1$$.
+In formule notatie is dit voor kansfuncties $$\sum P(x_i) = 1$$ en $$P(x)\geq 0, \forall x$$, en voor kansdichtheidsfuncties  $$f(x) \geq 0$$ en $$\int^\infty_{-\infty} f(x) dx =1$$.
 
 Wellicht komt dit allemaal wat abstract over en helpt het om wat concrete voorbeelden te zien. Hieronder definiëren we vier belangrijke kansverdelingen. Er zijn veel meer kansverdelingen gedefinieerd, kijk bijvoorbeeld maar eens naar [deze](https://en.wikipedia.org/wiki/List_of_probability_distributions) lijst op Wikipedia. 
 
-Voor we gaan kijken naar de voorbeelden is het handig om uit te leggen hoe we de verwachtingswaarde en de standaardafwijking kunnen uitrekenen voor kansverdelingen. De definities hiervan heb je gezien in het hoofdstuk [Basisbegrippen](/module-1/basisbegrippen), voor kansdichtheidsfuncties zien de formules er net iets anders uit dan voor kansfuncties. 
+Voor we gaan kijken naar de voorbeelden is het handig om uit te leggen hoe we de verwachtingswaarde en de standaardafwijking kunnen uitrekenen voor kansverdelingen. De definities hiervan heb je gezien in het hoofdstuk [Basisbegrippen](/module-1/basisbegrippen), voor kansdichtheidsfuncties zien de formules er net iets anders uit dan voor datasets. 
 
 ## Verwachtingswaarde en standaardafwijking
 Voor **discrete** verdelingen gelden de volgende vergelijkingen:
@@ -67,7 +67,7 @@ Een algemene formule voor een **continue uniforme** verdeling is:
 $${\displaystyle f(x;a,b) = \frac{1}{b-a}} \quad\text{voor}\quad a \leq x \leq b \text{en} f(x)=0 \text{elders}.$$
 
 Hierbij is $$f(x)$$ de kansdichtheid; de kans om $$x$$ in een gebiedje $$[x,x+dx]$$ te vinden is $$f(x)dx$$. De stochast is hier $$x$$.
-Hier <!--FIG in Fig. \ref{fig:UniformeDistributieAlgemeen} --> zie je hoe de uniforme verdeling eruitziet voor een continue verdeling.
+Hier <!--FIG in Fig. \ref{fig:UniformeDistributieAlgemeen} --> zie je hoe de uniforme verdeling eruitziet voor het continue geval.
 
 ![Een voorbeeld van de kansdichtheidsverdeling van een uniforme verdeling.](Uni eDistributieAlgemeen.png){:width="80%"}
  
@@ -98,7 +98,7 @@ $$\sigma = \sqrt{npq}$$.
 
 > **Voorbeeld** Stel dat we een oneindig grote verzameling knikkers hebben waarvan  30% van de knikkers geel is en alle andere knikkers rood zijn. Als we een enkele knikker trekken hebben we precies 30% kans ($$p=0.3$$) dat dit een gele knikker is. <br>
 > Als we twee knikkers trekken hebben we een kans van $$0.3\cdot 0.3 = 0.09$$ dat we precies twee gele knikkers hebben getrokken. Immers heeft de eerste trekking geen invloed op de tweede trekking en zijn de twee trekkingen onafhankelijk. We mogen dus de 'en'-regel gebruiken.  
-> We hebben een kans van $$(1-0.3 \times 0.3) = 0.91$$ dat we minstens 1 rode knikker hebben, hier gebruiken we de complement regel.  
+> We hebben een kans van $$(1-0.3 \times 0.3) = 0.91$$ dat we minstens 1 rode knikker hebben, hier gebruiken we de complementregel.  
 > De kans dat we twee rode knikkers hebben (en dus geen gele knikkers) is <br>
 > $$(1-0.3)\times (1-0.3) = 0.49.$$ <br>
 >  We kunnen nu ook redeneren dat de kans dat we 1 gele knikker en 1 rode knikker hebben getrokken precies gelijk is aan <br>
@@ -117,7 +117,7 @@ $$\sigma = \sqrt{npq}$$.
 > Deze kansen staan ook uitgedrukt in de gele lijn in de figuur hieronder.
 
 
-De binomiale verdeling is een discrete verdeling. Deze formule kunnen we niet toepassen op fractionele waarden. Dat is ook logisch want het Bernoulli experiment kunnen we niet een fractioneel aantal keer uitvoeren. De kansverdeling is asymmetrisch voor lage waarden van $$n$$ en wordt voor grotere waarden van $$n$$ steeds meer symmetrisch.
+De binomiale verdeling is een discrete verdeling. Deze formule kunnen we niet toepassen op fractionele waarden. Dat is ook logisch want het Bernoulli-experiment kunnen we niet een fractioneel aantal keer uitvoeren. De kansverdeling is asymmetrisch voor lage waarden van $$n$$ en wordt voor grotere waarden van $$n$$ steeds meer symmetrisch.
 
 In het figuur hier<!--FIG , in Fig. \ref{fig:BinomiaalDistributie},--> zie je een aantal binomiale verdelingen.
 
@@ -128,11 +128,11 @@ Het voorbeeld van daarnet is uitgedrukt in de oranje lijn. Kijk ook eens goed na
 
 ### Poisson-verdeling
 <a name="Poisson-verdeling"></a>
-De Poisson-verdeling is een discrete verdeling die, in veel gevallen, de spreiding beschrijft van telling in tel-experimenten (experimenten waarbij je het aantal gebeurtenissen telt). Het beschrijft de kans om ($$k$$) gebeurtenissen te tellen wanneer je er ($$\lambda$$) verwacht. De Poisson-verdeling is: 
+De Poisson-verdeling is een discrete verdeling die, in veel gevallen, de spreiding beschrijft van telling in tel-experimenten (experimenten waarbij je het aantal gebeurtenissen telt). De verdeling beschrijft de kans om ($$k$$) gebeurtenissen te tellen wanneer je er ($$\lambda$$) verwacht. De Poisson-verdeling is: 
 
 $${\displaystyle P(k;\lambda) =  \frac{\lambda^k e^{-\lambda}}{k!}}.$$
 
-De Poisson-verdeling kent, in tegenstelling tot de binomiale verdeling maar één parameter.
+De Poisson-verdeling kent, in tegenstelling tot de binomiale verdeling, maar één parameter.
 De verwachtingswaarde van de Poisson-verdeling (het gemiddelde) is $$\lambda$$ en de variantie is ook $$\lambda$$. De onzekerheid op een stochast, als deze de Poisson-verdeling volgt, is gelijk aan de standaardafwijking: $$\sigma = \sqrt{\text{var}} = \sqrt{\lambda}$$.
 
 Het is een bijzondere vergelijking!
@@ -141,8 +141,8 @@ In het figuur hier<!--FIG , Fig. \ref{fig:PoissonDistributie}--> zie je hoe de P
 ![Poisson-verdeling.](PoissonDistributie.png){:width="60%"}
 
 De Poisson-verdeling is, net als de binomiale verdeling asymmetrisch voor lage waarden van $$\lambda$$ en wordt steeds meer symmetrisch voor hogere waarden van $$\lambda$$. 
-Dat is ook geen toeval, de Poisson-vergelijking is een speciale vorm van de binomiale vergelijking. Als je hier meer over wilt weten kun je [dit filmpje](https://www.youtube.com/watch?v=eexQyHj6hEA) bekijken.
-Voor grote $$n$$ en kleine $$p$$, met $$\lambda = np$$, gaat de binomiale verdeling over in de Poisson-verdeling.
+Dat is ook geen toeval, de Poisson-vergelijking is een speciale vorm van de binomiale vergelijking. Voor grote $$n$$ en kleine $$p$$, met $$\lambda = np$$, gaat de binomiale verdeling over in de Poisson-verdeling.
+Wil je hier meer over weten, bekijk dan [dit filmpje](https://www.youtube.com/watch?v=eexQyHj6hEA).
 
 
 ### Normale verdeling (ook wel Gauss)
@@ -153,7 +153,7 @@ $${\displaystyle f(x) = \frac{1}{\sigma \sqrt{2 \pi}} e^{-\frac{1}{2}(\frac{x-\m
 
 De functie heeft twee parameters, $$\mu$$ en $$\sigma$$, de notatie is niet toevallig. De verwachtingswaarde van de normaalverdeling is precies $$\mu$$ en de standaardafwijking is precies $$\sigma$$. <!--Dat is zeker geen toevalligheid.--> 
 
-Over de mathematische beginselen van de normaal functie gaan we hier verder niet in. Het is wel goed om te weten dat de normaal functie zonder twijfel de meest belangrijke functie is in de statistische data analyse. De functie komt erg vaak voor. Dat is geen toevalligheid, we zullen later in module 3 zien waarom dit zo is.
+Over de mathematische beginselen van de normaalfunctie gaan we hier verder niet in. Het is wel goed om te weten dat de normaalfunctie zonder twijfel de belangrijkste functie is in de statistische data analyse. De functie komt erg vaak voor. Dat is geen toevalligheid, we zullen later in module 3 zien waarom dit zo is.
 
 
 
