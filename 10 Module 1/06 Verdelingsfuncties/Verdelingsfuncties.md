@@ -69,7 +69,7 @@ $${\displaystyle f(x;a,b) = \frac{1}{b-a}} \quad\text{voor}\quad a \leq x \leq b
 Hierbij is $$f(x)$$ de kansdichtheid; de kans om $$x$$ in een gebiedje $$[x,x+dx]$$ te vinden is $$f(x)dx$$. De stochast is hier $$x$$.
 Hier <!--FIG in Fig. \ref{fig:UniformeDistributieAlgemeen} --> zie je hoe de uniforme verdeling eruitziet voor het continue geval.
 
-![Een voorbeeld van de kansdichtheidsverdeling van een uniforme verdeling.](Uni eDistributieAlgemeen.png){:width="80%"}
+![Een voorbeeld van de kansdichtheidsverdeling van een uniforme verdeling.](UniformeDistributieAlgemeen.png){:width="80%"}
  
 De **verwachtingswaarde** kunnen we uitrekenen met behulp van de algemene formule:
 

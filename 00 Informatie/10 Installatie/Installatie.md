@@ -32,7 +32,7 @@ Voor Windows:
 	mkdir C:\programming\DAS
 	cd C:\programming\DAS
 
-**2. Download de [bestanden](DASFiles.zip) die nodig zijn voor DAS.** <br>
+**2. Download de [bestanden](/informatie/DASFiles.zip) die nodig zijn voor DAS.** <br>
 Pak het bestand **DASFiles.zip** wat je net hebt gedownload uit en verplaats de bestanden naar de vakmap. Zorg ervoor dat alle bestanden direct in de vakmap staan en **niet** in een submap DASFiles. <br>
 
 **3. Controleer je map**<br>
