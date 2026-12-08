@@ -1,7 +1,7 @@
 ## M1.3 - Grote Aantallen I \*\*\*
 <!--REF\label{/opdrachten-module-1/groteaantallen}-->
 
-We hebben een enorme ton kogeltjes en we willen weten hoe zwaar een enkele kogel uit de ton is. De kogels zijn, door variaties in het productieproces, niet allemaal precies even zwaar. De massa's van de kogels zijn **Normaal** ofwel **Gaussisch** verdeeld. We willen graag weten wat de ***typische*** massa is van een kogel uit deze ton. Dat wil zeggen als we een willekeurige kogel uit de ton halen, welke massa verwachten we dan dat hij heeft?
+We hebben een enorme ton met 80 kogels en we willen weten hoe zwaar een enkele kogel uit de ton is. De kogels zijn, door variaties in het productieproces, niet allemaal precies even zwaar. De massa's van de kogels zijn **Normaal** ofwel **Gaussisch** verdeeld. We willen graag weten wat de ***typische*** massa is van een kogel uit deze ton. Dat wil zeggen als we een willekeurige kogel uit de ton halen, welke massa verwachten we dan dat hij heeft?
 Er zit ook een onzekerheid op de meting, maar die is veel kleiner dan de variatie in de kogelmassa's, dus mogen we negeren.
 
 Het is te veel werk om alle kogels apart te wegen, dus we nemen een steekproef. We nemen eerst een enkele kogel en wegen die. Omdat we niet weten wat de spreiding is in de massa van de kogels, kunnen we ook niet weten hoe representatief de massa van deze enkele kogel is voor de gemiddelde massa.

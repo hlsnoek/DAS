@@ -1,5 +1,5 @@
 ## M2.3 Halfwaardedikte II ***
-<!--REF\label{/opdrachten-module-2/halfwaarde}-->
+<!--REF\label{/opdrachten-module-2/halfwaardeii}-->
 
 We gaan nu terug naar het experiment uit opgave M1.4 waarbij we de halfwaardedikte van lood onderzoeken voor een bepaalde gamma-bron. We onderzoeken in deze opdracht de onzekerheid op het meetresultaat.
 

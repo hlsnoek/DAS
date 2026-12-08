@@ -1,5 +1,5 @@
-## M1.4 - Halfwaardedikte I *
-<!--REF\label{/opdrachten-module-1/halfwaarde}-->
+## M1.4 Halfwaardedikte I *
+<!--REF\label{/opdrachten-module-1/halfwaardei}-->
 
 We voeren een experiment uit waarbij de halfwaardedikte van lood wordt bepaald voor een bepaalde gamma-bron. De bron produceert gamma straling met een onbekende energie. Een halfwaardedikte is gedefinieerd als precies de dikte van het materiaal die je nodig hebt om de intensiteit van de bron te halveren. De halfwaardedikte hangt af van zowel het materiaal als van de energie van de straling. Dit is een belangrijke grootheid om te weten als je bijvoorbeeld ziekenhuispersoneel wil beschermen tegen straling die bij het maken van een röntgenfoto vrijkomt.
 
