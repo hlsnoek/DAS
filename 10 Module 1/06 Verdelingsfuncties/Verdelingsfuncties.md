@@ -1,4 +1,4 @@
-# Kansdichtheidsfuncties
+# Kansverdelingen
 <!--REF\label{/module-1/verdelingsfuncties}-->
 
 1. Ordered TOC
@@ -13,19 +13,23 @@ Om over kansverdelingen te kunnen leren moeten we eerst weten wat stochasten zij
 Een **stochast** is een (meetbare) variabele waarvan de waarde afhangt van een kansproces. Bijvoorbeeld de uitkomst van het trekken van een kaart, dan is het getrokken kaart (de uitkomst van de trekking) een stochast. Je weet van tevoren niet welke kaart je gaat trekken en daarom is de uitkomst *stochastisch*.
 Of als je met een dobbelsteen gooit dan is de uitkomst van de worp een stochast. Het Engelse woord (random variable) is misschien bekender. 
 
-## Kansdichtheidsfuncties
-Stochasten zijn een handig middel bij het beschrijven van experimenten. We gaan hieronder een aantal vaak voorkomende distributies van stochastische variabelen bekijken. De distributies laten zien wat de kans is dat een bepaalde stochastische waarde wordt gevonden. Het is dus een verdeling van kansen. Deze verdelingen noemen we **kansdichtheidsfuncties** (Engels: probability density function of PDF). Een kansdichtheidsfunctie, $$f(x)$$, zegt dat de kans dat een variabele $$x$$ gevonden wordt in een gebied $$[x,x+dx]$$ gelijk is aan $$f(x)dx$$. <br>
+## Discrete en continue verdelingen
+
+Stochasten zijn een handig middel bij het beschrijven van experimenten. We gaan hieronder een aantal vaak voorkomende verdelingen van stochastische variabelen bekijken. De distributies laten zien wat de kans is dat een bepaalde stochastische waarde wordt gevonden. 
+We maken onderscheid of uitkomsten discreet of continue zijn. 
+Discrete verdelingen worden beschreven met een **kansfunctie**. Voor een uitkomst $$x_i$$ wordt de kans op die uitkomst geschreven als $$P(x_i)$$. Continue verdelingen worden beschreven met een **kansdichtheidsfunctie** (Engels: probability density function of PDF). Een kansdichtheidsfunctie, $$f(x)$$, zegt dat de kans dat een variabele $$x$$ gevonden wordt in een gebied $$[x,x+dx]$$ gelijk is aan $$f(x)dx$$. <br>
 De kans dat we $$x$$ terugvinden in een interval $$[a,b]$$ is gelijk aan: <br>
 $${\displaystyle P(a\leq x \leq b) = \int_a^b f(x) dx}.$$
 
-Er zijn **twee belangrijke voorwaarden** aan een kansdichtheidsfunctie die je misschien bekend zullen voorkomen: <br>
-1. De kans kan nergens kleiner dan nul zijn in het uitkomstengebied. <br>
+Er zijn **twee belangrijke voorwaarden** aan een kansverdelingen: <br>
+1. De kans kan nergens kleiner zijn dan nul in het uitkomstengebied. <br>
 2. De kansdichtheidsdistributie moet genormaliseerd zijn op 1. <br>
-In formule notatie: $$f(x) \geq 0$$ en $$\int^\infty_{-\infty} f(x) dx =1$$.
 
-Wellicht komt dit allemaal wat abstract over en helpt het om wat concrete voorbeelden te zien. Hieronder definiëren we vier belangrijke kansdichtheidsfuncties. Er zijn veel meer kansdichtheidsfuncties gedefinieerd, kijk bijvoorbeeld maar eens naar [deze](https://en.wikipedia.org/wiki/List_of_probability_distributions) lijst op Wikipedia. 
+In formule notatie is dit voor kansfuncties $$\sum P(x_i) = 1$$ en $$x\geq 0, \forall x$$, en voor kansdichtheidsfuncties  $$f(x) \geq 0$$ en $$\int^\infty_{-\infty} f(x) dx =1$$.
 
-Voor we gaan kijken naar de voorbeelden is het handig om uit te leggen hoe we de verwachtingswaarde en de standaardafwijking kunnen uitrekenen voor kansdichtheidsfuncties. De definities hiervan heb je gezien in het hoofdstuk [Basisbegrippen](/module-1/basisbegrippen), voor dichtheidsfuncties zien de formules er net iets anders uit dan voor datasets. 
+Wellicht komt dit allemaal wat abstract over en helpt het om wat concrete voorbeelden te zien. Hieronder definiëren we vier belangrijke kansverdelingen. Er zijn veel meer kansverdelingen gedefinieerd, kijk bijvoorbeeld maar eens naar [deze](https://en.wikipedia.org/wiki/List_of_probability_distributions) lijst op Wikipedia. 
+
+Voor we gaan kijken naar de voorbeelden is het handig om uit te leggen hoe we de verwachtingswaarde en de standaardafwijking kunnen uitrekenen voor kansverdelingen. De definities hiervan heb je gezien in het hoofdstuk [Basisbegrippen](/module-1/basisbegrippen), voor kansdichtheidsfuncties zien de formules er net iets anders uit dan voor kansfuncties. 
 
 ## Verwachtingswaarde en standaardafwijking
 Voor **discrete** verdelingen gelden de volgende vergelijkingen:
@@ -44,11 +48,11 @@ Voor **continue** verdelingen maak je gebruik van de volgende vergelijkingen:<br
 In deze vergelijkingen is het in elk geval ook gewoon handiger om $$E(x)$$ of $$\bar{x}$$ te schrijven.  $$E(x)^2$$ is, net als $$\bar{x}^2$$, het kwadraat van de verwachtingswaarde van $$x$$. $$E(x^2)$$ is, net als $$\overline{~x^2}$$ de verwachtingswaarde van $$x^2$$. 
 
 
-## Bekende kansdichtheidsfuncties
+## Bekende kansverdelingen
 
 ### Uniform
 <a name="Uniform"></a>
-De uniforme distributie is een vlakke kansverdeling. De kans op elk deel van de uitkomstenverzameling is gelijk. We hebben hier al een paar voorbeelden van gezien. Bijvoorbeeld bij de eerlijke dobbelsteen waarbij de kans op elk van de 6 uitkomsten precies gelijk is. De uitkomsten van een dobbelsteen zijn discreet. Voor **discrete uniforme** verdelingen van stochastische waarden kunnen we schrijven dat de kans op uitkomst van stochast $$i$$, $$P({i})$$, gevonden kan worden met de relatie: $$P({i}) = 1/N$$.<br>
+De uniforme verdeling is een vlakke kansverdeling. De kans op elk deel van de uitkomstenverzameling is gelijk. We hebben hier al een paar voorbeelden van gezien. Bijvoorbeeld bij de eerlijke dobbelsteen waarbij de kans op elk van de 6 uitkomsten precies gelijk is. De uitkomsten van een dobbelsteen zijn discreet. Voor **discrete uniforme** verdelingen van stochastische waarden kunnen we schrijven dat de kans op uitkomst van stochast $$i$$, $$P({i})$$, gevonden kan worden met de relatie: $$P({i}) = 1/N$$.<br>
 Waarbij $$N$$ het aantal mogelijke uitkomsten is. Dit ziet er grafisch als volgt uit<!--FIG (zie Fig. \ref{fig:UniformeDistributieDobbelsteen}-->.
 
 ![De kansverdeling van uitkomsten van een worp met een dobbelsteen.](UniformeDistributieDobbelsteen.png){:width="80%"}
