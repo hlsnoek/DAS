@@ -25,7 +25,7 @@ Maak voor deze opdracht een nieuw python bestand aan.
 
 > Haal de dataset voor deze opdracht op met het volgende statement
 >
-> 		m,events,events_err = ds.DeeltjesDataset()
+> 		m,events,events_err = ds.datasetDeeltjes()
 >	
 > De drie `lists die worden teruggegeven zijn:
 >	

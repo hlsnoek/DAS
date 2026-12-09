@@ -25,7 +25,7 @@ We gaan het experiment nu simuleren. Download het bestand `M1.4_HalfwaardedikteG
 De volgende regel in de code maakt de dataset aan:
 
 ```
-counts,diktes = ds.DataSetHalfwaardedikteGlas()
+counts,diktes = ds.datasetHalfwaardedikteGlas()
 ```
 
 Deze lijsten bevatten de meetwaardes (in counts) en de diktes glas (in mm) die tussen de laser en de detector zijn geplaatst.
@@ -67,6 +67,6 @@ Beantwoord nu de volgende vragen:
 * **Nieuw didactisch element:** vraag h laat de student de rol van de intensiteit beredenen: meer licht → meer counts → kleinere relatieve onzekerheid (√N/N = 1/√N), en het extreme regime (enkele fotonen per interval) maakt de Poisson-fluctuatie dominant. Dit is de shot-noise-gedachte, hier toegankelijk zonder jargon.
 * **Getallen voor de datasgenerator.** Kies d_half ≈ 1.8 mm bij plaatdikte 1.0 mm (de halvering valt dus tussen de 1e en 2e plaat, zoals bij lood tussen de plakken). N_0 van orde 2000 counts per 10 s; dan is de √N-onzekerheid ~1,4% en de rasterbias één plaatdikte (0.5-1 mm): goed zichtbaar in M2.3. Draai per collegejaar de input-waarden (d_half, N_0, plaatdikte) zodat oude uitwerkingen niet volstaan.
 * **Donkerruis.** In deze variant verwaarloosd, maar dit is de natuurlijke plek om in een láter collegejaar dezelfde "achtergrond"-les terug te laten keren als bij de halfwaardedikte-variant met lood: een detector meet altijd signaal + donkerruis, en de donkerruis vervalt niet met de dikte. Zie de canvas over de achtergrond-variant: de vragen d-f van die versie zijn hier één-op-één herbruikbaar.
-* **Consequenties voor M2.3 (Halfwaardedikte II).** Volledig identiek aan het origineel: R = N_d/N_0 < 0.5, 500 herhaalde experimenten met `DataSetHalfwaardedikteGlas(seed)`, bias-studie met `DataSetHalfwaardedikteGlasVariatie(s, d_input)` en d_true. Alleen de eenheden en de contextzinnen wisselen.
+* **Consequenties voor M2.3 (Halfwaardedikte II).** Volledig identiek aan het origineel: R = N_d/N_0 < 0.5, 500 herhaalde experimenten met `datasetHalfwaardedikteGlas(seed)`, bias-studie met `datasetHalfwaardedikteGlasVariatie(s, d_input)` en d_true. Alleen de eenheden en de contextzinnen wisselen.
 * **Consequenties voor M3.2 (Halfwaardedikte III).** Identiek: fit I(d) = I_0·(1/2)^(d/d_half) met lmfit, gewichten 1/√N, χ²ᵥ, vergelijking met polynoom, correlatie tussen I_0 en d_half. Eventueel modelvariant mét parameter voor de donkerruis als opstapje naar "het juiste model".
 * **Scheikunde-uitbreiding (optioneel).** Met de zelfde formule (Beer-Lambert) kun je een M1.4-variant op concentratiemetingen schrijven: de dichtheid van een kleurstof in een cuvet met vaste padlengte. De "halfwaardedikte" wordt dan "de halveringsconcentratie". Alleen oppakken als er een samenwerking met scheikunde is.

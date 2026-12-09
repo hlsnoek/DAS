@@ -13,7 +13,7 @@ We gaan er in deze opgave stap voor stap doorheen.
  
 > - Maak eerst 100 verschillende datasets. Elke dataset is een ton met 80 kogels. Dit kun je doen door steeds een andere *seed* mee te geven aan de dataset generator: 
 >	
->		datasets = [ds.DataSetGroteAantallen(i) for i in range(0,100)]
+>		datasets = [ds.datasetGroteAantallen(i) for i in range(0,100)]
 >
 > De seed zorgt ervoor dat de datasets verschillend zijn, het is als het startpunt van de random number generator. Als je steeds dezelfde seed meegeeft krijg je steeds dezelfde random dataset. (Probeer maar eens.) In eerste Grote Aantallen opgave werd de seed automatisch op 1 gezet. 
 

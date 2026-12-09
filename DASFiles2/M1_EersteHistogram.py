@@ -7,8 +7,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 import DAS_DatasetGenerator as ds
 
-# Creeer een dataset met de DataSetEersteHistogram functie in DAS:
-x = ds.DataSetEersteHistogram()
+# Creeer een dataset met de datasetEersteHistogram functie in DAS:
+x = ds.datasetEersteHistogram()
 
 # Maak een histogram met de hist functie van MatPlotLib:
 # Het aantal bins en de het bereik van de x-as wordt met de hand gekozen:

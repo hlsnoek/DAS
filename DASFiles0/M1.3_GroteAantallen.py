@@ -21,7 +21,7 @@ def maakSetGemiddelden(dataset) :
     return n, gemiddelden
 
 
-set_gauss = ds.DataSetGroteAantallen() 
+set_gauss = ds.datasetGroteAantallen() 
 
 
 

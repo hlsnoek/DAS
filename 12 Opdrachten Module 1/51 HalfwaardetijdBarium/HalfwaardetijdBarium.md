@@ -1,4 +1,4 @@
-# M1.4 - Halfwaardetijd I \* (Variant A)
+# M1.4 Halfwaardetijd I \* (Variant A)
 
 *Drop-in vervanging van M1.4 voor de verversingscyclus. Zelfde leergoals, zelfde vraagstructuur, zelfde datasgenerator-logica: alleen de natuurkunde is gewisseld van absorptie naar verval. Studenten voeren het experiment niet zelf uit; alles loopt via de simulatie.*
 
@@ -25,7 +25,7 @@ We gaan het experiment nu simuleren. Download het bestand `M1.4_Halfwaardetijd.p
 De volgende regel in de code maakt de dataset aan:
 
 ```
-counts,tijden = ds.DataSetHalfwaardetijd()
+counts,tijden = ds.datasetHalfwaardetijd()
 ```
 
 Deze lijsten bevatten de meetwaardes (in counts per interval van 30 s) en de middentijden van de intervallen (in s) sinds de start van de meting.
@@ -68,6 +68,6 @@ Beantwoord nu de volgende vragen:
   * Vraag d laat de student de discretisatie-bias expliciet beredeneren én een interpolatie-correctie bedenken. Dit is de tijd-domeinversie van de "eerste dikte onder de drempel"-bias, maar met een extra nuance: het raster ligt vast.
   * Vraag i maakt het fundamentele verschil met de dikte-opdracht expliciet: daar kies je je meetpunten (je zou extra plakken kunnen toevoegen rond de halvering), hier verstrijkt de tijd gelijkmatig. Mooi bruggetje naar "meetstrategie".
 * **Getallen voor de datasgenerator.** Kies T_half = 156 s (literatuurwaarde Ba-137m: 2,55 min) en meet intervallen van 30 s gedurende 20 minuten (40 punten). Met A_0 van orde 2000 counts per interval is de √N-onzekerheid ~1,4% en de rasterbias tot 30 s (ongeveer 20% van T_half): duidelijk zichtbaar in de M2.3-histogrammen. Draai indien gewenst het echte antwoord af met een iets afwijkende input-T_half zodat opgezochte uitwerkingen niet volstaan.
-* **Consequenties voor M2.3 (Halfwaardetijd II).** Eén-op-één vertaalbaar: ratio R = N_t/N_0 < 0.5, 500 herhaalde experimenten met `DataSetHalfwaardetijd(seed)`, bias-studie via `DataSetHalfwaardetijdVariatie(s, t_input)`, en t_true als referentie. De binning-tip (M2.3b) wordt hier zelfs leerzamer: de mogelijke uitkomsten liggen op een raster van 30 s, dus de bins moeten precies 30 s breed zijn en gecentreerd rond de meetmomenten.
+* **Consequenties voor M2.3 (Halfwaardetijd II).** Eén-op-één vertaalbaar: ratio R = N_t/N_0 < 0.5, 500 herhaalde experimenten met `datasetHalfwaardetijd(seed)`, bias-studie via `datasetHalfwaardetijdBariumVariatie(s, t_input)`, en t_true als referentie. De binning-tip (M2.3b) wordt hier zelfs leerzamer: de mogelijke uitkomsten liggen op een raster van 30 s, dus de bins moeten precies 30 s breed zijn en gecentreerd rond de meetmomenten.
 * **Consequenties voor M3.2 (Halfwaardetijd III).** Zelfde fit-opdracht: A(t) = A_0·(1/2)^(t/T_half) met lmfit, gewichten 1/√N, gereduceerde χ², vergelijking met een polynoom. Extra optie: laat de student ook de achtergrond als tweede modelvariant fitten (A(t) = N_b + A_0·(1/2)^(t/T_half)) — bij verval met een echte Achtergrond (die niet vervalt) faalt het model zonder achtergrondterm duidelijk, dezelfde les als bij de halfwaardedikte-variant.
 * **Veiligheid.** Omdat de studenten het experiment niet zelf uitvoeren, vervalt de praktische bezwaar van een Ba-137m-generator (vergunning, iso-lab). De tekst mag de fysiek echte context behouden.

@@ -23,7 +23,7 @@ def checkSD() :
         random_getal = student_nummer
       
         
-def DataSetEersteHistogram() :
+def datasetEersteHistogram() :
     checkSD()
     mu = random_getal%10
     sigma = ((random_getal)%100)/10 + 1
@@ -49,7 +49,7 @@ def genereerDistributieDP(n=500) :
     return set_pois
 
 
-def DataSetGroteAantallen(s=1) :
+def datasetGroteAantallen(s=1) :
     checkSD()
     mu = random_getal%100 + 100
     sigma = (random_getal%100)/10. + 1
@@ -62,7 +62,7 @@ def BerekenExponent(dikte, d_half,I_0) :
     I_d = I_0 * (0.5)**(dikte/d_half)
     return I_d
 
-def DataSetHalfwaardeDikte(s=1) :
+def datasetHalfwaardedikteLood(s=1) :
     checkSD()
     I_0 = random_getal%100 + 100
     d_half = (random_getal%100)/1000. + 1.5
@@ -78,7 +78,7 @@ def DataSetHalfwaardeDikte(s=1) :
     return metingen,diktes
 
 
-def DataSetHalfwaardeDikteVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N=16) :
+def datsetHalfwaardedikteLoodVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N=16) :
     checkSD()
     I_0 = (random_getal%100 + 100) * meettijd/120.
     if dtrue==-1 :
@@ -125,7 +125,7 @@ def datasetVogels() :
 def meetMassaReiger() :
     return (1300,1350)
 
-def meetLengteReiger() :
+def meetSpanwijdteReiger() :
     return (130,145)
 
 def GroteAantallenStdGenerator() :
@@ -167,7 +167,7 @@ def normpdf(x, mean, sd):
     num = m.exp(-(float(x)-float(mean))**2/(2*var))
     return num/denom
 
-def DeeltjesDataset() :
+def datasetDeeltjes() :
     checkSD()
     np.random.seed(1)
     mu = 100+random_getal%100

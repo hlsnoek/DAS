@@ -23,7 +23,7 @@ In het bestand `M1.3_GroteAantallen.py`, zie je eerst een aantal functies (**`be
 
 Eerst kijken we naar de regel:
 
-	set_gauss = ds.DataSetGroteAantallen()
+	set_gauss = ds.datasetGroteAantallen()
 	
 Hier wordt de dataset met de **gemeten kogelmassa (in gram)** aangemaakt waarbij de elementen een normaalverdeling volgen. We gaan eerst kijken naar de gehele dataset.
 

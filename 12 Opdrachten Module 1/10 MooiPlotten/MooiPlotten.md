@@ -18,13 +18,13 @@ We zullen hieronder wat uitleg over de code geven.
 
 In `M1_EersteHistogram.py` wordt eerst een dataset aangemaakt met de volgende regel:
 
-	x = ds.DataSetEersteHistogram()
+	x = ds.datasetEersteHistogram()
 
 Helemaal boven in de code vind je de regel:
 
 	import DAS_DatasetGenerator as ds	
 
-en zo weet je dat **`DataSetEersteHistogram()`** een functie is die in **`DAS_DatasetGenerator.py`** is gedefinieerd.
+en zo weet je dat **`datasetEersteHistogram()`** een functie is die in **`DAS_DatasetGenerator.py`** is gedefinieerd.
 Om dit bestand te kunnen runnen moet je eerst je studentnummer invoeren in de DAS_DatasetGenerator.
 
 > Open het bestand `DAS_DatasetGenerator.py`, vind de **`student_nummer`** variabele in regel 12 en voer hier je studentnummer in. 

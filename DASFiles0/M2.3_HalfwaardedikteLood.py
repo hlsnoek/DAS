@@ -9,8 +9,8 @@ import matplotlib.pyplot as plt
 
 halfdiktewaarden = []
 
-for j in range(0,50) : 
-    counts,diktes = ds.DataSetHalfwaardeDikte(j)
+for j in range(0,50): 
+    counts,diktes = ds.datasetHalfwaardedikteLood(j)
     # jouw code om de halfwaardedikte te vinden.
     # verzamel deze dan in een list:
     # halfdiktewaarden.append(d_half)
