@@ -68,7 +68,7 @@ In het hoofdstuk [Metingen en onzekerheid](/module-1/meetonzekerheid) heb je gel
 
 Soms is de relatieve fout handiger, zoals bij het vergelijken van metingen in een verschillende orde van grootte:
 
-> "De snelheid van het vliegtuig is bepaald op $$803.4 \pm 3.7$$ km/h, een relatieve onzekerheid van $$0.4\%$. De meting van de hardloper ($$18.32 \pm 0.22$$ km/h) is met een relatieve onzekerheid van $$1\%$$ juist minder nauwkeurig."
+> "De snelheid van het vliegtuig is bepaald op $$803.4 \pm 3.7$$ km/h, een relatieve onzekerheid van $$0.4\%$$. De meting van de hardloper $$18.32 \pm 0.22$$ km/h is met een relatieve onzekerheid van $$1\%$$ juist minder nauwkeurig."
 
 De onzekerheid vermeld je in de tekst op dezelfde manier als in de notatie-afspraken: met twee significante cijfers, en het resultaat met dezelfde precisie als de onzekerheid. Als je uit meerdere onzekerheden hebt gecombineerd met foutenpropagatie, vermeld dan kort welke onzekerheden het sterkst bijdragen:
 
