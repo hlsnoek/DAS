@@ -11,7 +11,7 @@ In dit deel bekijken we de verschillende manieren om data visueel te presenteren
 
 Als je data visualiseert, dan is het natuurlijk de bedoeling dat iemand anders deze makkelijk en goed kan interpreteren. Er zijn bepaalde richtlijnen voor het maken van goede, inzichtelijke plots. 
 
-De **richtlijnen zijn geen regels**. Er zijn altijd uitzonderlijke datasets die erom vragen om af te wijken van de richtlijnen. Blijf dus altijd goed nadenken over **wat** je doet en **waarom**. 
+De **richtlijnen zijn géén regels**. Er zijn altijd uitzonderlijke datasets die erom vragen om af te wijken van de richtlijnen. Blijf dus altijd goed nadenken over **wat** je doet en **waarom**. 
 
 Afhankelijk van wat voor soort metingen je hebt genomen, kies je uit een grafiek, een scatterplot, een staafdiagram of een histogram. 
 Elke van deze vormen van data-visualisatie wordt hieronder besproken.
@@ -20,8 +20,8 @@ Elke van deze vormen van data-visualisatie wordt hieronder besproken.
 ## Grafieken & Scatterplots
 
 Als je een relatie tussen twee grootheden wilt onderzoeken gebruik je een grafiek of een scatterplot. Grafieken en scatterplots zijn twee vormen van een diagram die veel op elkaar lijken. 
-Bij beide vormen geef je datapunten weer die steeds twee waarden kennen, bijvoorbeeld de massa en lengte. 
-Scatterplots gebruik je als voor een waarde van de ene grootheid meerdere waarden van de andere grootheid kunnen voorkomen. In het voorbeeld van lengte en massa zouden er bijvoorbeeld voor een gegeven massa meerdere waarden van de lengte kunnen voorkomen. Grafieken gebruik je als er maar één waarde voor een gegeven massa voorkomt.
+Bij beide vormen geef je datapunten weer die steeds twee waarden kennen, bijvoorbeeld de lengte en het gewicht. 
+Scatterplots gebruik je als voor een waarde van de ene grootheid meerdere waarden van de andere grootheid kunnen voorkomen. In het voorbeeld van lengte en gewicht zouden er bijvoorbeeld voor een gegeven gewicht meerdere waarden van de lengte kunnen voorkomen, bijvoorbeeld als je van meerdere mensen de lengte en gewicht meet, in dat geval gebruik je een scatterplot. Maar als je bijvoorbeeld de groei van een kind bijhoudt dan is er een duidelijke volgorde van de data en is er per gemeten lengte typisch maar één meting van het gewicht, je gebruikt dan een grafiek. 
 
 Bij **grafieken** verwacht je vaak een bepaalde relatie tussen de gemeten waarden. Op de horizontale as zet je de ingestelde of gekozen waarde, op de verticale as de gemeten waarde. Bijvoorbeeld als je de temperatuur meet op verschillende tijdstippen van de dag dan komt de tijd op de horizontale as en de temperatuur op de verticale as. 
 De punten in een grafiek mag je eventueel met een lijn verbinden. Maar let goed op, soms wordt het er niet duidelijker van. 
@@ -44,14 +44,14 @@ Voor het weergeven van grafieken en scatterplots in wetenschappelijke rapporten 
 #### Richtlijnen opmaak grafieken en scatterplots
 
 - Een grafiek van een dataset wordt geplot met punten en eventueel lijnen die de datapunten verbinden. Een scatterplot alleen met punten en nooit met een lijn.
-- Bij een enkele dataset wordt geen legenda gebruikt. Als er meerdere datasets in één grafiek worden weergegeven dan is een legenda noodzakelijk.
+- Bij een enkele dataset wordt géén legenda gebruikt. Als er meerdere datasets in één grafiek worden weergegeven dan is een legenda noodzakelijk.
 - Aslabels geven weer wat elke as representeert (inclusief eenheden!).
 - Assen beginnen zo mogelijk bij de oorsprong. Een uitzondering kan zijn als de data heel erg ver van de oorsprong af zit of als er bijvoorbeeld ook negatieve waarden voorkomen.
 - Op de assen vind je maatstreepjes die de waarden op de as markeren. Er bestaan grote en kleine maatstreepjes. Een as begint en eindigt op een groot maatstreepje met een waarde en niet op een klein maatstreepje of een maatstreep zonder getal. Tenzij er natuurlijk een goede reden is om hiervan af te wijken.  
-- Een grafiek voor een wetenschappelijk artikel of een verslag heeft geen titel. Een grafiek voor webteksten of lesmateriaal heeft over het algemeen wel een titel. 
+- Een grafiek voor een wetenschappelijk artikel of een verslag heeft géén titel. Een grafiek voor webteksten of lesmateriaal heeft vaak wel een titel. 
 - Als je de onzekerheid op de meetpunten kent, dan is het goed om deze ook weer te geven in je plot. Tenzij deze heel onoverzichtelijk wordt (zoals in een scatterplot met heel veel punten).
 
-*Let op!* Dit zijn weer richtlijnen en geen regels. Denk altijd goed na over wat je doet en waarom. Het eindresultaat moet goed begrijpbaar zijn en daarvoor is het soms nodig om van de richtlijnen af te wijken.
+*Let op!* Dit zijn weer richtlijnen en géén regels. Denk altijd goed na over wat je doet en waarom. Het eindresultaat moet goed begrijpbaar zijn en daarvoor is het soms nodig om van de richtlijnen af te wijken.
 
 
 ## Staafdiagrammen & Histogrammen
@@ -97,7 +97,7 @@ Bij het kiezen van een binbreedte moet je ook rekening houden met de waarden op 
 - Aslabels geven weer wat elke as representeert (inclusief eenheden!).
 - Assen beginnen zo mogelijk bij de oorsprong. Een uitzondering kan zijn als de data heel erg ver van de oorsprong af zit of als er bijvoorbeeld ook negatieve waarden voorkomen.
 - Op de assen vind je maatstreepjes die de waarden op de as markeren. Er bestaan grote en kleine maatstreepjes. Een as begint en eindigt op een groot maatstreepje met een waarde en niet op een klein maatstreepje of een maatstreep zonder getal. Tenzij er een natuurlijk een goede reden is om hiervan af te wijken.  
-- Een histogram of staafdiagram voor een wetenschappelijk artikel of een verslag heeft geen titel. 
+- Een histogram of staafdiagram voor een wetenschappelijk artikel of een verslag heeft géén titel. Een histogram of staafdiagram voor webteksten of lesmateriaal heeft vaak wel een titel.
 - De binbreedte. Meestal kies je voor het hele histogram dezelfde binbreedte, in sommige gevallen kun je verschillende binbreedtes kiezen. In elk geval geldt dat het histogram goed 'leesbaar' moet zijn. Het moet duidelijk blijven hoe de data gedistribueerd is. Wat is de trend? Zijn er afwijkingen van die trend?
 - Let bij histogrammen erg goed op waar de grens van een bin ligt. Vooral als je een dataset met natuurlijke getallen weergeeft is het belangrijk dat de bingrens netjes *tussen* de natuurlijke getallen ligt. Anders kan de distributie van de data verkeerd gerepresenteerd worden.
 - Het histogram is makkelijker leesbaar als de bins een natuurlijk interval hebben. Als de range van 0 tot 10 loopt is het heel gek om deze te verdelen in 7 bins.

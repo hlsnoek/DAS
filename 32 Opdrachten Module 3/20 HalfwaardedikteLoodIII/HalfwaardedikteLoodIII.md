@@ -1,5 +1,5 @@
 ## M3.2 Halfwaardedikte III \*\*\*
-<!--REF\label{/opdrachten-module-3/halfwaardeiii}-->
+<!--REF\label{/opdrachten-module-3/halfwaarde}-->
 
 In opgave M2.3 hebben we gezien dat de meetmethode die we gebruikten om de halfwaardedikte te bepalen niet optimaal was. Er was zeker sprake van een onzuivere meting doordat we stelselmatig een te hoge waarde van $${d_{half}}$$ terugkregen. 
 

@@ -19,7 +19,7 @@ We gaan er in deze opgave stap voor stap doorheen.
 
 We hebben hier gebruik gemaakt van een *list comprehension*. Dat is een verkorte manier van het toepassen van een *for* statement waarbij het resultaat direct de gewenste lijst oplevert zonder dat de commando's *extend* of *append* nodig zijn. Als je hier meer over wilt weten dan vind je op het internet veel voorbeelden, bijvoorbeeld [hier](https://www.w3schools.com/python/python_lists_comprehension.asp). 
 
-Je hebt nu een **`list`** die **`datasets`** heet met 100 items. Elk item in **`datasets`** is op zichzelf een lijst met 80 meetwaardes, deze komt overeen met één ton kogels.
+Je hebt nu een **`list`** die **`datasets`** heet met 100 items. Elk item in **`datasets`** is op zichzelf een lijst met 80 meetwaarden, deze komt overeen met één ton kogels.
 		
 > - **M2.1a) Maak eerst een histogram van *alle eerste* elementen, $$m_1$$, van de 100 datasets. Zorg dat je histogram er netjes uitziet.** <br>
 > Tip: Kijk eens of je hier een *list comprehension* voor kunt gebruiken. Welke index heeft het eerste element van een lijst in Python?
@@ -35,7 +35,7 @@ We nemen uit elke ton een steekproef van 10 kogels. We berekenen eerst het gemid
 
 Je ziet duidelijk dat niet elke steekproef hetzelfde gemiddelde oplevert. Er is een bepaalde spreiding van de gemiddelden $$g_{10}$$ die we hebben berekend. De verdeling van de gemiddelden heeft dus zelf ook weer een gemiddelde en een spreiding. 
 
-> - **M2.1d) Bereken van deze verdeling het gemiddelde $$\overline{g_{10}}$$, dit is het gemiddelde van de gemiddelden $$g_{10}$$. Bereken ook de standaardafwijking van de gemiddeldes: $$s_{g_{10}}$$.**
+> - **M2.1d) Bereken van deze verdeling het gemiddelde $$\overline{g_{10}}$$, dit is het gemiddelde van de gemiddelden $$g_{10}$$. Bereken ook de standaardafwijking van de gemiddelden: $$s_{g_{10}}$$.**
 
 De spreiding van de berekende gemiddelden kun je in dit geval zien als een maat voor de meetonzekerheid. Immers, we zien dat de berekende grootheid ($$g_{10}$$) niet altijd hetzelfde resultaat geeft. Het berekende resultaat *varieert*. Als mate van de meetonzekerheid nemen we de standaardafwijking van de verdeling. 
 
@@ -48,11 +48,10 @@ We gaan dit herhalen voor verschillende groottes van de steekproef $$n$$.
 > - **M2.1e) Maak een grafiek waarin je de berekende standaardafwijking $$s_{g_n}$$ uitzet tegen de grootte van de steekproef, $$n$$.**<br><br>
 > 
 > 
-> - **M2.1f) Maak een nieuwe grafiek waarin je de berekende $$s_{g_n}$$ uitzet tegen $$1/\sqrt{n}$$.**<br><br>
+> - **M2.1f) Maak een nieuwe grafiek waarin je de berekende $$s_{g_n}$$ uitzet tegen $$1/\sqrt{n}.$$**<br><br>
 > 
 > 
-> - **M2.1g) Kun je iets zeggen over de grafieken? Beschrijf wat je ziet en probeer daar een conclusie uit te trekken.**
-
+> - **M2.1g) Beschrijf wat je ziet in de grafieken uit M2.1e en M2.1f, gebruik hiervoor de aanwijzingen in het hoofdstuk [Rapporteren](/module-2/rapporteren).** 
 
 Wat we hebben gedaan in deze opdracht is illustreren wat er gebeurt met de spreiding (onzekerheid) van een steekproefgemiddelde als we een steeds grotere steekproef nemen. 
 

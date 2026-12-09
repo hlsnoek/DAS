@@ -10,9 +10,9 @@ In dit hoofdstuk leren we hoe je wetenschappelijke resultaten goed onder woorden
 
 Stel dat je de radioactiviteit van een banaan hebt gemeten en je wilt dit resultaat rapporteren. Er zijn verschillende manieren om dat te doen:
 
-> *"Het experiment toont aan dat bananen radioactief zijn."*<br>
-> *"Het lijkt er een beetje op dat de banaan misschien iets radioactief zou kunnen zijn."*<br>
-> *"In het experiment is een activiteit gemeten van 120 ± 11 tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."*<br>
+> * "Het experiment toont aan dat bananen radioactief zijn."
+> * "Het lijkt er een beetje op dat de banaan misschien iets radioactief zou kunnen zijn."
+> * "In het experiment is een activiteit gemeten van $$120 \pm 11$$ tellingen per minuut; dit is consistent met de bekende hoeveelheid kalium-40 in een banaan."
 
 De eerste zin is te sterk: één meting *toont* niets aan. De tweede is te zwak: je hebt een duidelijk signaal gemeten en dat mag je zeggen. De derde zin is de juiste: het resultaat wordt genoemd mét onzekerheid, en de conclusie is voorzichtig maar duidelijk.
 
@@ -68,7 +68,7 @@ In het hoofdstuk [Metingen en onzekerheid](/module-1/meetonzekerheid) heb je gel
 
 Soms is de relatieve fout handiger, zoals bij het vergelijken van metingen in een verschillende orde van grootte:
 
-> "De snelheid van het vliegtuig is bepaald op 803 ± 3 km/h, een relatieve onzekerheid van 0.4%. De meting van de hardloper (18.3 ± 0.2 km/h) is met een relatieve onzekerheid van 1% juist minder nauwkeurig."
+> "De snelheid van het vliegtuig is bepaald op $$803.4 \pm 3.7$$ km/h, een relatieve onzekerheid van $$0.4\%$. De meting van de hardloper ($$18.32 \pm 0.22$$ km/h) is met een relatieve onzekerheid van $$1\%$$ juist minder nauwkeurig."
 
 De onzekerheid vermeld je in de tekst op dezelfde manier als in de notatie-afspraken: met twee significante cijfers, en het resultaat met dezelfde precisie als de onzekerheid. Als je uit meerdere onzekerheden hebt gecombineerd met foutenpropagatie, vermeld dan kort welke onzekerheden het sterkst bijdragen:
 
@@ -116,7 +116,7 @@ Een goede resultatenparagraaf heeft een vaste opbouw:
 
 Voorbeeld van een complete resultatenparagraaf over een halfwaarde-proef die wellicht lijkt op [de opdracht uit module 1](/opdrachten-module-1/halfwaarde):
 
-> "De intensiteit van een gamma-stralingbron is gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 10 minuten, waarbij er tussen bron en telbuis platen aluminium geplaatst zijn met een dikte van 1.0 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het aluminium, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in aluminium. De halfwaardedikte is bepaald als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder aluminium, en is gevonden bij 13.2 ± 0.2 cm."
+> "De intensiteit van een gamma-stralingbron is gemeten met een Geiger-Müllertelbuis, telkens gedurende een interval van 10 minuten, waarbij er tussen bron en telbuis platen aluminium geplaatst zijn met een dikte van 1.0 cm per plak. De figuur toont het gemeten aantal counts als functie van de totale dikte van het aluminium, met foutenvlaggen. Het aantal counts neemt over het gemeten interval af, zoals verwacht voor absorptie van gammastraling in aluminium. De halfwaardedikte is bepaald als de kleinste dikte waarvoor het aantal counts is gehalveerd ten opzichte van de meting zonder aluminium, en is gevonden bij $$13.21 \pm 0.25$$ cm."
 
 ### Veelgemaakte fouten
 

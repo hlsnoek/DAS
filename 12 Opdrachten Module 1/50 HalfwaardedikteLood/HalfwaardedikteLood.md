@@ -1,5 +1,5 @@
 ## M1.4 Halfwaardedikte I *
-<!--REF\label{/opdrachten-module-1/halfwaardei}-->
+<!--REF\label{/opdrachten-module-1/halfwaarde}-->
 
 We voeren een experiment uit waarbij de halfwaardedikte van lood wordt bepaald voor een bepaalde gamma-bron. De bron produceert gamma straling met een onbekende energie. Een halfwaardedikte is gedefinieerd als precies de dikte van het materiaal die je nodig hebt om de intensiteit van de bron te halveren. De halfwaardedikte hangt af van zowel het materiaal als van de energie van de straling. Dit is een belangrijke grootheid om te weten als je bijvoorbeeld ziekenhuispersoneel wil beschermen tegen straling die bij het maken van een röntgenfoto vrijkomt.
 
@@ -25,14 +25,14 @@ De volgende regel in de code maakt de dataset aan:
 
 	counts,diktes = ds.DataSetHalfwaardeDikte()
 
-Deze lijsten bevatten de meetwaardes (in counts) en de diktes lood (in cm) die tussen de bron en de telbuis zijn geplaatst. We gaan eerst de meetwaardes met foutenvlaggen in een grafiek plotten.
+Deze lijsten bevatten de meetwaarden (in counts) en de diktes lood (in cm) die tussen de bron en de telbuis zijn geplaatst. We gaan eerst de meetwaarden met foutenvlaggen in een grafiek plotten.
 
 > - Voor het plotten maak je een lijst aan met voor elk punt de onzekerheden op de gemeten aantal counts. De onzekerheden moet je dus zelf berekenen. <br>
 >  Je kunt met de volgende code de foutenvlaggen plotten.
 > 
 >         plt.errorbar(diktes,counts, yerr=fouten, fmt = 'o', label='"data"')
 >
-> - **M1.4b) Maak de grafiek met meetwaardes en foutenvlaggen. Let goed op de leesbaarheid van de grafiek, gebruik hiervoor de richtlijnen.**
+> - **M1.4b) Maak de grafiek met meetwaarden en foutenvlaggen. Let goed op de leesbaarheid van de grafiek, gebruik hiervoor de richtlijnen.**
 
 We gaan nu de halfwaardedikte bepalen met de volgende methode. We kijken eerst naar het punt $$N_0$$ dus het aantal counts als er geen loodplakken zijn geplaatst. Nu zoeken we de eerste dikte, $$d$$, in de grafiek waarvoor geldt dat $$N\leq 0.5 \times N_0$$.
 

@@ -16,7 +16,7 @@ We hebben een ton met kogels en een heel nauwkeurige weegschaal. We kunnen ons v
 - De derde vraag die je kunt stellen is: Wat is het gemiddelde van de kogelmassa's? Om die vraag te beantwoorden kunnen we een steekproef nemen uit de ton. We zien dan al snel een spreiding ontstaan. Bij de eerste kogel kunnen we nog heel weinig zeggen over het populatiegemiddelde en zeker niets over de spreiding. Bij twee kogels heb je al wat meer informatie. Mocht je de standaardafwijking $$\sigma_m$$ van de populatie kennen, dan kun je zelfs al uitrekenen wat de onzekerheid is op het steekproefgemiddelde met behulp van de $$\sqrt{n}$$ wet. Als je steekproef redelijk groot is, dan kun je ook de gemeten spreiding van de steekproef, $$s_n$$,  hiervoor gebruiken. De onzekerheid waar we hier over hebben gaat dus niet over de onzekerheid op de massa van een enkele kogel, maar over de onzekerheid op de centrale waarde van het gemiddelde van de kogelmassa's zelf.
 
 
-We willen bepalen  wat een **gemiddelde** kogel uit de ton weegt, en om dit in te schatten  nemen we een steekproef van kogels uit de ton. We onderzoeken hoe de onzekerheid op de centrale waarde van dit gemiddelde afhangt van de grootte van de steekproef. We focussen dus op de spreiding van de berekende gemiddeldes. In M2.1 hebben we een verband gezien tussen de spreiding van de bepaalde gemiddelden en de grootte van de steekproef. In deze opdracht gaan we deze nu 'fitten' met behulp van de kleinste-kwadratenmethode. 
+We willen bepalen  wat een **gemiddelde** kogel uit de ton weegt, en om dit in te schatten  nemen we een steekproef van kogels uit de ton. We onderzoeken hoe de onzekerheid op de centrale waarde van dit gemiddelde afhangt van de grootte van de steekproef. We focussen dus op de spreiding van de berekende gemiddelden. In M2.1 hebben we een verband gezien tussen de spreiding van de bepaalde gemiddelden en de grootte van de steekproef. In deze opdracht gaan we deze nu 'fitten' met behulp van de kleinste-kwadratenmethode. 
 
 
 We beginnen met het fitten van datapunten met gelijke fouten. Later gebruiken we meer realistische onzekerheden op de datapunten.
@@ -26,7 +26,7 @@ Met de volgende instructie kun je de datapunten opvragen:
 
 De **`inv_sqrt_n`** punten zijn de waarden van $$1/\sqrt{n}$$ waarbij $$n$$ de grootte is van de steekproef zoals je die in M2.1 hebt genomen, **`std_n`** is de onzekerheid $$s_{g_{n}}$$ en **`std_n_err`** zijn de onzekerheden op de waarden van $$s_{g_n}$$. In deze opdracht noteren we $$s_{g_n}$$ als $$s_n$$ en de onzekerheid op deze standaardafwijking als $$\Delta s_n$$. 
 
-Voor deze dataset zijn de waarden van $$\Delta s_n$$ dus nog allemaal gelijk, later in deze opdracht zullen we met meer realistische onzekerheden gaan werken en kijken we naar het effect van de fouten op het fit resultaat. Maar eerst gaan we de fit opzetten.
+Voor deze dataset zijn de waarden van $$\Delta s_n$$ dus nog allemaal gelijk, later in deze opdracht zullen we met meer realistische onzekerheden gaan werken en kijken we naar het effect van de fouten op het fitresultaat. Maar eerst gaan we de fit opzetten.
 
 De wortel-n-wet zegt dat de spreiding van een som van $$n$$ onafhankelijke metingen groeit met $$\sqrt{n}$$; voor het gemiddelde betekent dit dat de onzekerheid afneemt met $$1/\sqrt{n}$$.
 Naar aanleiding van de $$\sqrt{n}$$-wet verwachten we dus dat de relatie tussen $$n$$ en $$s_{n}$$ er als volgt uitziet:<br>
@@ -35,7 +35,7 @@ $${\displaystyle s_{n} = \sigma/\sqrt{n}.}$$
 
 De parameter $$\sigma$$ is nu de standaardafwijking van de originele verdeling van de massa van de kogels, dus van de populatie. De schatting $$\hat{\sigma}$$ is de waarde van $$\sigma$$ die we proberen te bepalen met de fit. 
 
-> * Maak eerst een grafiek waarbij je **`std_n`** tegen **`inv_sqrt_n`** uitzet met de foutenvlaggen. Gebruik hier niet de code voor uit M2.1 maar, maak gebruik van de dataset die je met het commando hierboven verkrijgt. Kijk goed naar de punten en probeer alvast voor jezelf in te schatten welke waarde je verwacht voor $$\sigma$$.
+> * Maak eerst een grafiek waarbij je **`std_n`** tegen **`inv_sqrt_n`** uitzet met de foutenvlaggen. Gebruik hier niet de code uit M2.1, maar maak gebruik van de dataset die je met het commando hierboven verkrijgt. Kijk goed naar de punten en probeer alvast voor jezelf in te schatten welke waarde je verwacht voor $$\sigma$$.
 >
 >
 > * Vind nu de meest optimale waarde van $$\sigma$$ door gebruik te maken van [de kleinste-kwadratenmethode](/module-3/kleinste-kwadraten). 

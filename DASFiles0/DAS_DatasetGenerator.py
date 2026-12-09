@@ -125,7 +125,7 @@ def datasetVogels() :
 def meetMassaReiger() :
     return (1300,1350)
 
-def meetLengteReiger() :
+def meetSpanwijdteReiger() :
     return (130,145)
 
 def GroteAantallenStdGenerator() :
