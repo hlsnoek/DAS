@@ -51,4 +51,4 @@ Beantwoord nu de volgende vragen:
 > - **M1.4h) Hoe zou je dit experiment kunnen verbeteren. Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
 
 
-Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf formaat** en lever deze samen met de 4 python scriptjes in. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.
+Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf-formaat** en lever deze samen met de 4 Python bestande in. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.

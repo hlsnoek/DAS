@@ -3,7 +3,7 @@
 /Users/snoek/GitHub/DAS/README.md
 /Users/snoek/GitHub/DAS/00 Informatie/10 Installatie/Installatie.md
 /Users/snoek/GitHub/DAS/00 Informatie/20 Inleveropdrachten/Inleveropdrachten.md
-/Users/snoek/GitHub/DAS/00 Informatie/30 Tussentoetsen/Tussentoetsen.md
+
 
 /Users/snoek/GitHub/DAS/10 Module 1/00 Introductie/Introductie.md
 /Users/snoek/GitHub/DAS/10 Module 1/01 Basisbegrippen/Basisbegrippen.md
@@ -18,7 +18,7 @@
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/20 Distributies/Distributies.md			
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/30 Eigenschappen/Eigenschappen.md		
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/40 GroteAantallen/GroteAantallen.md		
-/Users/snoek/GitHub/DAS/12 Opdrachten Module 1/50 HalfwaardedikteLood/HalfwaardedikteLood.md		
+/Users/snoek/GitHub/DAS/12 Opdrachten Module 1/50 Halfwaarde/HalfwaardedikteLood.md		
 
 /Users/snoek/GitHub/DAS/20 Module 2/00 Introductie/Introductie.md
 /Users/snoek/GitHub/DAS/20 Module 2/03 Wet van Grote Aantallen/Wet van Grote Aantallen.md	
@@ -29,7 +29,7 @@
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/00 Opdrachten/Opdrachten.md		   
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/10 GroteAantallen/GroteAantallen.md	   
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/22 Reigers/Reigers.md			   
-/Users/snoek/GitHub/DAS/22 Opdrachten Module 2/30 HalfwaardedikteII/HalfwaardedikteII.md   
+/Users/snoek/GitHub/DAS/22 Opdrachten Module 2/30 Halfwaarde/HalfwaardedikteLoodII.md   
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/40 SupermarktPlaatjes/SuperMarktPlaatjes.md
 
 /Users/snoek/GitHub/DAS/30 Module 3/00 Introductie/Introductie.md			   
@@ -41,7 +41,7 @@
 /Users/snoek/GitHub/DAS/30 Module 3/12 De chikwadraat toets/Theorie.md
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/00 Opdrachten/Opdrachten.md		   
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/10 GroteAantallenIII/GroteAantallenIII.md   
-/Users/snoek/GitHub/DAS/32 Opdrachten Module 3/20 HalfwaardedikteIII/HalfwaardedikteIII.md
+/Users/snoek/GitHub/DAS/32 Opdrachten Module 3/20 Halfwaarde/HalfwaardedikteLoodIII.md
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/40 EenNieuwDeeltje/EenNieuwDeeltje.md
 
 /Users/snoek/GitHub/DAS/31 Appendix/10 Chi-Kwadraat Toets/ChiKwadraatOverschrijdingskansen.md 

@@ -9,7 +9,7 @@ Er bestaan 160 verschillende plaatjes.
 
 We willen weten wat het gemiddelde aantal pakjes is dat je nodig hebt om het boek te vullen. Dit zou je eventueel kunnen berekenen, maar wij gaan het simuleren. 
 
-> - Schrijf een programma waarin je een simulatie maakt. Je gaat in de simulatie steeds een pakje plaatjes openen en deze in je boek plakken. Op het moment dat je boek vol is, ben je klaar. Houdt bij hoeveel pakjes je nodig hebt om het boek vol te krijgen. Herhaal dit proces een heleboel keer. 
+> - Schrijf een programma waarin je een simulatie maakt. Je gaat in de simulatie steeds een pakje plaatjes openen en deze in je boek plakken. Op het moment dat je boek vol is, ben je klaar. Houd bij hoeveel pakjes je nodig hebt om het boek vol te krijgen. Herhaal dit proces een heleboel keer. 
 
 **Let op** Bedenk zelf hoe vaak je dit experiment moet herhalen. De kansen moet je natuurlijk wel redelijk nauwkeurig kunnen berekenen. Een goede indicatie dat je het juiste aantal boeken simuleert, is dat de verdeling er redelijk glad uit ziet. 
 
@@ -41,10 +41,10 @@ We willen weten wat het gemiddelde aantal pakjes is dat je nodig hebt om het boe
 > - **M2.4d) Wat is de kans dat je meer dan 250 pakjes plaatjes nodig hebt gehad om je boek te vullen? Presenteer de berekende kans met daarbij de berekende onzekerheid op de kans.**<br><br>
 > 
 > 
-> - **M2.4e) Presenteer de modus, het gemiddelde en de mediaan van de distributie.**<br><br>
+> - **M2.4e) Presenteer de modus, het gemiddelde en de mediaan van de verdeling.**<br><br>
 > 
 > 
-> - **M2.4f) Wat zijn de variantie en de standaardafwijking van de distributie?**<br><br>
+> - **M2.4f) Wat zijn de variantie en de standaardafwijking van de verdeling?**<br><br>
 > 
 > Tip: Denk bij het noteren van de antwoorden ook aan de juiste notatie en de eenheden.<br><br>
 

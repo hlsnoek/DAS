@@ -55,9 +55,10 @@ Het populatiegemiddelde wordt als volgt genoteerd:
 
 $$\mu = \frac{1}{N}{\displaystyle \sum_{i=1}^{N}X_{i}}$$
 
-Hierbij is $$N$$ het aantal elementen in de populatie, en zijn $$X_i,\dots,X_N$$ de waarden van de grootheid in de populatie. Let op dat voor de steekproefgrootte $$n$$ wordt gebruikt en voor de populatiegrootte $$N.$$ Een ander begrip die nauw verwant is aan het populatiegemiddelde, is de verwachtingswaarde $$E(X)$$ vernoemd naar het Engelse woord *expectation*. Dit is de Ook kun je een subscript toevoegen om aan te geven van welke grootheid je het gemiddelde berekent, bijvoorbeeld hier $$\mu_X.$$
+Hierbij is $$N$$ het aantal elementen in de populatie, en zijn $$X_i,\dots,X_N$$ de waarden van de grootheid in de populatie. Let op dat voor de steekproefgrootte $$n$$ wordt gebruikt en voor de populatiegrootte $$N.$$ Ook kun je een subscript toevoegen om aan te geven van welke grootheid je het gemiddelde berekent, bijvoorbeeld hier $$\mu_X.$$
+Een ander begrip dat nauw verwant is aan het populatiegemiddelde, is de verwachtingswaarde $$E(X)$$ vernoemd naar het Engelse woord *expectation*.  
 
-Je ziet dat het steekproefgemiddelde erg lijkt op de uitdrukking voor het populatiegemiddelde. Het verschil is dat het steekproefgemiddelde niet per se gelijk is aan de verwachtingswaarde van de populatie. Het is wel zo dat, hoe beter de steekproef overeenkomt met de populatie, des te dichter ligt het steekproef gemiddelde bij de verwachtingswaarde van de populatie. Met behulp van een goed uitgevoerde steekproef kan het statistische gedrag van een populatie dus benaderd worden.
+Je ziet dat het steekproefgemiddelde erg lijkt op de uitdrukking voor het populatiegemiddelde. Het verschil is dat het steekproefgemiddelde niet per se gelijk is aan de verwachtingswaarde van de populatie. Het is wel zo dat, hoe beter de steekproef overeenkomt met de populatie, des te dichter ligt het steekproefgemiddelde bij de verwachtingswaarde van de populatie. Met behulp van een goed uitgevoerde steekproef kan het statistische gedrag van een populatie dus benaderd worden.
 
 > **Voorbeeld** Stel je voor dat we de volgende steekproef hebben:
 > 
@@ -117,9 +118,11 @@ Het komt ook voor dat er twee of meer getallen zijn die vaker voorkomen dan ande
 
 Een voorbeeld van een bimodale dataset is:
 
-$$1,2,3,3,4,4,4,4,5,6,11,11,11,15$$.
+$$1,2,3,3,4,4,4,5,6,11,11,11,15$$.
 
 Zowel het getal 4 als het getal 11 komen drie keer voor in de set. De set is dus bimodaal met modus 4 en modus 11.
+
+Bij continue verdelingen is een modus eenvoudig te herkennen als een lokaal maximum in de verdeling. Een verdeling kan meerdere modussen hebben. De lokale maxima hoeven hier niet exact even hoog te zijn. 
 
 Bij sommige soorten dataverdelingen is het gebruikelijker om over de modus te praten dan over het gemiddelde of de mediaan. Een voorbeeld hiervan is de [Landau](https://en.wikipedia.org/wiki/Landau_distribution)-distributie die een slecht gedefinieerd gemiddelde en mediaan kent door een lange staart in de distributie.
 
@@ -251,7 +254,7 @@ We berekenen de eigenschappen van een aantal datasets als voorbeeld.
 > Hieronder bepalen we de *statistieken* voor deze steekproef.
 > 
 > - De grootte van de steekproef: $$n = 5.$$  
-> - De spreidingsbreedte is $$1.90$$ m-$$1.61$$ m $$= 39$$ cm.  
+> - De spreidingsbreedte is $$1.90$$ m-$$1.61$$ m $$= 29$$ cm.  
 > - De mediaan ligt in het midden van de gesorteerde dataset. Dit is 1.79 m.  
 > - Het gemiddelde $$\bar{L} = 1.77$$ m.  
 > - De variantie is: <br> 

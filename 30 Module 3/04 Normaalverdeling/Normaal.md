@@ -109,7 +109,7 @@ Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$
 
 > **Voorbeeld Tweezijdige kans:** Een stochast $$x$$ is normaalverdeeld met gemiddelde $$\mu = 20$$ en standaardafwijking $$\sigma=4$$. De kans op een uitkomst die meer afwijkt dan 2 van het gemiddelde is nu gelijk aan
 > 
-> $$\begin{aligned} P(|x-\mu| > 2) &= 2 \times P\left(z > \frac{\mu + \Delta}{\sigma}\right) \\  &= 2 \times P\left(z > \frac{2}{4}\right) \\  &= 2\times P\left( z > 0.5 \right).  \end{aligned}$$ 
+> $$\begin{aligned} P(|x-\mu| > 2) &= 2 \times P\left(z > \frac{\Delta}{\sigma}\right) \\  &= 2 \times P\left(z > \frac{2}{4}\right) \\  &= 2\times P\left( z > 0.5 \right).  \end{aligned}$$ 
 > 
 > In de z-score-tabel kunnen we nu de bijbehorende kans opzoeken, deze is $$2\times P\left( z > 0.5 \right)=(2 \times 0.30854) = 0.61708$$.
 > We schrijven  

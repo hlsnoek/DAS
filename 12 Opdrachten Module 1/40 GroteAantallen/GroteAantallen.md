@@ -12,7 +12,7 @@ We herhalen het experiment daarom nog een paar keer en elke keer kijken we naar 
 
 Doordat we meerdere metingen hebben genomen is de nauwkeurigheid op het gemiddelde, en zo de nauwkeurigheid van de grootheid die we wilden bepalen, een heel stuk verbeterd. Intuïtief snappen we dat hoe meer kogeltjes we wegen uit de ton hoe beter we weten wat het gemiddelde is van de kogeltjes in de ton.
 
-De Wet van de grote aantallen zegt dat als we een verdeling hebben van random (stochastische) waarden, en deze verdeling een mathematisch goed gedefinieerd gemiddelde heeft, dat het gemiddelde van een steeds grotere dataset convergeert naar het gemiddelde van de verdeling (de verwachtingswaarde). Dit betekent dus dat als de dataset aan de voorwaarde voldoet, we een steeds nauwkeuriger beeld hebben van wat het gemiddelde van de data is. We komen hier later nog uitgebreid op terug.
+De wet van de grote aantallen zegt dat als we een verdeling hebben van random (stochastische) waarden, en deze verdeling een mathematisch goed gedefinieerd gemiddelde heeft, dat het gemiddelde van een steeds grotere dataset convergeert naar het gemiddelde van de verdeling (de verwachtingswaarde). Dit betekent dus dat als de dataset aan de voorwaarde voldoet, we een steeds nauwkeuriger beeld hebben van wat het gemiddelde van de data is. We komen hier later nog uitgebreid op terug.
 
 We gaan onze metingen simuleren om een gevoel te krijgen hoe de wet van grote aantallen werkt.
 

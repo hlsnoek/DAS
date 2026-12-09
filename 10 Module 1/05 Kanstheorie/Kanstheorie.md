@@ -3,7 +3,7 @@
 1. Ordered TOC
 {:toc}
 
-In dit hoofdstuk leren we over kanstheorie en kansdichtheidsfuncties. Kanstheorie
+In dit hoofdstuk leren we over kanstheorie en kansverdelingen. Kanstheorie
 speelt een belangrijke rol in het begrijpen en bepalen van meetonzekerheden. 
 Zoals in het hoofdstuk over [meetonzekerheden](/module-1/meetonzekerheid) is uitgelegd kunnen meetonzekerheden verschillende oorzaken hebben. Bij elk van die oorzaken hoort een bepaalde waarschijnlijkheidsverdeling en deze zijn verbonden aan kansprocessen. 
 
@@ -11,7 +11,7 @@ Vaak willen we metingen gebruiken om voorspellingen te doen of hypotheses te toe
 serie meetgegevens willen gebruiken, dan is het belangrijk om te weten wat de
 meetonzekerheden zijn. Deze kunnen we vervolgens gebruiken om te kijken hoe goed ze passen bij een bepaald voorspeld patroon of hoe goed ze een theorie bevestigen of juist weerleggen. 
 
-Om die stap later te kunnen maken, moeten we eerst meer leren over kanstheorie en hierna over kansdichtheidsfuncties. In dit hoofdstuk maken we daar een begin mee. 
+Om die stap later te kunnen maken, moeten we eerst meer leren over kanstheorie en hierna over kansverdelingen. In dit hoofdstuk maken we daar een begin mee. 
 
           
 
@@ -52,7 +52,7 @@ Waarbij we het aantal malen dat we uitkomst A krijgen uit ons experiment delen d
 
 In het geval van de dobbelsteen wordt deze formule dan: 
 
-$$\displaystyle{P(4) = lim_{n \to \infty} \frac{\text{uitkomst is 4}}{\text{totaal aantal worpen}}.}$$
+$$\displaystyle{P(4) = lim_{n \to \infty} \frac{\text{aantal worpen met uitkomst 4}}{\text{totaal aantal worpen}}.}$$
 
 Hoe vaker we de dobbelsteen gooien, des te nauwkeuriger kunnen we de kans op een uitkomst 4 bepalen.
 
@@ -96,11 +96,11 @@ $$ P(\text{niet A}) = 1 - P(A) .$$<br>
 3. Als de uitkomst $$B$$ *bestaat* dan geldt: <br> 
 $$0 < P(B) \leq 1.$$<br>
 Een kans moet dus altijd groter zijn dan nul voor alle elementen in de uitkomstenverzameling. 
-3. **De *of* Regel**:  <a name="OfRegel"></a> 
+3. **De *of*-regel**:  <a name="OfRegel"></a> 
 Als de uitkomsten $$A$$ en $$B$$ *wederzijds uitsluitend* zijn, ofwel als $$A$$ plaatsvindt, dan kan $$B$$ nooit plaatsvinden, dan geldt:<br>
 $$P(A\text{ of }B) \equiv P(A \cup B) = P(A) + P(B).$$<br>
 We mogen in dit geval de kansen dus optellen.
-4. **De *en* regel**: <a name="EnRegel"></a>
+4. **De *en*-regel**: <a name="EnRegel"></a>
 Als de uitkomsten $$A$$ en $$B$$ onafhankelijk zijn, dus als de uitkomst van $$A$$ niets zegt over de kans op $$B$$, dan geldt: <br>
 $$P(A\text{ en }B) = P(A) \cdot P(B).$$<br>
 

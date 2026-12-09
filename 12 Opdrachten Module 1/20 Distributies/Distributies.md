@@ -71,10 +71,10 @@ Waarschijnlijk komt niet elke mogelijke uitkomst evenveel keer voor in je datase
 
 > - **M1.1f) Vergelijk het histogram met je verwachtingen. Is het hetzelfde of is het anders dan je verwachtingen? Leg uit waarom.** 
 
-> - **M1.1g) Hoe zijn zien de kansverdelingen er per uitkomst uit.  Als je het experiment opnieuw zou doen, wat is dan de kans dat je maar 1 keer een 6 zult gooien en met welke formule reken je die uit?**
+> - **M1.1g) Hoe zien de kansverdelingen er per uitkomst uit.  Als je het experiment opnieuw zou doen, wat is dan de kans dat je maar 1 keer een 6 zult gooien en met welke formule reken je die uit?**
 
 
 Verzamel je antwoorden op het template voor module 1.
-**Je moet straks de code ook inleveren!**. Zorg dat de resultaten die je presenteert overeenkomen met wat je Python programma voor resultaten geeft. Als er verschillen in zitten geven dan worden er geen punten gegeven voor dat deel van de opdracht.
+**Je moet straks de code ook inleveren!**. Zorg dat de resultaten die je presenteert overeenkomen met wat je Python programma voor resultaten geeft. Als er verschillen in zitten, dan worden er geen punten gegeven voor dat deel van de opdracht.
 
 Als je alle andere opdrachten voor module 1 ook hebt gemaakt kun je de opdrachten en code inleveren via de ANS website. Bij de laatste opgave voor module 1 vind je hier meer informatie over. 

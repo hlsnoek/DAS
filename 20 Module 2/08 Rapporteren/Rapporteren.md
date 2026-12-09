@@ -1,4 +1,4 @@
-#Resultaten rapporteren
+# Resultaten rapporteren
 <!--REF\label{/module-2/rapporteren}-->
 
 1. Ordered TOC
@@ -46,7 +46,7 @@ Belangrijk is dat je een trend altijd koppelt aan het gemeten interval. Een meti
 
 ![Hertzsprung-Russel diagram van bolhoop M55.](HRScatter2.png){:width="40%"}<br>
 
-Kijk ter illustratie nog eens naar de scatterplot van de bolhoop: hier is geen "verloop" te benoemen omdat er geen volgorde zit in de datapunten. Je beschrijft een scatterplot met woorden als *groepering*, *cluster* en *dichtheid*: "De sterren groeperen zich in twee clusters in het oppervlaktetemperatuur-lichtkracht-diagram."
+Kijk ter illustratie nog eens naar de scatterplot van de bolhoop<!--FIG , zie Fig. \ref{fig:HRScatter2},-->: hier is geen "verloop" te benoemen omdat er geen volgorde zit in de datapunten. Je beschrijft een scatterplot met woorden als *groepering*, *cluster* en *dichtheid*: "De sterren groeperen zich in twee clusters in het oppervlaktetemperatuur-lichtkracht-diagram."
 
 In een histogram beschrijf je de *verdeling*: symmetrisch of asymmetrisch, met of zonder lange staart, en waar de piek ligt.
 
@@ -84,7 +84,7 @@ Niet elke waarneming rechtvaardigt dezelfde conclusie. Gebruik de volgende *ladd
 4.  "Dit ondersteunt de hypothese dat ..."
 5.  "Dit bewijst dat ..." (bijna nooit correct in de natuurkunde)
 
-Hoe hoger op de ladder, hoe meer voorwaarden er aan je meting en je redenering moeten voldoen. De onderste trede is vrijwel nooit haalbaar: één experiment kan een hypothese ondersteunen of weerleggen, maar "bewijzen" in de wiskundige zin kan zelden.
+Hoe hoger op de ladder, hoe meer voorwaarden er aan je meting en je redenering moeten voldoen. De bovenste trede is vrijwel nooit haalbaar: één experiment kan een hypothese ondersteunen of weerleggen, maar "bewijzen" in de wiskundige zin kan zelden.
 
 Denk terug aan de correlatie tussen de ijsverkoop en de buitentemperatuur: je mag zeggen dat de twee gecorreleerd zijn en zelfs dat de buitentemperatuur een oorzaak is, want er is een plausibele, bekende verklaring. Maar bij het voorbeeld van de reddingsvesten uit de [Simpson-paradox](/module-2/meerdimensionale-data) leek het op het eerste gezicht alsof reddingsvesten gevaarlijk waren; de juiste bewoording had vanaf het begin voorzichtig moeten zijn: "er is een correlatie tussen het dragen van reddingsvesten en verdrinking; dit suggereert dat een verborgen parameter een rol speelt."
 
@@ -97,7 +97,7 @@ Vermijd in elk geval:
 > **Voorbeeld: formuleringen beoordelen**
 > ![Een staafdiagram met het aantal hybride/elekstrische auto's in Nederland uitgezet per jaar.](stekkerautos-1-januari2.png){:width="60%"}<br>
 > 
-> Gegeven een staafdiagram waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
+> Gegeven een staafdiagram <!--FIG , zie Fig. \ref{fig:stekkerautos-1-januari2},--> waarin het aantal hybride/elektrische auto's in Nederland per jaar toeneemt. Welke bewering is correct?
 >
 > a. "Elektrisch rijden is de toekomst."<br>
 > b. "Het aantal elektrische auto's in bezit in Nederland neemt toe over de weergegeven periode."<br>

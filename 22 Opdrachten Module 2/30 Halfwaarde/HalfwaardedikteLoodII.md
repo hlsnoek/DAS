@@ -8,7 +8,7 @@ In opgave M1.4 gebruikten we een methode om de halfwaardedikte te bepalen. Bij d
 
 $${\displaystyle R = \frac{N_d}{N_0}.}$$
 
-Zodra deze ratio gelijk is aan of onder de 0.5 komt, nemen we $$d$$ als de halfwaardedikte. Hierbij geldt dan $$N_d \equiv N_{\mathrm{half}}$$.
+Zodra deze ratio op of onder de 0.5 komt, nemen we $$d$$ als de halfwaardedikte. Hierbij geldt dan $$N_d \equiv N_{\mathrm{half}}$$.
 
 > - **M2.3a) Wat is de onzekerheid op de ratio R? Schrijf je berekening helemaal uit en vul deze ook in om de waarde van de onzekerheid te berekenen.** Bereken deze door gebruik te maken van de onzekerheden op $$N_0$$ en $$N_{half}$$ en de regels voor propagatie van ongecorreleerde fouten ([Deze kun je hier vinden](/module-1/foutenpropagatiei)). 
 
@@ -24,7 +24,7 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 >		for j in range(0,500) : 
 >			counts, diktes = ds.datasetHalfwaardedikteLood(j)
 >
-> - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze dataset de halfwaardedikte met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.
+> - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de Poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze dataset de halfwaardedikte met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.
 >
 > - **M2.3b) Maak een histogram waarin je de gevonden halfwaardediktes van de 500 verschillende experimenten laat zien.** Zorg dat het histogram de verdeling netjes laat zien en dat de as-labels goed zijn aangemaakt.<br>
 > **TIP:** De binning in het histogram luistert nauw doordat er alleen bepaalde uitkomsten van de halfwaardedikte mogelijk zijn. Reken precies uit wat de range en de binning moeten zijn in het histogram om te voorkomen dat je lege bins middenin krijgt, en de mogelijke uitkomsten gecentreerd zijn op de bin centra.<br><br>
@@ -33,12 +33,12 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 > 
 > - **M2.3d) Bepaal het gemiddelde van de meetuitkomsten en de standaardafwijking van de verdeling.**<br><br>
 > 
-> - **M2.3e) Zeggen deze getallen ook iets of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
+> - **M2.3e) Zeggen deze getallen ook iets over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
 
  
 We gaan nu bekijken hoe zuiver de meting is. Lees hiervoor eerst het hoofdstuk [Schatmethoden](/module-2/schatmethoden).
 
-De onzuiverheid is gedefinieerd als het verschil tussen de verwachtingswaarde van een schatter en de 'echte' waarde van de te meten parameter. Het symbool voor de zuiverheid is $$b$$ (van het Engelse bias). De formule van de onzuiverheid is: 
+De onzuiverheid is gedefinieerd als het verschil tussen de verwachtingswaarde van een schatter en de 'echte' waarde van de te meten parameter. Het symbool voor de onzuiverheid is $$b$$ (van het Engelse bias). De formule van de onzuiverheid is: 
 
 $${\displaystyle b = {\text{verwachtingswaarde van een schatter}} - {\text{echte waarde}}}.$$
 
@@ -48,7 +48,7 @@ Bij gesimuleerde data kunnen we dit onderzoeken. We kunnen de verwachtingswaarde
 
 
  
-> Om de zuiverheid van ons experiment te bepalen gaan we dus de bepaalde halfwaardedikte te vergelijken met de initiële halfwaardedikte die gebruikt is om de data te simuleren. Roep hiervoor de volgende functie aan in de dataset generator:<br><br>
+> Om de zuiverheid van ons experiment te bepalen gaan we de bepaalde halfwaardedikte vergelijken met de initiële halfwaardedikte die gebruikt is om de data te simuleren. Roep hiervoor de volgende functie aan in de dataset generator:<br><br>
 >
 >	metingen, diktes, d_true = ds.datasetHalfwaardedikteLoodVariatie(s,d_input)
 >
@@ -68,8 +68,8 @@ Nu kun je het gedrag bekijken over meerdere waarden rond de **`d_true`** waarde.
 > - Pas je code aan en varieer de **`d_input`** waarde bijvoorbeeld met 5 of 10 procent rond de aanvankelijke waarde. Voor elke instelling van **`d_input`** bepaal je over 500 experimenten het gemiddelde van de bepaalde waarden van $$\text{d}_{\text{half}}.$$<br><br> 
 >
 > - **M2.3g) Zet de gevonden gemiddelde waarden in een grafiek uit tegen de gekozen waarden van `d_input`. Let goed op de leesbaarheid van je grafiek.**<br>
-> Tip: Bedenk hoe je de lezer helpt om makkelijk af te lezen waar de zuivere meting zou liggen (dus als `d_half = d_input`).<br><br>
+> Tip: Bedenk hoe je de lezer helpt om makkelijk af te lezen waar de zuivere meting zou liggen (als `d_half = d_input`).<br><br>
 >
-> - **M2.3h) Beschrijf wat je ziet in de grafiek uit M2.33, gebruik hiervoor de aanwijzingen in het hoofdstuk [Rapporteren](/module-2/rapporteren).**<br><br>
+> - **M2.3h) Beschrijf wat je ziet in de grafiek uit M2.3g, gebruik hiervoor de aanwijzingen in het hoofdstuk [Rapporteren](/module-2/rapporteren).**<br><br>
 > 
 > - **M2.3i) In dit geval simuleren we het experiment. Zou je een methode kunnen bedenken om de onzuiverheid van je experiment te onderzoeken bij een echte meting?**

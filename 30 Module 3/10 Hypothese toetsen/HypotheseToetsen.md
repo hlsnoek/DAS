@@ -1,4 +1,4 @@
-#Hypothesetoetsen
+# Hypothesetoetsen
 <!--REF\label{/module-3/hypothese-toetsen}-->
 
 1. Ordered TOC
@@ -21,8 +21,8 @@ Een hypothese is een uitspraak over een bepaalde eigenschap van een populatie. J
 
 > **Voorbeeld: Verschillende hypotheses.**
 >
-> - 20% van de auto's in Nederland is blauw.
-> - 50% van de Nederlanders heeft blauwe ogen.
+> - Meer dan 20% van de auto's in Nederland is blauw.
+> - Meer dan 50% van de Nederlanders heeft blauwe ogen.
 > - De valversnelling heeft als waarde in Nederland $$9.81 \text{ ms}^{-2}.$$
 > - Studenten in Amsterdam halen hogere cijfers dan studenten in Groningen.
 
@@ -35,14 +35,11 @@ Onderstaand de eerdere hypotheses met bijbehorende nulhypotheses:
 
 > **Voorbeelden van alternatieve hypothese en nulhypothese**
 > 
-> - $$H_{\alpha}$$: 20% van de auto's in Nederland is blauw.
-> - $$H_0$$: Het percentage blauwe auto's in Nederland is niet gelijk aan 20%.
-
-> - $$H_{\alpha}$$: 20% of meer van de auto's in Nederland is blauw.
-> - $$H_0$$: Minder dan 20% van de auto's in Nederland is blauw.
+> - $$H_{\alpha}$$: Meer dan 20% van de auto's in Nederland is blauw.
+> - $$H_0$$: Het percentage blauwe auto's in Nederland is kleiner of gelijk aan 20%.
  
-> - $$H_{\alpha}$$: Het percentage Nederlanders met blauwe ogen is 50%.
-> - $$H_0$$: Het percentage Nederlanders met blauwe ogen is ongelijk aan 50%.
+> - $$H_{\alpha}$$: Het percentage Nederlanders met blauwe ogen is minimaal 50%.
+> - $$H_0$$: Het percentage Nederlanders met blauwe ogen is minder of gelijk aan 50%.
  
 > - $$H_{\alpha}$$: De valversnelling heeft als waarde in Nederland $$9.81 \text{ m s}^{-2}.$$
 > - $$H_0$$: De valversnelling in Nederland is niet gelijk aan $$9.81 \text{ m s}^{-2}.$$
@@ -64,9 +61,9 @@ In alle bovenstaande gevallen is het dus de procedure om te kijken of we genoeg 
 
 De volgende stap inhypothesetoetsen is het kiezen van het significantieniveau. Dit houdt in dat we bepalen hoe zeker we ervan willen zijn dat we de correcte conclusie trekken, zonder precisie te verliezen.
 
-Niet elke steekproef zal daadwerkelijk iets kunnen zeggen over de bijbehorende populatie. Als we bijvoorbeeld willen weten of het klopt dat 20% van de auto's in Nederland de kleur blauw heeft, maar in de steekproef kiezen we toevallig alleen auto's met een andere kleur, dan zouden we als conclusie kunnen trekken dat er in Nederland geen blauwe auto's rondrijden. Dit klopt echter niet met de daadwerkelijke populatie. Als je op de weg rijdt zie je namelijk wel degelijk blauwe auto's voorbijkomen.
+Niet elke steekproef zal daadwerkelijk iets kunnen zeggen over de bijbehorende populatie. Als we bijvoorbeeld willen weten of het klopt dat meer dan 20% van de auto's in Nederland de kleur blauw heeft, maar in de steekproef kiezen we toevallig alleen auto's met een andere kleur, dan zouden we als conclusie kunnen trekken dat er in Nederland geen blauwe auto's rondrijden. Dit klopt echter niet met de daadwerkelijke populatie. Als je op de weg rijdt zie je namelijk wel degelijk blauwe auto's voorbijkomen.
 
-In het bovenstaande geval is de alternatieve hypothese dat 20% van de auto's in Nederland blauw is, maar we trekken de conclusie dat de nulhypothese (het percentage blauwe auto's in Nederland is ongelijk aan 20%) correct is.
+In het bovenstaande geval is de alternatieve hypothese dat meer dan 20% van de auto's in Nederland blauw is, maar we trekken de conclusie dat de nulhypothese (het percentage blauwe auto's in Nederland is kleiner dan of gelijk aan 20%) correct is.
 
 Er bestaat dus de kans dat we de berekeningen op de juiste manier uitvoeren, maar alsnog de verkeerde conclusie trekken doordat de steekproef niet representatief is. Ook heeft de gemeten grootheid waarop we onze conclusies baseren altijd een meetonzekerheid. Ook binnen deze onzekerheid kan het net zo uitvallen dat we de verkeerde conclusie trekken.
 
@@ -119,8 +116,8 @@ Afhankelijk van de manier waarop de nulhypothese en alternatieve hypothese opges
 
 > **Voorbeelden van nulhypotheses waarbij er sprake is van het bepalen van de tweezijdige overschrijdingskans:**
 >
->- $$H_0$$: Het percentage blauwe auto's in Nederland is ongelijk aan 20%.
->- $$H_0$$: Het percentage Nederlanders met blauwe ogen is 50%.
+>- $$H_0$$: Het percentage blauwe auto's in Nederland is tussen de 20% en 40%.
+>- $$H_0$$: Het percentage Nederlanders met blauwe ogen is tussen de 50% en 90%.
 
  <br>
 

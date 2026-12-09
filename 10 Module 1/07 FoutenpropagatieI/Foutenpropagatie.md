@@ -13,7 +13,7 @@ Als we de onzekerheid (de standaardafwijking) kennen op de gemeten grootheid, da
 
 Het is goed om alvast te beseffen dat er ook gecorreleerde fouten bestaan. Er zijn twee oorzaken voor het ontstaan van gecorreleerde fouten:
 
-- Doordat er in de meting een correlatie is. Een voorbeeld van een gecorreleerde fout is als we een oppervlakte van een tafel willen weten, en we meten de lengte en de breedte met hetzelfde meetlint op. Als het meetlint een afwijking heeft waardoor we de lengte te groot opmeten, dan zullen we waarschijnlijk ook de breedte te groot opmeten. 
+- Doordat er in de meting een correlatie is. Een voorbeeld van een gecorreleerde fout is als we een oppervlakte van een tafel willen weten, en we meten de lengte en de breedte met hetzelfde meetlint. Als het meetlint een afwijking heeft waardoor we de lengte te groot opmeten, dan zullen we waarschijnlijk ook de breedte te groot opmeten. 
 - Doordat er een onderliggende parameter is waar beide gemeten grootheden van afhangen. 
 
 Hier behandelen we dus alleen ongecorreleerde fouten. 
@@ -148,7 +148,7 @@ Ofwel de relatieve fout $$\frac{\Delta q}{q}$$ is gelijk aan de kwadratische som
 >
 > We ronden dit nog niet af, dat doen we pas als we de absolute fout hebben:
 >
-> $$\begin{aligned} \Delta V &= \frac{\Delta V}{|V|} \cdot |V| \\ &= 0.11204 \dots \times 62.32 \text{ cm}^3 \\ &= 6.8923 \dots \text{ cm}^3 \\ &\approx 6.98 \text{ cm}^3 \end{aligned}$$
+> $$\begin{aligned} \Delta V &= \frac{\Delta V}{|V|} \cdot |V| \\ &= 0.11204 \dots \times 62.32 \text{ cm}^3 \\ &= 6.9818 \dots \text{ cm}^3 \\ &\approx 6.98 \text{ cm}^3 \end{aligned}$$
 >
 > Het gemeten volume van het blokje is dus $$V = 62.3 \pm 7.0 \text{ cm}^3$$
 

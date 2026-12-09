@@ -12,7 +12,7 @@ De of-regel geldt alleen als de metingen A en B wederzijds uitsluitend zijn. Dat
 > 
 > $$P(\text{rood of zes}) \neq P(\text{rood}) + P(\text{zes})$$
 
-We breiden de regels hier verder uit en gaan kijken naar het combineren van kansen die niet wederzijds uitsluitend zijn. We kijken ook naar het begrip conditionele kans en introduceren de stelling van Bayes dat gebruikt kan worden om informatie van kansen om te rekenen. 
+We breiden de regels hier verder uit en gaan kijken naar het combineren van kansen die niet wederzijds uitsluitend zijn. We kijken ook naar het begrip conditionele kans en introduceren de stelling van Bayes die gebruikt kan worden om informatie van kansen om te rekenen. 
 
 ## Begrippen
 
@@ -128,4 +128,4 @@ Deze formule is de stelling van Bayes en blijkt een van de krachtigste formules 
 
 We hebben in deze twee voorbeelden gezien hoe we informatie over conditionele kansen kunnen omzetten. De Stelling van Bayes maakt het mogelijk om nieuwe informatie te gebruiken. De achterafkans (posterior) wordt berekend uit voorafkans (ook wel prior), een testuitslag en een normalisatie. De normalisatie is in het geval van het voorbeeld de kans $$P(+)$$, de kans dat er überhaupt een positieve uitslag volgt. 
 
-Voordat de patiënt in het voorbeeld de test afnam konden we alleen afgaan op de praktijkervaring van de assistent. Een blaasontsteking bij een kind is onwaarschijnlijk (slechts $$20\%$$) en bij een volwassene waarschijnlijk ($$60\%$$). Na het uitvoeren van de test hebben we meer informatie, is het belangrijk om de ervaring van de assistent (de voorafkans) als de kans is op een positieve testuitslag (de normalisatie) mee te nemen. Dat een patiënt daadwerkelijk een blaasontsteking heeft is in beide gevallen (kind/volwassene) waarschijnlijk, maar bij een kind is het misschien goed om ook nog even wat andere oorzaken uit te sluiten.
+Voordat de patiënt in het voorbeeld de test afnam konden we alleen afgaan op de praktijkervaring van de assistent. Een blaasontsteking bij een kind is onwaarschijnlijk (slechts $$20\%$$) en bij een volwassene waarschijnlijk ($$60\%$$). Na het uitvoeren van de test hebben we meer informatie, is het belangrijk om de ervaring van de assistent (de voorafkans) alsmede de kans op een positieve testuitslag (de normalisatie) mee te nemen. Dat een patiënt daadwerkelijk een blaasontsteking heeft is in beide gevallen (kind/volwassene) waarschijnlijk, maar bij een kind is het misschien goed om ook nog even wat andere oorzaken uit te sluiten.

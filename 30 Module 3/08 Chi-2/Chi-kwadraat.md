@@ -123,9 +123,7 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 > 
 > Als geminimaliseerde $$\chi^2$$ voor de twee functies vinden we: $$\chi^2_1 = 6.0$$ en $$\chi^2_2 = 9.0$$.
 > 
-> De $$\chi^2$$ per vrijheidsgraad is voor de twee functies:
-> 
->  - $$AIC_1 = 6.0 + 4 + 12/7 = 11.8$$,
+>  - $$AIC_1 = 6.0 + 4 + 12/7 = 11.7$$,
 >  - $$AIC_2 = 9.0 + 2 + 4/8 = 11.5$$.
 > 
 > Op basis van de het AIC zou je functie $$f_2$$ kiezen. 

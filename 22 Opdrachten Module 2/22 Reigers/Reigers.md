@@ -37,10 +37,10 @@ We meten nu de massa op van de reiger die je gevonden hebt. Gebruik de volgende 
 		
 Je krijgt nu een onderwaarde **`reiger_m_laag`** en een bovenwaarde **`reiger_m_hoog`** terug. Deze geven de onzekerheid op de meting aan. Het gemiddelde van deze twee is de gemeten massa: *de centrale waarde*. De waarde van de massa van de reiger ligt **zeker** tussen de boven- en onderwaarde in. 
 
-We gebruiken deze deze informatie nu om met de frequentistmethode uit te rekenen hoe waarschijnlijk het is dat een blauwe reiger zo'n massa heeft als onze gevonden reiger.
+We gebruiken deze informatie nu om met de frequentistmethode uit te rekenen hoe waarschijnlijk het is dat een blauwe reiger zo'n massa heeft als onze gevonden reiger.
 
 
-> - **M2.2c) Gebruik de dataset `m_br` om de kans uit te rekenen dat je een blauwe reiger vindt die een massa heeft die in het gebied `reiger_m_laag` en `reiger_m_hoog` ligt. Herhaal dit voor de purperreiger, bereken dus ook $$P(m_{\text{obs}} \mid \text{purperreiger})$$.** <br>
+> - **M2.2c) Gebruik de dataset `m_br` om de kans uit te rekenen dat je een blauwe reiger vindt die een massa heeft die in het gebied tussen `reiger_m_laag` en `reiger_m_hoog` ligt. Herhaal dit voor de purperreiger, bereken dus ook $$P(m_{\text{obs}} \mid \text{purperreiger})$$.** <br>
 > Dit noem je ook wel de voorwaardelijke kans:<br> 
 > $$P({\text{reiger}}\_{\text{m}}\_{\text{laag}} < {\text{m}} < {\text{reiger}}\_{\text{m}}\_{\text{hoog}} \mid {\text{purperreiger}})$$. <br>
 > Voor het gemak noteren we dit even als $$P(m_{\text{obs}} \mid \text{purperreiger} )$$. <br>
@@ -79,7 +79,7 @@ Het valt misschien op dat er een verband lijkt te zijn tussen beide grootheden. 
 
 We gaan terug naar de kansberekeningen. 
 
-> - **M2.2k) Combineer nu de gegevens en bereken de kansen $${P(m_{\text{obs}}\text{ en }w_{\text{obs}} \mid \text{blauwe reiger})}$$ en $${P(m_{\text{obs}}\text{ en }w_{\text{obs}} \mid \text{purperreiger})}$$. Bereken ook de onzerheden op je bereknde kansen.**<br><br>
+> - **M2.2k) Combineer nu de gegevens en bereken de kansen $${P(m_{\text{obs}}\text{ en }w_{\text{obs}} \mid \text{blauwe reiger})}$$ en $${P(m_{\text{obs}}\text{ en }w_{\text{obs}} \mid \text{purperreiger})}$$. Bereken ook de onzekerheden op je berekende kansen.**<br><br>
 > 
 > - **M2.2l) Welke vogel denk je nu dat het is? Beredeneer je antwoord.**
 

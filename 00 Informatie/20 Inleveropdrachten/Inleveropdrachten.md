@@ -15,8 +15,8 @@ Je moet minimaal een gemiddelde van een 5,5 halen voor de inleveropdrachten om h
 
 
 **Inleveren Laptopcollege opdrachten**<br>
-Voor het inleveren van de opgaven maak je gebruik van templates die je vindt bij de instructies van de opgaven. Hier kun je alle resultaten en code invullen. Het werk kun je vervolgens op [ANS](https://ans.app) samen met je python bestanden inleveren. 
-*Let hierbij even op:** je moet steeds een ingevuld template **als PDF-bestand inleveren** en de code van alle opdrachten van de module. [Hier vind je een instructie voor het uploaden in ANS](/informatie/inleveropdrachten/ANSInstructie.pdf)
+Voor het inleveren van de opgaven maak je gebruik van templates die je vindt bij de instructies van de opgaven. Hier kun je alle resultaten en code invullen. Het werk kun je vervolgens op [ANS](https://ans.app) samen met je Python bestanden inleveren. 
+**Let hierbij even op:** je moet steeds een ingevuld template **als PDF-bestand inleveren** en de code van alle opdrachten van de module. [Hier vind je een instructie voor het uploaden in ANS](/informatie/inleveropdrachten/ANSInstructie.pdf)
 
 **De deadlines van de inleveropdrachten voor DAS 26/27:**
 

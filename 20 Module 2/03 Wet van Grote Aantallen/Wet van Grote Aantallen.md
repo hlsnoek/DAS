@@ -12,7 +12,7 @@ Stel dat we een grootheid willen bepalen die de som is van twee onafhankelijke v
 $$\displaystyle{ E(X+Y)= E(X)+E(Y) }.$$ 
 
 Ofwel de verwachtingswaarde van de som is gelijk aan de verwachtingswaarde van $$X$$ plus de verwachtingswaarde van $$Y$$. 
-De verwachtingswaarde is de waarde die je theoretisch verwacht te meten en is hier gelijk aan het populatiegemiddelde. Dus
+De verwachtingswaarde is de waarde die je theoretisch verwacht te meten en is hier gelijk aan het populatiegemiddelde
 
 $$\displaystyle{ E(X) = \frac{1}{N} \sum_i^N X_i}.$$
 
@@ -60,7 +60,7 @@ $$\displaystyle{ G_n = \frac{S_n}{n}.}$$
 De grootheid $$n$$ mogen we zien als een constante en daarom kunnen we
 gebruikmaken van de regels die we in het vorige hoofdstuk hebben afgeleid (in het eerste voorbeeld)
 
-$$\displaystyle{ E(cX) = c \cdot E(x), \hspace{2cm} Var(cX) = c^2 \cdot Var(X).}$$
+$$\displaystyle{ E(cX) = c \cdot E(X), \hspace{2cm} Var(cX) = c^2 \cdot Var(X).}$$
 
 De verwachtingswaarde van het gemiddelde $$G_n$$ is dus gelijk aan: 
 
@@ -81,9 +81,9 @@ Denk bijvoorbeeld aan de ton met N kogels waarvan de massa's van de kogels een n
 
 
 ## De wet van grote aantallen
-Intuïtief voelen we aan dat hoe meer metingen we doen, hoe meer informatie we hebben, en hoe nauwkeuriger ons resultaat is. We hebben in de $$\sqrt{n}$$-wet al gezien dat de standaardafwijking op een gemeten stochast afneemt met 1/$$\sqrt{n}$$. We laten nu zien dat we, in de meeste gevallen, ook kunnen verwachten dat het gemeten steekproefgemiddelde steeds meer in de buurt komt van het populatiegemiddelde. 
+Intuïtief voelen we aan dat hoe meer metingen we doen, hoe meer informatie we hebben, en hoe nauwkeuriger ons resultaat is. We hebben in de $$\sqrt{n}$$-wet al gezien dat de standaardafwijking op het gemiddelde van $$n$$-metingen afneemt met 1/$$\sqrt{n}$$. We laten nu zien dat we, in de meeste gevallen, ook kunnen verwachten dat het gemeten steekproefgemiddelde steeds meer in de buurt komt van het populatiegemiddelde. 
 
-> De **wet van grote aantallen** zegt dat het berekende steekproefgemiddelde, $$\overline{X}$$, van een distributie met een eindige variantie, convergeert naar het populatiegemiddelde $$\mu$$ voor steeds grotere steekproeven:<br>
+> De **wet van grote aantallen** zegt dat het berekende steekproefgemiddelde, $$\overline{X}$$, van een verdeling met een eindige variantie, convergeert naar het populatiegemiddelde $$\mu$$ voor steeds grotere steekproeven:<br>
 >
 > $${\displaystyle lim_{n \to \infty} P( \mid  \overline{X} - \mu \mid \gt \epsilon) = 0.} $$
 >
@@ -93,9 +93,9 @@ Voor eindige populaties is dit natuurlijk zeker waar. Maar denk hier ook aan one
 
 **Tip:** In deze [video](https://www.youtube.com/watch?v=MntX3zWNWec) wordt de wet van grote aantallen nogmaals duidelijk uitgelegd. 
 
-Als je de wet goed leest zie je dat er een voorwaarde aan vast zit. Namelijk dat de variantie van de stochast eindig moet zijn, en dat dus de verwachtingswaarde van de stochast bepaald is. Er bestaan distributies, zoals de [Cauchy-](https://nl.wikipedia.org/wiki/Cauchy-verdeling) of de [Landau-distributie](https://en.wikipedia.org/wiki/Landau_distribution) waarvoor dit dus niet geldt. Deze distributies hebben oneindig lange staarten. In het figuur hier<!--FIG \ref{fig:CauchyDistributie}--> zie je hoe de Cauchy-distributie eruitziet.
+Als je de wet goed leest zie je dat er een voorwaarde aan vast zit. Namelijk dat de variantie van de stochast eindig moet zijn, en dat dus de verwachtingswaarde van de stochast bepaald is. Er bestaan verdelingen, zoals de [Cauchy-](https://nl.wikipedia.org/wiki/Cauchy-verdeling) of de [Landau-verdeling](https://en.wikipedia.org/wiki/Landau_distribution) waarvoor dit dus niet geldt. Deze verdelingen hebben oneindig lange staarten. In het figuur <!--FIG \ref{fig:CauchyDistributie}--> zie je hoe de Cauchy-verdeling eruitziet.
 
-![Cauchy verdeelde kansdistributies.](CauchyDistributie.png){:width="80%"} 
+![Cauchy verdeelde kansverdeling.](CauchyDistributie.png){:width="80%"} 
 
 Wiskundig gezien kan de wet van grote aantallen dus weleens voor problemen zorgen. In natuurkundige experimenten zijn verdelingen uiteindelijk vaak begrensd door bijvoorbeeld de eindigheid van energie. Voor natuurkundige experimenten gaat de wet van grote aantallen eigenlijk altijd op. 
 

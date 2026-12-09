@@ -43,8 +43,8 @@ We werken het voorbeeld van de dobbelstenen nog verder uit.
 
 We hebben in het voorbeeld hierboven gekeken naar het combineren van metingen waarvan de uitkomsten uniform verdeeld zijn. Maar eenzelfde soort resultaat krijg je ook als je bijvoorbeeld meetwaarden die exponentieel verdeeld zijn, of als de meetwaarden elk hun eigen onderliggende verdeling hebben. Zoals bijvoorbeeld als je uniforme kansen combineert met exponentiële.
 
-De **Centrale Limietstelling** (Engels: Central Limit Theorem of CLT) zegt dat als je $$n$$ onafhankelijk stochasten $$x_j$$ hebt, waarvan elke stochast zijn eigen verdeling heeft met gemiddelde  $$\mu_j$$ en variantie $$\sigma^2_j$$, **de som van deze stochasten $$\sum_j^n x_j$$ een normaalverdeling zal volgen** met het gemiddelde $$\sum_j^n \mu_j$$ en de variantie $$\sum_j^n \sigma^2_j$$, als $$n \to \infty$$. Hierbij hoeven de populatiegemiddelden van de stochasten, noch de varianties hiervan ($$\mu_j$$ en $$\sigma^2_j$$) niet dezelfde te zijn.
-Het maakt hierbij dus niet uit wat voor vorm de kansverdelingen van de stochasten hebben, ze kunnen exponentieel, uniform, normaal verdeeld zijn om welke vorm dan ook hebben. 
+De **Centrale Limietstelling** (Engels: Central Limit Theorem of CLT) zegt dat als je $$n$$ onafhankelijk stochasten $$x_j$$ hebt, waarvan elke stochast zijn eigen verdeling heeft met gemiddelde  $$\mu_j$$ en variantie $$\sigma^2_j$$, **de som van deze stochasten $$\sum_j^n x_j$$ een normaalverdeling zal volgen** met het gemiddelde $$\sum_j^n \mu_j$$ en de variantie $$\sum_j^n \sigma^2_j$$, als $$n \to \infty$$. Hierbij hoeven de populatiegemiddelden van de stochasten, noch de varianties hiervan ($$\mu_j$$ en $$\sigma^2_j$$) niet gelijk te zijn.
+Het maakt hierbij dus niet uit wat voor vorm de kansverdelingen van de stochasten hebben, ze kunnen exponentieel, uniform, normaal verdeeld zijn of welke vorm dan ook hebben. 
 
 Er is één voorwaarde en dat is dat de onderliggende verdelingen een gedefinieerd gemiddelde en eindige variantie moeten hebben. 
 Dat is een belangrijke voorwaarde. Wiskundig kun je laten zien dat bijvoorbeeld stochasten die volgens de Cauchy of Landau verdeeld zijn bij combinatie geen normaalverdeling opleveren. Toch is die beperking niet heel groot. In de natuur zijn praktisch alle stochastische verdelingen begrensd en voldoen dus aan de Centrale Limietstelling.
@@ -69,7 +69,7 @@ Denk maar eens aan de vorming van een zandkorrel of een ster: bij die vorming sp
 Als laatste bekijken we nogmaals de Poisson-verdeling en laten we in het voorbeeld hieronder zien dat voor grotere waarden van $$\lambda$$ de Poisson-verdeling steeds meer overeenkomt met een normaalverdeling.
 
 
-De Poisson onzekerheid zien we veel terug omdat het de onzekerheid op telexperimenten beschrijft, en veel van de metingen die we uitvoeren zijn telexperimenten. Voor een verwachtingswaarde van $$\lambda$$ vinden we een standaardafwijking van $$\sqrt{\lambda}$$ en zoals we al eerder hebben gezien mogen we deze bij het uitvoeren van een experiment vaak zien als de onzekerheid op de verwachtingswaarde zelf.
+De Poisson onzekerheid zien we veel terug omdat het de onzekerheid op tel-experimenten beschrijft, en veel van de metingen die we uitvoeren zijn tel-experimenten. Voor een verwachtingswaarde van $$\lambda$$ vinden we een standaardafwijking van $$\sqrt{\lambda}$$ en zoals we al eerder hebben gezien mogen we deze bij het uitvoeren van een experiment vaak zien als de onzekerheid op de verwachtingswaarde zelf.
 
 We herhalen de formule van de Poisson-vergelijking hier: 
 
@@ -78,23 +78,23 @@ $${\displaystyle P(k;\lambda) =  \frac{\lambda^k e^{-\lambda}}{k!}}.$$
 ![De Poisson-verdeling.](PoissonDistributie2.png){:width="60%"} 
 
 Zoals we <!--FIG in Fig. \ref{fig:PoissonDistributie2}--> zien is de Poisson-verdeling asymmetrisch. Vooral voor lage waarden van $$\lambda$$ is dit goed zichtbaar. Voor grotere waarden van $$\lambda$$ zien we dat de verdeling steeds meer symmetrisch is en ook steeds meer overeenkomsten vertoont met een normaalverdeling. Dit komt door de Centrale Limietstelling. 
-**We verwachten voor grotere waarden van $$\lambda$$ dat de Poisson-de normaalverdeling zal gaan volgen.** 
+**We verwachten voor grotere waarden van $$\lambda$$ dat de Poisson-verdeling de normaalverdeling zal gaan volgen.** 
 We leggen dit uit aan de hand van een voorbeeld. 
 
 > **Voorbeeld** Stel dat we  in een experiment tellingen uitvoeren per tijdsinterval. De meetwaarde die we vinden in één tijdsinterval, $$k$$, is het aantal waarnemingen per tijdsinterval $$\Delta t.$$ We zouden het tijdsinterval ook kunnen opdelen in bijvoorbeeld 100 stukjes. We verwachten nu $$k_{\text{kort}} = k/100$$ waarnemingen te meten per tijdsinterval van $$\Delta t_{\text{kort}}= 1/100 \times \Delta t.$$
-Deze kortere tijdsintervallen volgen ook de Poisson-statistiek, immers we hebben de voorwaarden van het experiment veranderd, maar het is nog steeds een telexperiment. <br><br>
+Deze kortere tijdsintervallen volgen ook de Poisson-statistiek, immers we hebben de voorwaarden van het experiment veranderd, maar het is nog steeds een tel-experiment. <br><br>
 > 
-> Rachid en Belia voeren een telexperiment tegelijkertijd op twee manieren uit. Rachid noteert 100 uitkomsten elke 10 seconden en Belia wacht precies 1000 seconden en noteert precies 1 uitkomst. De metingen van Rachid noemen we $$r_i$$ en de meting van Belia noemen we $$b$$. De 100 metingen van Rachid zijn 100 onafhankelijke stochasten. Dit omdat je verwacht dat de meetwaarden statistische fluctuaties hebben (stochastisch) en omdat de ene meting geen invloed heeft op de volgende meting (onafhankelijk). <br><br>
+> Rachid en Belia voeren een tel-experiment tegelijkertijd op twee manieren uit. Rachid noteert 100 uitkomsten elke 10 seconden en Belia wacht precies 1000 seconden en noteert precies 1 uitkomst. De metingen van Rachid noemen we $$r_i$$ en de meting van Belia noemen we $$b$$. De 100 metingen van Rachid zijn 100 onafhankelijke stochasten. Dit omdat je verwacht dat de meetwaarden statistische fluctuaties hebben (stochastisch) en omdat de ene meting geen invloed heeft op de volgende meting (onafhankelijk). <br><br>
 > 
-> De  fluctuaties volgen de Poisson-statistiek (telexperiment). Als de verwachting op één enkele meting gelijk is aan $$\lambda_r$$, dan is de spreiding (variantie) van de punten ook gelijk aan $$\lambda_r$$. De standaardafwijking is dus gelijk aan $$\sqrt{\lambda_r}$$. Kijk hiervoor ook nog eens naar het hoofdstuk 
-> [Kansdichtheidsfuncties](/module-1/verdelingsfuncties).   Voor de meting van Belia verwachten we als uitkomst $$\lambda_b$$ met een standaardafwijking $$\sqrt{\lambda_b}$$. <br><br>
+> De  fluctuaties volgen de Poisson-statistiek (tel-experiment). Als de verwachting op één enkele meting gelijk is aan $$\lambda_r$$, dan is de spreiding (variantie) van de punten ook gelijk aan $$\lambda_r$$. De standaardafwijking is dus gelijk aan $$\sqrt{\lambda_r}$$. Kijk hiervoor ook nog eens naar het hoofdstuk 
+> [Kansverdelingen](/module-1/verdelingsfuncties).   Voor de meting van Belia verwachten we als uitkomst $$\lambda_b$$ met een standaardafwijking $$\sqrt{\lambda_b}$$. <br><br>
 > 
-> We weten in dit experiment dat precies geldt dat $$\sum_i^{100} r_i \equiv b$$. Immers  Rachid en Belia zitten naast elkaar en nemen dezelfde getallen waar. Rachid telt zijn 100 uitkomsten bij elkaar op en de Centrale Limietstelling zegt nu dat de som van deze 100 stochasten de normaalverdeling zal benaderen. Ofwel de verwachting van de som van de 100 uitkomsten van Rachid heeft de waarde $$\sum_i^{100} \lambda_r$$ en is bij benadering normaal verdeeld (niet exact omdat $$n$$ is groot maar nog geen $$\infty$$). <br><br>
+> We weten in dit experiment dat precies geldt dat $$\sum_i^{100} r_i \equiv b$$. Immers  Rachid en Belia zitten naast elkaar en nemen dezelfde getallen waar. Rachid telt zijn 100 uitkomsten bij elkaar op en de Centrale Limietstelling zegt nu dat de som van deze 100 stochasten de normaalverdeling zal benaderen. Ofwel de verwachting van de som van de 100 uitkomsten van Rachid heeft de waarde $$\sum_i^{100} \lambda_r$$ en is bij benadering normaal verdeeld (niet exact omdat $$n$$ groot is maar nog geen $$\infty$$). <br><br>
 > 
-> De verwachtingswaarde van de uitkomst van het experiment van Belia is, zoals eerder gezegd, gelijk aan $$\lambda_b$$ en deze moet overeenkomen met de verwachtingswaarde van de som van de 100 uitkomsten van Rachid. De onzekerheid op de verwachte uitkomst van het experiment van Belia hoort de Poisson-verdeling te volgen (want telexperiment), maar we zien nu ook dat de som van de uitkomsten van Rachid de normaalverdeling zal benaderen. Hieruit kunnen we concluderen dat voor stochasten die de Poisson-verdeling volgen, we verwachten dat de Poisson-verdeling steeds meer de normaalverdeling zal benaderen voor hogere waarden van $$\lambda$$. <br><br>
+> De verwachtingswaarde van de uitkomst van het experiment van Belia is, zoals eerder gezegd, gelijk aan $$\lambda_b$$ en deze moet overeenkomen met de verwachtingswaarde van de som van de 100 uitkomsten van Rachid. De onzekerheid op de verwachte uitkomst van het experiment van Belia hoort de Poisson-verdeling te volgen (want tel-experiment), maar we zien nu ook dat de som van de uitkomsten van Rachid de normaalverdeling zal benaderen. Hieruit kunnen we concluderen dat voor stochasten die de Poisson-verdeling volgen, we verwachten dat de Poisson-verdeling steeds meer de normaalverdeling zal benaderen voor hogere waarden van $$\lambda$$. <br><br>
   
 
-We illustreren de gelijkenis van de Poisson-en normaalverdeling door de twee functies over elkaar heen weertegeven voor een waarde van $$\lambda=60$$. Deze vergelijken we nu met de normaalverdeling met $$\mu =60$$ en $$\sigma = \sqrt{60}$$. <!--FIG Zie figuur \ref{fig:PoissonNormalDistributie}.-->
+We illustreren de gelijkenis van de Poisson-verdeling en de normaalverdeling door de twee functies over elkaar heen weer te geven voor een waarde van $$\lambda=60$$. Deze vergelijken we nu met de normaalverdeling met $$\mu =60$$ en $$\sigma = \sqrt{60}$$. <!--FIG Zie figuur \ref{fig:PoissonNormalDistributie}.-->
 
 ![Vergelijking tussen de Poisson- en de normaalverdeling.](PoissonNormalDistributie.png){:width="80%"}
 

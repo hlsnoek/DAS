@@ -64,7 +64,7 @@ Waarbij $$N$$ het aantal mogelijke uitkomsten is. Dit ziet er grafisch als volgt
 <br>
 Een algemene formule voor een **continue uniforme** verdeling is: 
 
-$${\displaystyle f(x;a,b) = \frac{1}{b-a}} \quad\text{voor}\quad a \leq x \leq b \text{en} f(x)=0 \text{elders}.$$
+$${\displaystyle f(x;a,b) = \frac{1}{b-a}} \quad\text{voor}\quad a \leq x \leq b \text{ en } f(x)=0 \text{elders}.$$
 
 Hierbij is $$f(x)$$ de kansdichtheid; de kans om $$x$$ in een gebiedje $$[x,x+dx]$$ te vinden is $$f(x)dx$$. De stochast is hier $$x$$.
 Hier <!--FIG in Fig. \ref{fig:UniformeDistributieAlgemeen} --> zie je hoe de uniforme verdeling eruitziet voor het continue geval.
@@ -128,7 +128,7 @@ Het voorbeeld van daarnet is uitgedrukt in de oranje lijn. Kijk ook eens goed na
 
 ### Poisson-verdeling
 <a name="Poisson-verdeling"></a>
-De Poisson-verdeling is een discrete verdeling die, in veel gevallen, de spreiding beschrijft van telling in tel-experimenten (experimenten waarbij je het aantal gebeurtenissen telt). De verdeling beschrijft de kans om ($$k$$) gebeurtenissen te tellen wanneer je er ($$\lambda$$) verwacht. De Poisson-verdeling is: 
+De Poisson-verdeling is een discrete verdeling die, in veel gevallen, de spreiding beschrijft van tellingen in tel-experimenten (experimenten waarbij je het aantal gebeurtenissen telt). De verdeling beschrijft de kans om ($$k$$) gebeurtenissen te tellen wanneer je er ($$\lambda$$) verwacht. De Poisson-verdeling is: 
 
 $${\displaystyle P(k;\lambda) =  \frac{\lambda^k e^{-\lambda}}{k!}}.$$
 

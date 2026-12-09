@@ -3,7 +3,7 @@
 1. Ordered TOC
 {:toc}
 
-Het komt vaak voor dat we datasets hebben waarbij we meerdere grootheden tegelijkertijd hebben gemeten. Bijvoorbeeld als we een steekproef doen onder de bevolking waarbij we allerlei gegevens tegelijkertijd opvragen zoals leeftijd, inkomen, gezinssamenstelling etc. We kunnen dan niet alleen naar verdelingen kijken van bijvoorbeeld alleen het inkomen, maar we kunnen ook naar het inkomen kijken *als functie* van de leeftijd. Dit levert meer informatie op dan als we deze gegevens afzonderlijk zouden hebben verzameld. Ook in Natuurkundige experimenten komen multidimensionale datasets veel voor. 
+Het komt vaak voor dat we datasets hebben waarbij we meerdere grootheden tegelijkertijd hebben gemeten. Bijvoorbeeld als we een steekproef doen onder de bevolking waarbij we allerlei gegevens tegelijkertijd opvragen zoals leeftijd, inkomen, gezinssamenstelling etc. We kunnen dan niet alleen naar verdelingen kijken van bijvoorbeeld alleen het inkomen, maar we kunnen ook naar het inkomen kijken *als functie* van de leeftijd. Dit levert meer informatie op dan als we deze gegevens afzonderlijk zouden hebben verzameld. Ook in natuurkundige experimenten komen multidimensionale datasets veel voor. 
 
 Voor elke afzonderlijke variabele van een meerdimensionale dataset kunnen we bijvoorbeeld het gemiddelde en de standaardafwijking berekenen met behulp van de formules die we in het hoofdstuk [Basisbegrippen](/module-1/basisbegrippen) hebben geïntroduceerd. Maar we kunnen nu ook kijken of de waarde van een grootheid afhangt van een andere grootheid in de dataset, dit noemen we correlatie. Ook kunnen we berekenen of de mate van spreiding van de ene grootheid afhangt van de waarde van de andere grootheid, we noemen dit covariantie. Hieronder introduceren we eerst covariantie, daarna komt correlatie aan bod.
 
@@ -20,8 +20,8 @@ $${\displaystyle cov(x,y) = E \left( (x-E_x)(y-E_y) \right). }$$
 
 Hier staat $$E$$ voor de *verwachtingswaarde*. De verwachtingswaarde voor $$x$$ en $$y$$ wordt respectievelijk aangegeven met $$E_x$$ en $$E_y$$. De formule geeft dus aan dat de covariantie gelijk is aan de verwachtingswaarde van het verschil tussen de waarde van de grootheid $$x$$ en de verwachtingswaarde van $$x$$ vermenigvuldigd met het verschil tussen de grootheid $$y$$ en de verwachtingswaarde van $$y$$.
 
-Als bovengemiddelde waardes van $$x$$ overwegend samengaan met relatief hoge waardes van $$y$$, dan hebben we te maken met een positieve waarde voor de covariantie. Als bij bovengemiddelde waardes van $$x$$ de waardes van $$y$$ voornamelijk onder het gemiddelde van $$y$$ liggen, dan is de covariantie negatief.
-Als de covariantie gelijk is aan nul dan is er, gemiddeld over de hele dataset, geen afhankelijkheid. Het kan zijn dat voor delen van de dataset wel degelijk een positieve covariantie bestaat, deze wordt dan opgeheven door een ander gedeelte met een negatieve covariantie. 
+Als bovengemiddelde den van $$x$$ overwegend samengaan met relatief hoge waarden van $$y$$, dan hebben we te maken met een positieve waarde voor de covariantie. Als bij bovengemiddelde waarden van $$x$$ de waarden van $$y$$ voornamelijk onder het gemiddelde van $$y$$ liggen, dan is de covariantie negatief.
+Als de covariantie gelijk is aan nul dan is er, gemiddeld over de hele dataset, geen lineaire afhankelijkheid. Het kan zijn dat voor delen van de dataset wel degelijk een positieve covariantie bestaat, deze wordt dan opgeheven door een ander gedeelte met een negatieve covariantie. 
 Als de covariantie nul is, betekent dat dus niet per se dat er geen afhankelijkheid is van $$x$$ ten opzichte van $$y$$. 
 
 Met de volgende formules kun je de covariantie van een steekproef uitrekenen: 
@@ -59,7 +59,7 @@ In het figuur<!--FIG  \ref{fig:Correlations}--> zijn een aantal tweedimensionale
 
 Hoe dichter de correlatiecoëfficiënt bij een waarde van $$1$$ of $$-1$$ zit, des te groter is de afhankelijkheid van de grootheden. Hoe dichter de correlatiecoëfficiënt bij nul zit des te kleiner is de correlatie tussen de grootheden. 
 
-In het figuur <!--FIG in figuur \ref{fig:Correlations0}--> zie je een aantal voorbeelden van datasets die allen een correlatiecoëfficiënt hebben met waarde $$\rho=0$$. Zoals je ziet hoeft een waarde van 0 niet te betekenen dat er helemaal geen verband is tussen de waardes van $$x$$ en $$y$$. Wat het wel zegt is dat er over de gehele dataset precies evenveel bovengemiddelde punten van $$x$$ met een bovengemiddeld punt van $$y$$ corresponderen als het omgekeerde.
+In het figuur <!--FIG in figuur \ref{fig:Correlations0}--> zie je een aantal voorbeelden van datasets die allen een correlatiecoëfficiënt hebben met waarde $$\rho=0$$. Zoals je ziet hoeft een waarde van 0 niet te betekenen dat er helemaal geen verband is tussen de waarden van $$x$$ en $$y$$. Wat het wel zegt is dat er over de gehele dataset precies evenveel bovengemiddelde punten van $$x$$ met een bovengemiddeld punt van $$y$$ corresponderen als het omgekeerde.
 
 ![Tweedimensionale datasets met correlatiecoëfficiënt $$\rho=0$$.](Correlations0.png){:width="80%"}
 
@@ -80,7 +80,7 @@ Toch moet je behoorlijk oppassen om meteen een conclusie te trekken. Niet alle o
 
 Ook kunnen sommige statistische trends of correlaties verdwijnen of zelfs omkeren als een dataset in categorieën wordt opgesplitst waarbij vaak een verborgen parameter een rol speelt. 
 
-> **Voorbeeld A van een Simpon-paradox** Een bekend voorbeeld van een Simpson-paradox is een onderzoek naar veiligheid in de scheepvaart. Uit onderzoek bleek dat er een positieve correlatie is tussen het dragen van reddingsvesten en het aantal ongevallen waarbij mensen verdronken zijn. Dit is natuurlijk niet wat je verwacht! Voordat je adviseert om alle reddingsvesten weg te laten gooien is het goed om nog iets verder onderzoek te doen. Wat blijkt, de reddingsvesten worden alleen aangetrokken bij slecht weer op zee. De verborgen parameter is dus het weer. Als we de data nog een keer goed bekijken en nu kijken naar alleen de categorie slecht weer dan zien we dat de overlevingskans juist vele malen hoger is als een reddingsvest wordt gedragen. 
+> **Voorbeeld A van een Simpon-paradox** Een bekend voorbeeld van een Simpson-paradox is een onderzoek naar veiligheid in de scheepvaart. Uit onderzoek bleek dat er een positieve correlatie is tussen het dragen van reddingsvesten en het aantal ongevallen waarbij mensen verdronken zijn. Dit is natuurlijk niet wat je verwacht! Voordat je adviseert om alle reddingsvesten  te laten weggooien is het goed om nog iets verder onderzoek te doen. Wat blijkt, de reddingsvesten worden alleen gedragen bij slecht weer op zee. De verborgen parameter is dus het weer. Als we de data nog een keer goed bekijken en nu kijken naar alleen de categorie slecht weer dan zien we dat de overlevingskans juist vele malen hoger is als een reddingsvest wordt gedragen. 
 
 > **Voorbeeld B van een Simpson-paradox** Het risico op het veroorzaken van een ongeluk is vele malen groter als een bestuurder onder invloed is van drugs of alcohol. Toch worden de meeste (75%) ongelukken in Nederland veroorzaakt door een nuchtere bestuurder.
 

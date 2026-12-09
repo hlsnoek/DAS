@@ -11,7 +11,7 @@ In deze module gaan we werken aan de volgende opdrachten.
 De sterren geven een indicatie voor hoeveel werk een opdracht is. Let op dat je deze week goed plant! Lees voor je begint de hoofdstukken van module 2 goed door. 
 
 De antwoorden van de opdrachten moet je invoeren in een template die je in je vakmap vindt met de naam InlevertemplateModule2.docx.<br>
-**Let op**, voordat je dit bestand inlevert moet je het bestand opslaan als PDF file. Deze PDF file lever je vervolgens samen met je python bestanden in.
+**Let op**, voordat je dit bestand inlevert moet je het bestand opslaan als pdf-bestand. Dit bestand lever je vervolgens samen met je Python bestanden in.
 Een .docx document kan helaas niet worden nagekeken.
 
 
