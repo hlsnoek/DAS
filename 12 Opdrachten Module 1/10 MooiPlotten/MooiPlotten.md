@@ -38,7 +38,7 @@ Een histogram is een manier om data te presenteren. Er bestaan 1-dimensionale, 2
 In [hier](/module-1/data-visualiseren) kun je meer lezen over histogrammen. 
 
 
-We gaan het histogram zo maken dat de dataset *x* ook goed 'leesbaar' is. Vooralsnog is van het histogram niet heel duidelijk hoe de distributie van *x* eruitziet. De bedoeling is dat als we naar het histogram kijken, we meteen een goed idee krijgen van de distributie van *x*. 
+We gaan het histogram zo maken dat de dataset *x* ook goed 'leesbaar' is. Vooralsnog is van het histogram niet heel duidelijk hoe de verdeling van *x* eruitziet. De bedoeling is dat als we naar het histogram kijken, we meteen een goed idee krijgen van de verdeling van *x*. 
 
 
 In `M1_EersteHistogram.py` vind je de volgende regel code:
@@ -58,9 +58,9 @@ Deze twee opties kun je eventueel weglaten. In dat geval zoekt Python zelf, met 
 
 > Probeer de default binning van de hist functie uit door de **`bins`** en **`range`** opties weg te laten. Kijk goed naar de waarden op de x-as en waar de kolommen precies starten en ophouden. 
 
-Ook in dit geval is de representatie van de dataset niet optimaal. We gaan dus de range en de binning zelf optimaliseren. De bedoeling is dat het histogram goed interpreteerbaar wordt. Door te fijne binning (veel bins in een kleine range) wordt de dataset heel grillig, het wordt dan lastig om de distributie te herkennen en trends goed te kunnen zien. Hetzelfde gebeurt als de binning te grof is. Er bestaat meestal niet een enkele goede instelling maar een gebied waarin het goed uitpakt. 
+Ook in dit geval is de representatie van de dataset niet optimaal. We gaan dus de range en de binning zelf optimaliseren. De bedoeling is dat het histogram goed interpreteerbaar wordt. Door te fijne binning (veel bins in een kleine range) wordt de dataset heel grillig, het wordt dan lastig om de verdeling te herkennen en trends goed te kunnen zien. Hetzelfde gebeurt als de binning te grof is. Er bestaat meestal niet een enkele goede instelling maar een gebied waarin het goed uitpakt. 
 
-> Pas de binning en de range aan zodat de distributie van *x* goed zichtbaar is. Let hierbij goed op of de binning niet te grof of te fijn is. 
+> Pas de binning en de range aan zodat de verdeling van *x* goed zichtbaar is. Let hierbij goed op of de binning niet te grof of te fijn is. 
 
 Het is makkelijker om eerst de range goed af te stellen en dan pas de binning waarde te veranderen. Om meer controle te krijgen over waar de assen beginnen en eindigen, gebruik je de **`plt.xlim(min,max)`** functie. 
 
@@ -68,13 +68,13 @@ Het is makkelijker om eerst de range goed af te stellen en dan pas de binning wa
 
 Zie je niet te grote fluctuaties per bin, maar wel goed wat de structuur is van de data? Dan heb je de juiste binning gevonden. In deze opdracht zie je dan een kleine tweede bult verschijnen naast de grote.
 
-Als je een goede binning en range combinatie hebt gevonden waarin de kenmerken van de distributie goed zichtbaar zijn, is het goed om nog een keer te kijken naar de leesbaarheid van de *x*-as. Het is prettig als de binbreedte eenvoudig af te lezen is aan de streepjes (ticks) op de *x*-as. Dus als je een range hebt van 2 tot 12, is het onhandig om die in 13 stukjes op te delen. Prettiger is bijvoorbeeld 2, 4, 5 of 10. Dan is het histogram eenvoudiger leesbaar. Misschien heb jij wel veel meer bins nodig, of een grotere range.
+Als je een goede binning en range combinatie hebt gevonden waarin de kenmerken van de verdeling goed zichtbaar zijn, is het goed om nog een keer te kijken naar de leesbaarheid van de *x*-as. Het is prettig als de binbreedte eenvoudig af te lezen is aan de streepjes (ticks) op de *x*-as. Dus als je een range hebt van 2 tot 12, is het onhandig om die in 13 stukjes op te delen. Prettiger is bijvoorbeeld 2, 4, 5 of 10. Dan is het histogram eenvoudiger leesbaar. Misschien heb jij wel veel meer bins nodig, of een grotere range.
 
-> Pas als laatste nog de binning aan zodat ook de bin-breedtes eenvoudig zijn af te lezen - maar zorg dat de kenmerken van de distributie van *x* ook goed zichtbaar blijven. 
+> Pas als laatste nog de binning aan zodat ook de bin-breedtes eenvoudig zijn af te lezen - maar zorg dat de kenmerken van de verdeling van *x* ook goed zichtbaar blijven. 
 
-**TIP**: Als je het lastig vindt om te begrijpen wat 'kenmerken' zijn van de distributie is het het handigste om even te spelen met de waarden en goed naar de data te kijken. Het is nooit voorspelbaar hoe een dataset eruitziet (en dus wat de belangrijke kenmerken zijn). Typisch wil je wel weten hoe breed de verdeling is, waar hij begint en waar hij ophoudt. Ook als deze bijvoorbeeld asymmetrisch is, is het wel belangrijk dat dat zichtbaar is in het histogram.
+**TIP**: Als je het lastig vindt om te begrijpen wat 'kenmerken' zijn van de verdeling is het het handigste om even te spelen met de waarden en goed naar de data te kijken. Het is nooit voorspelbaar hoe een dataset eruitziet (en dus wat de belangrijke kenmerken zijn). Typisch wil je wel weten hoe breed de verdeling is, waar hij begint en waar hij ophoudt. Ook als deze bijvoorbeeld asymmetrisch is, is het wel belangrijk dat dat zichtbaar is in het histogram.
 
-Ziet je histogram er goed uit? Valt je op dat de distributie niet symmetrisch is?
+Ziet je histogram er goed uit? Valt je op dat de verdeling niet symmetrisch is?
 Als je je binning goed hebt gekozen kun je goed zien dat er twee verschillende trends zichtbaar zijn.
 Er is een grotere bult en een kleinere.
 

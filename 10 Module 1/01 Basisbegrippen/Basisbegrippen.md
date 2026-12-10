@@ -124,9 +124,9 @@ Zowel het getal 4 als het getal 11 komen drie keer voor in de set. De set is dus
 
 Bij continue verdelingen is een modus eenvoudig te herkennen als een lokaal maximum in de verdeling. Een verdeling kan meerdere modussen hebben. De lokale maxima hoeven hier niet exact even hoog te zijn. 
 
-Bij sommige soorten dataverdelingen is het gebruikelijker om over de modus te praten dan over het gemiddelde of de mediaan. Een voorbeeld hiervan is de [Landau](https://en.wikipedia.org/wiki/Landau_distribution)-distributie die een slecht gedefinieerd gemiddelde en mediaan kent door een lange staart in de distributie.
+Bij sommige soorten dataverdelingen is het gebruikelijker om over de modus te praten dan over het gemiddelde of de mediaan. Een voorbeeld hiervan is de [Landau](https://en.wikipedia.org/wiki/Landau_distribution)-verdeling die een slecht gedefinieerd gemiddelde en mediaan kent door een lange staart in de verdeling.
 
-Voor unimodale symmetrische distributies ligt het gemiddelde, de mediaan en de modus precies op dezelfde plek. 
+Voor unimodale symmetrische verdelingen ligt het gemiddelde, de mediaan en de modus precies op dezelfde plek. 
 
 
 ## Spreiding van data

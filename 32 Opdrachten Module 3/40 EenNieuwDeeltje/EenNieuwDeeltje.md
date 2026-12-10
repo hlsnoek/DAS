@@ -8,7 +8,7 @@ We kunnen het deeltje misschien maken met de proton-proton botsingen bij de Larg
 We hebben een beschrijving van hoe de massaverdeling eruit zou zien *zonder* het bestaan van het deeltje, dit noemen we de achtergrond. We weten ook hoe een massaverdeling eruit zou zien als er *wel* $$X$$-deeltjes zouden bestaan. 
 Alleen hebben de theoretici geen enkel idee van de exacte massa van het $$X$$ deeltje. We gaan in een massa-gebied de p-waarde scannen met behulp van [de $$\chi^2$$-verschiltoets](/module-3/de-chikwadraat-toets).  We berekenen in de massa scan voor elke waarde van $$m_X$$ de p-waarde en kijken of we een significante afwijking vinden. 
 
-In het vakgebied van de deeltjesfysica hanteren we de volgende normen voor de berekende p-waarde in de Wald test. 
+In het vakgebied van de deeltjesfysica hanteren we de volgende normen voor de berekende p-waarde in de $$\chi^2$$-verschil toets. 
 
 | z-score | p-waarde | statement |
 |---|---|---|
@@ -53,7 +53,7 @@ $${\displaystyle g(m;m_x,\sigma, N_X) = N_X \cdot \frac{1}{\sigma \sqrt{2 \pi}} 
 
 We weten niet wat de waarde is van $$m_x$$ en ook niet hoeveel $$X$$-deeltjes we zouden kunnen hebben in onze dataset ($$N_X$$). Wel kennen  we de resolutie van onze meting ($$\sigma=5$$ pm). Hiermee bedoelen we dat we op de massapiek van het $$X$$ deeltje een spreiding verwachten van ($$\sigma=5$$ pm).
 De eenheid van $$m$$ drukken 
-we uit in het aantal protonmassa's omdat het anders onhandig wordt met de eenheid (1 protonmassa is gelijk aan $$1.6726 \times 10^{-27}$$ kg). Zoals beschreven in het Hoofdstuk [Hypothese Toetsen II](/module-3/de-chikwadraat-toets) mogen we voor de Wald maar 1 vrije parameter verschil hebben tussen de achtergrond ($$H_0$$) en de deeltjeshypothese ($$H_{\alpha}$$), maar we hebben dus twee onbekende parameters die we moeten schatten. We gebruiken hier de methode van de p-waarde scan en scannen de massa $$m_x$$, zo hebben we maar 1 vrije parameter in de fit en dat is de hoeveelheid deeltjes, $$N_X$$.
+we uit in het aantal protonmassa's omdat het anders onhandig wordt met de eenheid (1 protonmassa is gelijk aan $$1.6726 \times 10^{-27}$$ kg). Zoals beschreven in het hoofdstuk [De $$\chi^2$$-verschiltoets](/module-3/de-chikwadraat-toets) mogen we voor de $$\chi^2$$-verschiltoets maar 1 vrije parameter verschil hebben tussen de achtergrond ($$H_0$$) en de deeltjeshypothese ($$H_{\alpha}$$), maar we hebben dus twee onbekende parameters die we moeten schatten. We gebruiken hier de methode van de p-waarde scan en scannen de massa $$m_x$$, zo hebben we maar 1 vrije parameter in de fit en dat is de hoeveelheid deeltjes, $$N_X$$.
 
 >  - We gaan weer fitten met het pakket [**lmfit**](https://lmfit.github.io/lmfit-py/model.html). Importeer hiervoor weer het models pakket uit lmfit zoals je ook in opgave (M3.2 Halfwaarde III)[/opdrachten-module-3/halfwaarde] hebt gedaan.
 >
@@ -151,7 +151,7 @@ We kunnen $$\Delta \chi^2$$  omrekenen naar een p-waarde. Lees hierover meer in 
 >			plt.grid(True)
 >
 >  <br>
-> - **M3.3g) Bij welke waarde van $$m_x$$ vind je de kleinste p-waarde in jouw massa gebied? Leg uit hoe je dat bepaald hebt.**<br><br>
+> - **M3.3g) Bij welke waarde van $$m_x$$ vind je de kleinste p-waarde in jouw massa-gebied? Leg uit hoe je dat bepaald hebt.**<br><br>
 > 
 >  <br>
 > - **M3.3h) Maak een grafiek met de dataset en de gefitte modellen (achtergrond en signaal) voor deze waarde van $$\hat{m}_x$$.**<br><br>
@@ -162,6 +162,6 @@ We kunnen $$\Delta \chi^2$$  omrekenen naar een p-waarde. Lees hierover meer in 
 >		    z_score = -stats.norm.ppf(p_waarde)
 >
 >  <br>
-> - **M3.3j) Rapporteer de grafiek en je resultaten en volg hierbij de instructies uit [Rapportere](/module-2/rapporteren). Denk je dat je de achtergrondhypothese kunt verwerpen? Zo ja, redeneer waarom. Zo nee, beredeneer waarom niet.**<br>
+> - **M3.3j) Rapporteer de grafiek en je resultaten en volg hierbij de instructies uit [Rapporteren](/module-2/rapporteren). Denk je dat je de achtergrondhypothese kunt verwerpen? Zo ja, redeneer waarom. Zo nee, beredeneer waarom niet.**<br>
 > **Tip:** Kijk nog even naar de afspraken die hierover zijn gemaakt in de deeltjesfysica.
 

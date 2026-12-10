@@ -24,7 +24,7 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 >		for j in range(0,500) : 
 >			counts, diktes = ds.datasetHalfwaardedikteLood(j)
 >
-> - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de Poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze dataset de halfwaardedikte met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.
+> - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de Poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze datasets de halfwaardedikte met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.
 >
 > - **M2.3b) Maak een histogram waarin je de gevonden halfwaardediktes van de 500 verschillende experimenten laat zien.** Zorg dat het histogram de verdeling netjes laat zien en dat de as-labels goed zijn aangemaakt.<br>
 > **TIP:** De binning in het histogram luistert nauw doordat er alleen bepaalde uitkomsten van de halfwaardedikte mogelijk zijn. Reken precies uit wat de range en de binning moeten zijn in het histogram om te voorkomen dat je lege bins middenin krijgt, en de mogelijke uitkomsten gecentreerd zijn op de bin centra.<br><br>
@@ -33,7 +33,7 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 > 
 > - **M2.3d) Bepaal het gemiddelde van de meetuitkomsten en de standaardafwijking van de verdeling.**<br><br>
 > 
-> - **M2.3e) Zeggen deze getallen ook iets over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
+> - **M2.3e) Zeggen deze getallen ook iets of over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
 
  
 We gaan nu bekijken hoe zuiver de meting is. Lees hiervoor eerst het hoofdstuk [Schatmethoden](/module-2/schatmethoden).
@@ -53,9 +53,9 @@ Bij gesimuleerde data kunnen we dit onderzoeken. We kunnen de verwachtingswaarde
 >	metingen, diktes, d_true = ds.datasetHalfwaardedikteLoodVariatie(s,d_input)
 >
 > Je geeft twee variabelen mee aan de functie: de seed (**`s`**) en een waarde(**`d_input`**). We komen er zo op terug wat deze variabelen betekenen.
-> De functie geeft drie objecten terug. De eerste twee zijn de lists met de counts en de looddikte (zoals je eerder ook terugkreeg), de derde variabele is de halfwaardedikte die gebruikt is als input voor de simulatie. Dit noemen we meestal de *true* waarde in simulaties vandaar dat we hem **`d_true`** noemen. Met de variabele **`d_input`** kunnen we de inputwaarde van de simulatie controleren. In principe is **`d_input`** gelijk aan **`d_true`**, tenzij je de waarde -1 kiest. Kies je **`d_input`** = -1, dan laat je de generator zelf de (onbekende) waarde gebruiken die ook in de 500 datasets hierboven zat; **`d_true`** geeft die dan terug."<br>
+> De functie geeft drie objecten terug. De eerste twee zijn de lists met de counts en de looddikte (zoals je eerder ook terugkreeg), de derde variabele is de halfwaardedikte die gebruikt is als input voor de simulatie. Dit noemen we meestal de *true* waarde in simulaties, vandaar dat we hem **`d_true`** noemen. Met de variabele **`d_input`** kunnen we de inputwaarde van de simulatie controleren. In principe is **`d_input`** gelijk aan **`d_true`**, tenzij je de waarde -1 kiest. Kies je **`d_input`** = -1, dan laat je de generator zelf de (onbekende) waarde gebruiken die ook in de 500 datasets hierboven zat; **`d_true`** geeft die dan terug."<br>
 > 
-> Met deze dataset generator gaan we de zuiverheid van onze meting bestuderen.<br>
+> Met deze dataset generator gaan we de onzuiverheid van onze meting bestuderen.<br>
 > 
 > - Kijk eerst eens naar wat de *true* waarde was in je datasets die je hierboven hebt gebruikt! Als je voor **`d_input`**  -1 invult krijg je de halfwaardedikte terug die gebruikt is voor het genereren van de 500 datasets die je eerder in deze opdracht hebt gebruikt. Het maakt hierbij niet uit wat voor waarde je aan de seed meegeeft, maar je moet wel iets meegeven, gebruik bijvoorbeeld **`s=1`**.<br><br>
 >

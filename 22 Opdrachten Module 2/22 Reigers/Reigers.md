@@ -25,7 +25,7 @@ Voor de twee variabelen die eindigen op **`_pr`** van de purperreigers geldt pre
 
 We gaan eerst naar de twee massaverdelingen van de reigers kijken. 
 
-> - **M2.2a) Plot de massaverdelingen van beide reigersoorten in een histogram. Maak een apart histogram waarin de spanwijdtes van de twee soorten reigers plot.** Laat in een legenda zien welke reiger bij welke kleur hoort. Maak de twee histogrammen netjes af en zorg dat duidelijk is welke verdeling bij welke soort reiger hoort.<br><br>
+> - **M2.2a) Plot de massaverdelingen van beide reigersoorten in een histogram. Maak een apart histogram met de spanwijdtes van de twee soorten reigers.** Laat in een legenda zien welke reiger bij welke kleur hoort. Maak de twee histogrammen netjes af en zorg dat duidelijk is welke verdeling bij welke soort reiger hoort.<br><br>
 > TIP: Gebruik de plot optie **`alpha=0.8`** zodat je histogrammen wat doorzichtig worden. Zo kun je het achterste histogram ook nog altijd goed zien.<br><br>
 >  
 > - **M2.2b) Maak een tabel waarin je voor beide soorten reigers de gemiddelden, de standaardafwijkingen en de varianties noteert.** Let goed op de notatie en denk ook even aan de eenheden.
@@ -72,7 +72,7 @@ We kunnen nu natuurlijk ook de gecombineerde informatie gebruiken. Hiervoor gaan
 Het valt misschien op dat er een verband lijkt te zijn tussen beide grootheden. We gaan eerst kijken naar [de covariantie](/module-2/meerdimensionale-data) en de correlatie tussen de massa en de spanwijdte voor beide vogelsoorten. 
 
 > - **M2.2i) Bereken de covariantie en de correlatie tussen de massa en de spanwijdte voor zowel de meetgegevens van de blauwe reigers als voor de purperreigers.**<br>
-> **NB** Het is ook hier de bedoeling dat je dit zelf programmeert. Je mag geen gebruik maken van standaard functies van python die dit direct voor je teruggeven. Uiteraard mag je wel gebruiken maken van functies als `len()`.<br>
+> **NB** Het is ook hier de bedoeling dat je dit zelf programmeert. Je mag geen gebruik maken van standaard functies van python die dit direct voor je teruggeven. Uiteraard mag je wel gebruik maken van functies als `len()`.<br>
 > 
 >  
 > - **M2.2j) Als je naar de berekende correlaties kijkt wat valt dan op, wat voor verband zit er tussen de twee grootheden? Als je toch even als een bioloog nadenkt, is dit dan wat je verwacht? Leg uit.**<br><br>

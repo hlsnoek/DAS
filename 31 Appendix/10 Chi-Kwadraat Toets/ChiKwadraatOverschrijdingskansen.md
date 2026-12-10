@@ -3,7 +3,7 @@
 # De $$\chi^2$$ -toets tabel
 <!--REF\label{/appendix/chi-kwadraat-toets}-->
 
-In deze kansen kan je voor verschillende overschrijdingskansen aan de bovenzijde (0.995, 0.99, ..., 0.005) de $$\chi^2$$ waarden aflezen per hoeveelheid vrijheidsgraden $$\nu$$.
+In deze tabel kun je voor verschillende overschrijdingskansen aan de bovenzijde (0.995, 0.99, ..., 0.005) de $$\chi^2$$ waarden aflezen per hoeveelheid vrijheidsgraden $$\nu$$.
 
 Bijvoorbeeld als je 5 vrijheidsgraden hebt in je fit, dan ligt slechts $$1.0\%$$ van de fits hoger dan een $$\chi^2$$ van $$15.086.$$ 
 

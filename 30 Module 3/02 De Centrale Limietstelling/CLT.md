@@ -18,7 +18,7 @@ In dit hoofdstuk zullen we zien dat schatters die van veel grootheden afhangen v
 > $${W_2 = D_1 + D_2.}$$
 > 
 > Waarbij we de uitkomst van elke individuele dobbelsteen hebben weergegeven als $$D_1$$ en $$D_2$$. De uitkomst van de worp met twee dobbelstenen noteren we hier met $$W_2$$.<br>
-> Je zou misschien denken dat de kansverdeling van de uitkomstenverzameling van het experiment met twee dobbelstenen ook weer uniform is. Immers zijn de onderliggende kansdistributies van $$D_1$$ en $$D_2$$ beide uniform. Toch is dat niet zo. <br>
+> Je zou misschien denken dat de kansverdeling van de uitkomstenverzameling van het experiment met twee dobbelstenen ook weer uniform is. Immers zijn de onderliggende kansverdelingen van $$D_1$$ en $$D_2$$ beide uniform. Toch is dat niet zo. <br>
 > De uitkomstenverzameling van $$W_2$$ is:
 > 
 > $${\mathscr{U}_2 = \{2,3,4,5,6,7,8,9,10,11,12\}.}$$ 
@@ -33,13 +33,13 @@ We zien in het voorbeeld met de dobbelstenen dat als we twee metingen combineren
 We werken het voorbeeld van de dobbelstenen nog verder uit. 
 
 > **Voorbeeld: Veel dobbelstenen gooien**
-> We bekijken in dit voorbeeld hoe de kansdistributies van experimenten eruitzien waarbij we met meerdere dobbelstenen tegelijk gooien. Als we een enkele dobbelsteen gooien dan weten we dat we een uniforme distributie verwachten. Gooien we met twee dobbelstenen dan hebben we in het vorige voorbeeld al gezien dat de kansdistributie van de uitkomstenverzameling van de worp zeker niet uniform is. 
+> We bekijken in dit voorbeeld hoe de kansverdeling van een experiment eruitziet waarbij we met meerdere dobbelstenen tegelijk gooien. Als we een enkele dobbelsteen gooien dan weten we dat we een uniforme verdeling verwachten. Gooien we met twee dobbelstenen dan hebben we in het vorige voorbeeld al gezien dat de kansverdeling van de uitkomstenverzameling van de worp zeker niet uniform is. 
 > 
-> Hieronder zie je de kansdistributies voor experimenten waarbij met 1,2,3 en 4 dobbelstenen tegelijk wordt geworpen.
+> Hieronder zie je de kansverdelingen voor experimenten waarbij met 1,2,3 en 4 dobbelstenen tegelijk wordt geworpen.
 > 
-> ![De kansdistributie van de uikomstenverzameling van experimenten met 1,2,3 of 4 dobbelstenen.](Dobbelstenen.png){:width="80%"}
+> ![De kansverdeling van de uikomstenverzameling van experimenten met 1,2,3 of 4 dobbelstenen.](Dobbelstenen.png){:width="80%"}
 > 
-> We zien dat kansdistributie van de uitkomsten voor het experiment met 1 dobbelsteen uniform is. Voor het experiment met 2 dobbelstenen lijkt het op een piramidevorm. Daarna zien we dat de vorm steeds meer een normaalverdeling benadert.
+> We zien dat kansverdeling van de uitkomsten voor het experiment met 1 dobbelsteen uniform is. Voor het experiment met 2 dobbelstenen lijkt het op een piramidevorm. Daarna zien we dat de vorm steeds meer een normaalverdeling benadert.
 
 We hebben in het voorbeeld hierboven gekeken naar het combineren van metingen waarvan de uitkomsten uniform verdeeld zijn. Maar eenzelfde soort resultaat krijg je ook als je bijvoorbeeld meetwaarden die exponentieel verdeeld zijn, of als de meetwaarden elk hun eigen onderliggende verdeling hebben. Zoals bijvoorbeeld als je uniforme kansen combineert met exponentiële.
 
@@ -50,7 +50,7 @@ Er is één voorwaarde en dat is dat de onderliggende verdelingen een gedefiniee
 Dat is een belangrijke voorwaarde. Wiskundig kun je laten zien dat bijvoorbeeld stochasten die volgens de Cauchy of Landau verdeeld zijn bij combinatie geen normaalverdeling opleveren. Toch is die beperking niet heel groot. In de natuur zijn praktisch alle stochastische verdelingen begrensd en voldoen dus aan de Centrale Limietstelling.
 
 
-De convergentiesnelheid van de distributie naar de normaalverdeling hangt af van de onderliggende stochastische verdelingen. Bijvoorbeeld hoef je minder uniform verdeelde stochasten bij elkaar op te tellen om een normaalverdeling te benaderen dan stochasten die van zichzelf exponentieel verdeeld zijn.
+De convergentiesnelheid van de verdeling naar de vorm van de normaalverdeling hangt af van de onderliggende stochastische verdelingen. Bijvoorbeeld hoef je minder uniform verdeelde stochasten bij elkaar op te tellen om een normaalverdeling te benaderen dan stochasten die van zichzelf exponentieel verdeeld zijn.
 
 De Centrale Limietstelling is zonder meer de meest belangrijke stelling in de statistiek. De Centrale Limietstelling verklaart waarom we in de natuur zoveel parameters vinden die normaal zijn verdeeld.
 

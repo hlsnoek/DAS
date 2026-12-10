@@ -6,7 +6,7 @@
 
 Als je een steekproef hebt genomen en je wil hiermee iets kunnen zeggen over de populatie dan moet er ook nagegaan worden in hoeverre de steekproef ons idee over de populatie ondersteunt. 
 
-Dit wordthypothesetoetsen genoemd. Bijhypothesetoetsen doorloop je de volgende stappen:
+Dit wordt hypothesetoetsen genoemd. Bij hypothesetoetsen doorloop je de volgende stappen:
 
 1. Een hypothese opstellen.
 2. Een significantieniveau kiezen.<br> (*Let op! Dit is iets anders dan de significantie waarin je een meetwaarde noteert.*)
@@ -26,7 +26,7 @@ Een hypothese is een uitspraak over een bepaalde eigenschap van een populatie. J
 > - De valversnelling heeft als waarde in Nederland $$9.81 \text{ ms}^{-2}.$$
 > - Studenten in Amsterdam halen hogere cijfers dan studenten in Groningen.
 
-Bijhypothesetoetsen is er sprake van twee hypotheses. De zogenoemde *nulhypothese* en de *alternatieve hypothese*. Het doel van de toets is om met behulp van een steekproef een effect aan te tonen. Dit effect verwachten we te zien als deze stelling waar is. Dit is de *alternatieve hypothese*, als we geen effect waarnemen dan gaan we ervan uit dat de *nulhypothese* de juiste is. Bij het opstellen van dehypothesetoets is de alternatieve hypothese dus de *spannende* hypothese, bijvoorbeeld een nieuwe natuurkundige theorie die er anders uitziet dan hetgeen we algemeen voor waar aannemen. De nulhypothese wordt aangegeven met $$H_0$$, de alternatieve hypothese met $$H_{\alpha}$$ (ook $$H_1$$ is veelvoorkomend). 
+Bijhypothesetoetsen is er sprake van twee hypotheses. De zogenoemde *nulhypothese* en de *alternatieve hypothese*. Het doel van de toets is om met behulp van een steekproef een effect aan te tonen. Dit effect verwachten we te zien als deze stelling waar is. Dit is de *alternatieve hypothese*, als we geen effect waarnemen dan gaan we ervan uit dat de *nulhypothese* de juiste is. Bij het opstellen van de hypothesetoets is de alternatieve hypothese dus de *spannende* hypothese, bijvoorbeeld een nieuwe natuurkundige theorie die er anders uitziet dan hetgeen we algemeen voor waar aannemen. De nulhypothese wordt aangegeven met $$H_0$$, de alternatieve hypothese met $$H_{\alpha}$$ (ook $$H_1$$ is veelvoorkomend). 
 
 De term nulhypothese komt overigens uit het Engels van de 'null hypothesis' en de naamgeving slaat op de hypothese die verworpen (oftewel 'nullified') moet worden. De nulhypothese is over het algemeen het complement (het tegenovergestelde) van de alternatieve hypothese. 
 
@@ -84,9 +84,9 @@ Kiezen we bijvoorbeeld een significantieniveau van $$\alpha=5\%$$, dan verwerpen
 
 Hoe kleiner de vooraf gekozen waarde van $$\alpha$$ is, des te zekerder we ervan kunnen zijn dat we de nulhypothese rechtmatig verwerpen. In principe wil je het significantieniveau daarom zo laag mogelijk kiezen. Maar het kiezen van een zeer kleine waarde van $$\alpha$$ heeft ook een nadeel. Hoe lager we het significantieniveau kiezen, hoe meer gegevens we nodig hebben om de nulhypothese te kunnen verwerpen. De onzekerheid op de gemeten waarde van de test-statistiek zullen we heel nauwkeurig moeten bepalen. Dit betekent dat je langer moet meten of meer tests moet uitvoeren. In sommige onderzoeken is dit een groter probleem dan in andere. 
 
-Denk maar eens aan het bepalen van de effectiviteit van een medicijn. Je moet dan veel patiënten vinden bij wie het medicijn zou moeten helpen. Als je de werking van paracetamol bij hoofdpijn wil onderzoeken is dit misschien geen groot probleem, maar wil je de werking van een medicijn testen dat werkt bij een zeer zeldzame ziekte, dan is het gewoon erg lastig zo niet onmogelijk om hele grote groepen te testen. 
+Denk maar eens aan het bepalen van de effectiviteit van een medicijn. Je moet dan veel patiënten vinden bij wie het medicijn zou moeten helpen. Als je de werking van paracetamol bij hoofdpijn wil onderzoeken is dit misschien geen groot probleem, maar wil je de werking van een medicijn testen dat werkt bij een zeer zeldzame ziekte, dan is het gewoon erg lastig zo niet onmogelijk om heel grote groepen te testen. 
 
-Ook binnen de natuur- en sterrenkunde verschilt het nogal of je grote datasets kunt verkrijgen. In een experiment in de deeltjesfysica is het bijvoorbeeld relatief eenvoudig om een grote dataset te verkrijgen in een botsingsexperiment zoals op CERN en zo de onzekerheid op je test-statistiek te verkleinen met enorm grote steekproeven. Maar het onderzoek naar de smaak van neutrino' die bij supernova's worden geproduceerd is lastig, er zijn niet heel veel supernova's. 
+Ook binnen de natuur- en sterrenkunde verschilt het nogal of je grote datasets kunt verkrijgen. In een experiment in de deeltjesfysica is het bijvoorbeeld relatief eenvoudig om een grote dataset te verkrijgen in een botsingsexperiment zoals bij CERN en zo de onzekerheid op je test-statistiek te verkleinen met enorm grote steekproeven. Maar het onderzoek naar de smaak van neutrino's die bij supernova's worden geproduceerd is lastig, er zijn niet heel veel supernova's. 
 
 Het is dus altijd een afweging tussen het zo zeker mogelijk zijn van correctheid van het verwerpen van de nulhypothese, en de uitvoerbaarheid van het onderzoek.
 
@@ -102,7 +102,7 @@ Na het kiezen van het significantieniveau, bepalen (of meten) we de *p-waarde* b
 Er zijn verscheidene methoden voor hethypothesetoetsen. In deze sectie behandelen we het bepalen van de p-waarde voor een normaalverdeelde dataset, met de zogenoemde 
 *z-toets*. 
 
-Ook voor data met een andere distributie kan de p-waarde bepaald worden zolang de kansdichtheidsdistributie van de test-statistiek bekend is. 
+Ook voor data met een andere kansverdeling kan de p-waarde bepaald worden zolang de kansverdeling van de test-statistiek bekend is. 
 
 
 Afhankelijk van de manier waarop de nulhypothese en alternatieve hypothese opgesteld zijn, bepalen we de *eenzijdige overschrijdingskans* of de *tweezijdige overschrijdingskans*. Is de nulhypothese opgesteld met de formulering 'is gelijk aan' of 'is ongelijk aan', dan bepalen we de tweezijdige overschrijdingskans. Is de nulhypothese opgesteld met de formulering 'groter/kleiner dan' of 'groter/kleiner of gelijk aan' dan is het noodzakelijk om de eenzijdige overschrijdingskans te bepalen. Dus:
@@ -149,7 +149,7 @@ Dit bekijken we aan de hand van een paar voorbeelden:
 >
 > We nemen een steekproef en meten de staartlengte van 300 lapjeskatten in Nederland (met alle gevolgen van dien voor de onderzoekers). De meetresultaten volgen een normaalverdeling en we meten een gemiddelde staartlengte van $$\bar{x}=25$$ cm met een onzekerheid van $$5$$ cm op het steekproefgemiddelde. 
 >
-> De nulhypothese stelde dat de lengte van de staart van een volgroeide lapjeskat kleiner is dan 10 cm. We bepalen dus de p-waarde die hierbij hoort:
+> De nulhypothese stelde dat de lengte van de staart van een volgroeide lapjeskat kleiner is of gelijk is aan 10 cm. We bepalen dus de p-waarde die hierbij hoort:
 >
 > $$\begin{aligned}P(\bar{x}\geq 25|H_0) &= P\left( z > \frac{25-10}{5} \right)\\ &= P(z > 3) \end{aligned}$$
 >

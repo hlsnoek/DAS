@@ -42,7 +42,7 @@ Hier<!--FIG in figuur \ref{fig:ChiSquareDistributie}--> zie je hoe de $$\chi^2$$
 De $$\chi^2$$-verdeling heeft een verwachtingswaarde $$\mu = \nu$$ en een variantie van $$var(\chi^2) = 2 \cdot \nu$$. Voor een gefitte functie met $$\nu$$ vrijheidsgraden verwachten we dus een waarde voor de $$\chi^2$$ te vinden die ongeveer gelijk is aan het aantal vrijheidsgraden van de fit. 
 
 Met behulp van de $$\chi^2$$-curve kunnen we de overschrijdingskansen uitrekenen en aangeven hoe waarschijnlijk het is dat een functie $$f$$ met geoptimaliseerde parameters $$\hat{a},\hat{b},...$$ de waarnemingen uit het experiment beschrijft.
-Je kunt nu de overschrijdingskansen voor verschillende waarden van $$\chi^2$$ en vrijheidsgraden $$\nu$$ bepalen, bijvoorbeeld met behulp van [deze tabel](/appendix/chi-kwadraat-toets). 
+Je kunt de overschrijdingskansen voor verschillende waarden van $$\chi^2$$ en vrijheidsgraden $$\nu$$ bepalen, bijvoorbeeld met behulp van [deze tabel](/appendix/chi-kwadraat-toets). 
 
 Het is gemakkelijker om de waarde van de $$\chi^2$$ direct te delen door het aantal vrijheidsgraden. De verwachtingswaarde voor de ratio $$\chi^2/\nu$$ is dan altijd gelijk aan 1 en de variantie is gelijk aan $$var(\chi^2/\nu) = 2/\nu$$. (Deze laatste stap kun je controleren door toepassing van de regels van de foutenpropagatie.) 
 We definiëren de **gereduceerde** $$\chi^2$$ als: 
@@ -51,7 +51,7 @@ $${\displaystyle \chi^2_\nu = \frac{\chi^2}{\nu}.}$$
 
 De gereduceerde $$\chi^2$$ wordt ook wel geschreven als $$\chi^2/df$$, $$\chi^2_{red}$$ of $${\tilde{\chi}}^2$$. Je kunt met de gereduceerde $$\chi^2_\nu$$ ook zonder de tabel al makkelijk inschatten of de fit aan de $$\chi^2$$-toets voldoet. Namelijk je verwacht dan voor de $$\chi^2_\nu$$ een waarde van ongeveer 1 te vinden. 
 
-Als nu $$\chi^2_\nu$$ veel afwijkt van 1 dan is het waarschijnlijk dat er een probleem is met de fit. Het kan zijn dat de functie de relatie tussen de datapunten niet goed beschrijft, of dat er iets mis is met de onzekerheden op de datapunten. 
+Als $$\chi^2_\nu$$ veel afwijkt van 1 dan is het waarschijnlijk dat er een probleem is met de fit. Het kan zijn dat de functie de relatie tussen de datapunten niet goed beschrijft, of dat er iets mis is met de onzekerheden op de datapunten. 
 
 Doorgaans betekent een veel te kleine gereduceerde chi-kwadraat ($$\chi^2_\nu \ll 1$$) dat de onzekerheden op de meetwaarden overschat zijn. Een te grote waarde ($$\chi^2_\nu \gg 1$$) betekent meestal dat de functie de datapunten niet goed kan beschrijven of dat de onzekerheden zijn onderschat. 
 
@@ -91,7 +91,7 @@ Stel dat je een dataset hebt waarvan je niet zeker weet door welke functie deze 
 > Op basis van de vuistregel zou je functie $$f_2$$ kiezen. 
 
 
-Deze vuistregel is echter een grove benadering: de $$\chi^2_\nu$$-verdeling is niet helemaal symmetrisch rond 1, en vooral voor als functies verschillende aantal vrijheidsgraden hebben kan dat uitmaken. Dit is lastig in te schatten zonder de overschrijdingskansen exact uit te rekenen. 
+Deze vuistregel is echter een grove benadering: de $$\chi^2_\nu$$-verdeling is niet helemaal symmetrisch rond 1, en vooral voor als functies een verschillend aantal vrijheidsgraden hebben kan dat uitmaken. Dit is lastig in te schatten zonder de overschrijdingskansen exact uit te rekenen. 
 
 Beter is om dan het Akaike-informatiecriterium te gebruiken om uit te vinden welke functie het beste aan een dataset fit. Stel dat je een dataset hebt waarbij je $$n$$ meetwaarden hebt die je beschreven hebt met een functie met $$p$$ vrije parameters met een geminimaliseerde $$\chi^2$$. Dan heeft het Akaike-informatiecriterium de volgende waarde: 
 
@@ -107,7 +107,7 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 > 
 > Als geminimaliseerde $$\chi^2$$ voor de twee functies vinden we: $$\chi^2_1 = 4.0$$ en $$\chi^2_2 = 13.0$$. 
 > 
-> De AIC voor de twee functies zijn nu: 
+> De AIC voor de twee functies zijn: 
 > 
 >  * $$AIC_1 = 4.0 + 4 + 12/7 = 9.7$$, 
 >  * $$AIC_2 = 13.0 + 2 + 4/8 = 15.5$$.  
@@ -126,5 +126,5 @@ Als we deze AIC berekenen voor beide functies dan is de functie met **de laagste
 >  - $$AIC_1 = 6.0 + 4 + 12/7 = 11.7$$,
 >  - $$AIC_2 = 9.0 + 2 + 4/8 = 11.5$$.
 > 
-> Op basis van de het AIC zou je functie $$f_2$$ kiezen. 
+> Op basis van het AIC zou je functie $$f_2$$ kiezen. 
 

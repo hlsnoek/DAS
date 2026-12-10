@@ -5,7 +5,7 @@ Tijdens de laptopcolleges in de eerste week werken we aan de vijf opdrachten van
 
 
 * [Eerste Histogram](/opdrachten-module-1/mooiplotten)
-* [M1.1 Kansdichtheidsverdelingen \*\*](/opdrachten-module-1/distributies)
+* [M1.1 Kansverdelingen \*\*](/opdrachten-module-1/distributies)
 * [M1.2 Eigenschappen van verdelingen \*\*](/opdrachten-module-1/eigenschappen)
 * [M1.3 Grote Aantallen I \*\*\*](/opdrachten-module-1/groteaantallen)
 * [M1.4 Halfwaarde I \*](/opdrachten-module-1/halfwaarde)

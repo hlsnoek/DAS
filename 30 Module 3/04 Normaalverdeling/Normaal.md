@@ -36,7 +36,7 @@ Om de kans op een bepaalde meetuitkomst uit te drukken maken we gebruik van de o
 
 ![Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$x < d$$ te vinden.](NormaalLinks.png){:width="90%"}
 
-Het oppervlak onder de normaalverdeling behorende bij de kans $$P(x < d)$$ om een uitkomst $$x$$ onder een drempelwaarde $$d$$ te vinden, kun je als volgt schematisch weergeven <!--FIG in figuur \ref{fig:NormaalLinks}-->. Dit noemen we ook wel de *linkszijdige overschrijding* en we berekenen de zongenoemde *onderkans*. 
+Het oppervlak onder de normaalverdeling behorende bij de kans $$P(x < d)$$ om een uitkomst $$x$$ onder een drempelwaarde $$d$$ te vinden, kun je als volgt schematisch weergeven <!--FIG in figuur \ref{fig:NormaalLinks}-->. Dit noemen we ook wel de *linkszijdige overschrijding* en we berekenen de zogenoemde *onderkans*. 
  
  
 ![Het oppervlak onder de normaalverdeling behorende bij de kans om een uitkomst $$x > d$$ te vinden](NormaalRechts.png){:width="90%"}

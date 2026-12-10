@@ -15,7 +15,7 @@ We gaan er in deze opgave stap voor stap doorheen.
 >	
 >		datasets = [ds.datasetGroteAantallen(i) for i in range(0,100)]
 >
-> De seed zorgt ervoor dat de datasets verschillend zijn, het is als het startpunt van de random number generator. Als je steeds dezelfde seed meegeeft krijg je steeds dezelfde random dataset. (Probeer maar eens.) In eerste Grote Aantallen opgave werd de seed automatisch op 1 gezet. 
+> De seed zorgt ervoor dat de datasets verschillend zijn, de seed is het startpunt van de random number generator. Als je steeds dezelfde seed meegeeft krijg je steeds dezelfde random dataset. (Probeer maar eens.) In eerste Grote Aantallen opgave werd de seed automatisch op 1 gezet. 
 
 We hebben hier gebruik gemaakt van een *list comprehension*. Dat is een verkorte manier van het toepassen van een *for* statement waarbij het resultaat direct de gewenste lijst oplevert zonder dat de commando's *extend* of *append* nodig zijn. Als je hier meer over wilt weten dan vind je op het internet veel voorbeelden, bijvoorbeeld [hier](https://www.w3schools.com/python/python_lists_comprehension.asp). 
 

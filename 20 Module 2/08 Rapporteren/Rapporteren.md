@@ -44,7 +44,7 @@ Belangrijk is dat je een trend altijd koppelt aan het gemeten interval. Een meti
 > **Goed:** "De temperatuur neemt over het gemeten interval van 0 tot 24 uur af."<br>
 > **Fout:** "De temperatuur neemt af." (Waar? Voor altijd? Voor alle temperaturen?)<br>
 
-![Hertzsprung-Russel diagram van bolhoop M55.](HRScatter2.png){:width="40%"}<br>
+![Hertzsprung-Russell diagram van bolhoop M55.](HRScatter2.png){:width="40%"}<br>
 
 Kijk ter illustratie nog eens naar de scatterplot van de bolhoop<!--FIG , zie Fig. \ref{fig:HRScatter2},-->: hier is geen "verloop" te benoemen omdat er geen volgorde zit in de datapunten. Je beschrijft een scatterplot met woorden als *groepering*, *cluster* en *dichtheid*: "De sterren groeperen zich in twee clusters in het oppervlaktetemperatuur-lichtkracht-diagram."
 
