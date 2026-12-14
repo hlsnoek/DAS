@@ -11,6 +11,7 @@ Voor elke ton berekenen we de waarden van $$g_n$$ opnieuw. Dit doen we om het ef
 We gaan er in deze opgave stap voor stap doorheen.
 
  
+> - Kopieer het Python-bestand van opgave M1.3 en noem dit bestand `M2.1_GroteAantallen.py`. 
 > - Maak eerst 100 verschillende datasets. Elke dataset is een ton met 80 kogels. Dit kun je doen door steeds een andere *seed* mee te geven aan de dataset generator: 
 >	
 >		datasets = [ds.datasetGroteAantallen(i) for i in range(0,100)]

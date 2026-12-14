@@ -10,7 +10,7 @@ Open het bestand M2.2_Reigers.py in je vakmap.
 
 We genereren eerst twee datasets met behulp van de volgende regel code: 
 
-	m_br, span_br, m_pr, span_pr = ds.datasetVogels()
+	m_br, span_br, m_pr, span_pr = ds.datasetReigers()
 	
 De variabelen hebben de volgende betekenis: 
 

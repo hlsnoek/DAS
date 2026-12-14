@@ -4,7 +4,7 @@
 We gaan in deze opgave kijken naar kansverdelingen. 
 Lees eerst [hier](/module-1/verdelingsfuncties) meer over kansverdelingen. Er zijn een paar belangrijke en bekende kansverdelingen. We gaan in deze opgave aan de slag met de <a href="/module-1/verdelingsfuncties#Poisson">Poisson-</a>  en <a href="/module-1/verdelingsfuncties#Uniform">uniforme</a> verdelingen.
 
-Het antwoord of resultaat van de dikgedrukte vragen in deze opdracht vul je in op het bijgeleverde template in je vakmap (InlevertemplateModule1.docx). De rest van de opdracht moet je uitvoeren om de vragen correct te kunnen beantwoorden, dus sla de rest niet zomaar over! 
+Het antwoord of resultaat van de dikgedrukte vragen in deze opdracht vul je in op het bijgeleverde template in je vakmap (`InlevertemplateModule1.docx`). De rest van de opdracht moet je uitvoeren om de vragen correct te kunnen beantwoorden, dus sla de rest niet zomaar over! 
 
 
 ### Poisson-verdeling
@@ -12,7 +12,7 @@ Het antwoord of resultaat van de dikgedrukte vragen in deze opdracht vul je in o
 > Reken de volgende Poisson-kansen met de hand uit: $$P(k=1, \lambda=4)$$, $$P(k=2, \lambda=4)$$ en $$P(k=3, \lambda=4)$$. Kijk goed wat $$\lambda$$ en $$k$$ eigenlijk betekenen, wat de verwachtingswaarde is, en wat de geobserveerde waarde is.
 
 De Poisson-verdeling is één van de belangrijkste verdelingen. We zullen hem vaak tegenkomen.
-We gaan Poisson-verdelingen met Python grafisch weergeven. Open hiervoor het bestand M1.1_Verdelingen.py in je vakmap.
+We gaan Poisson-verdelingen met Python grafisch weergeven. Open hiervoor het bestand `M1.1_Verdelingen.py` in je vakmap.
 
 > Maak eerst een functie die de Poisson-kans uitrekent. De bedoeling is dat je de functie $$k$$ en $$\lambda$$ meegeeft en deze de Poisson-kans teruggeeft. In het bestand vind je al een lege functie die je kunt invullen.  
 
@@ -30,9 +30,9 @@ Verander lam hierboven niet in lambda, dit is namelijk een gereserveerde naam in
 >
 > - Maak vervolgens een Poisson-kansverdeling voor $$\lambda = 5$$. Doe dit door eerst een lijst aan te maken met $$x$$ waarden tussen 0 en 40 (met stapjes van 1) en vervolgens voor elk punt de kans uit te rekenen met de functie en deze op te slaan in een lijst. Maak vervolgens een grafiek met de resultaten. Zorg dat je grafiek er netjes uitziet. Ziet de grafiek eruit zoals je had verwacht? 
 > 
-> - **M1.1a) Maak een grafiek waarin je de Poisson-verdelingen voor $$\lambda = 2, 5, 10$$ en $$20$$ laat zien. Maak 1 grafiek met de 4 resultaten. Zorg dat je de grafiek leesbaar maakt, bekijk hiervoor de richtlijnen in het hoofdstuk [data visualisatie](/module-1/data-visualiseren).** <br><br>
+> - **M1.1a) Maak een grafiek waarin je de Poisson-verdelingen voor $$\lambda = 2, 5, 10$$ en $$20$$ laat zien. Maak één grafiek met de vier resultaten.** Zorg dat je de grafiek leesbaar maakt, bekijk hiervoor de richtlijnen in het hoofdstuk [data visualisatie](/module-1/data-visualiseren). <br><br>
 >
-> - **M1.1b) Lees af in je grafiek hoe groot de kans is om een waarde van 4 te vinden bij de vier verschillende verwachtingswaarden, let hierbij goed op de [notatie](/module-1/notatie). NB je kunt het natuurlijk ook direct uitrekenen met je geprogrammeerde functie.**
+> - **M1.1b) Lees af in je grafiek hoe groot de kans is om een waarde van 4 te vinden bij de vier verschillende verwachtingswaarden, let hierbij goed op de [notatie](/module-1/notatie).** NB je kunt het natuurlijk ook direct uitrekenen met je geprogrammeerde functie.
 
 
 
@@ -71,7 +71,7 @@ Waarschijnlijk komt niet elke mogelijke uitkomst evenveel keer voor in je datase
 
 > - **M1.1f) Vergelijk het histogram met je verwachtingen. Is het hetzelfde of is het anders dan je verwachtingen? Leg uit waarom.** 
 
-> - **M1.1g) Hoe zien de kansverdelingen er per uitkomst uit.  Als je het experiment opnieuw zou doen, wat is dan de kans dat je maar 1 keer een 6 zult gooien en met welke formule reken je die uit?**
+> - **M1.1g) Hoe zien de kansverdelingen er per uitkomst uit.  Als je het experiment opnieuw zou doen, wat is dan de kans dat je maar één keer een 6 zult gooien en met welke formule reken je die uit?**
 
 
 Verzamel je antwoorden op het template voor module 1.

@@ -47,7 +47,7 @@ Nu gaan we kijken naar het effect van een vermenigvuldiging van x.
 > 
 > - Voeg de vermenigvuldigde dataset toe aan je plot zodat je de originele, de translatie, en multiplicatie in één figuur ziet. <br><br>
 >
-> - **M1.2b) Maak één plot waar de drie verdelingen te zien zijn: de originele, de translatie en de multiplicatie. Zorg dat de histogrammen goed leesbaar zijn en kijk hiervoor nog eens naar de richtlijnen.**  <br>
+> - **M1.2b) Maak één plot waar de drie verdelingen te zien zijn: de originele, de translatie en de multiplicatie.** Zorg dat de histogrammen goed leesbaar zijn en kijk hiervoor nog eens naar de richtlijnen.  <br>
 > TIP: gebruik de plot-optie `alpha` om de histogrammen doorzichtig te maken. Dit helpt bij het zichtbaar maken van de overlappende gebieden.
 > 	`plt.hist(dg, alpha=0.6)`
 > <br><br>
@@ -65,10 +65,10 @@ We gaan kijken wat het effect is van translatie en vermenigvuldiging van een Poi
 
 Herhaal nu dezelfde stappen zoals hierboven voor de Poisson-verdeling: 
 
-> - **M1.2e) Maak één plot waar de drie histogrammen voor de Poisson-verdeling te zien zijn: de originele, de translatie en de multiplicatie. Zorg dat de histogrammen goed leesbaar zijn en kijk hiervoor nog eens naar de richtlijnen.**  <br><br>
+> - **M1.2e) Maak één plot waar de drie histogrammen voor de Poisson-verdeling te zien zijn: de originele, de translatie en de multiplicatie.** Zorg dat de histogrammen goed leesbaar zijn en kijk hiervoor nog eens naar de richtlijnen.  <br><br>
 >
 >
-> - **M1.2f) Maak een tabel met de vier berekende statistieken voor de originele, de translatie en de vermenigvuldige verdelingen. Let hierbij goed op de notatie van de resultaten.**  <br><br>
+> - **M1.2f) Maak een tabel met de vier berekende statistieken voor de originele, de translatie en de vermenigvuldigde verdelingen.** Let hierbij goed op de notatie van de resultaten.  <br><br>
 >
 >
 > - **M1.2g) Welke van de statistieken veranderen en hoe?**

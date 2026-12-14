@@ -1,6 +1,6 @@
 # Author: Hella Snoek en ...
 # Studentnummer: 
-# Date: Jan 2021
+# Date: Jan 2027
 # Code for UvA/VU Data Analyse en Statistiek course
 
 import matplotlib.pyplot as plt

@@ -32,11 +32,11 @@ Deze lijsten bevatten de meetwaarden (in counts) en de diktes lood (in cm) die t
 > 
 >         plt.errorbar(diktes,counts, yerr=fouten, fmt = 'o', label='"data"')
 >
-> - **M1.4b) Maak de grafiek met meetwaarden en foutenvlaggen. Let goed op de leesbaarheid van de grafiek, gebruik hiervoor de richtlijnen.**
+> - **M1.4b) Maak de grafiek met meetwaarden en foutenvlaggen.** Let goed op de leesbaarheid van de grafiek, gebruik hiervoor de richtlijnen.
 
 We gaan nu de halfwaardedikte bepalen met de volgende methode. We kijken eerst naar het punt $$N_0$$ dus het aantal counts als er geen loodplakken zijn geplaatst. Nu zoeken we de eerste dikte, $$d$$, in de grafiek waarvoor geldt dat $$N\leq 0.5 \times N_0$$.
 
-> - **M1.4c) Bepaal nu met de hierboven beschreven methode de halfwaardedikte (in cm). Dit is natuurlijk makkelijk met de hand te doen maar programmeer het ook, dat hebben we in een latere opdracht nog nodig.**
+> - **M1.4c) Bepaal nu met de hierboven beschreven methode de halfwaardedikte (in cm).** Dit is natuurlijk makkelijk met de hand te doen maar programmeer het ook, dat hebben we in een latere opdracht nog nodig.
 
 Beantwoord nu de volgende vragen:
 
@@ -51,4 +51,4 @@ Beantwoord nu de volgende vragen:
 > - **M1.4h) Hoe zou je dit experiment kunnen verbeteren. Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
 
 
-Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf-formaat** en lever deze samen met de 4 Python bestande in. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.
+Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf-formaat** en lever deze in, samen met de Python-bestanden. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.

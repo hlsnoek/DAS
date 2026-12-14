@@ -1,6 +1,6 @@
 # Author: Hella Snoek en ...
 # Studentnummer: 
-# Date: Jan 2023
+# Date: Jan 2027
 # Code for UvA/VU Data Analyse en Statistiek course
 
 import matplotlib.pyplot as plt
@@ -9,7 +9,7 @@ import random
 from random import seed
 import math as math
 
-def poisson(k, lamda) :
+def poisson(k, lam) :
     # Hier je definitie van kans
     return kans
 
@@ -17,7 +17,7 @@ def poisson(k, lamda) :
 print('k is 1, l = 3, p = ', poisson(1,3))
 
 ##  Door eerst expliciet een figure aan te maken kunnen we meerdere plotjes maken.
-fig_d1 = plt.figure('Poisson Distributies')
+fig_d1 = plt.figure('Poisson Verdeling')
 
 ##  maak een grafiek (plt.plot) van de data, geef hiervoor de lijsten met x en y waarden:
 ##  de optie -o zorgt ervoor dat de punten zelf worden getekend en verbonden met een lijn.
@@ -29,7 +29,7 @@ plt.show()
 
 
 # Een nieuw figure aanmaken (zodat je ze allebei kan plotten)
-fig_du = plt.figure('Uniforme Distributie')
+fig_du = plt.figure('Uniforme Verdeling')
 #Hier je plots maken
 plt.show()
 

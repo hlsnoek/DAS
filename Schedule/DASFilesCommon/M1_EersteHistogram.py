@@ -1,6 +1,6 @@
 # Author: Hella Snoek and ...
 # Studentnummer: 
-# Date: Jan 2024
+# Date: Jan 2027
 # Code for UvA/VU Data Analyse en Statistiek course
 
 import numpy as np

@@ -44,5 +44,5 @@ Nu gaan we de functie **`maakSetGemiddelden()`** afmaken. Deze functie geeft twe
 > - **M1.3c) Plot de gemiddelden in een grafiek.**
 > Maak de grafiek met op de horizontale as *n* en op de verticale as de bijbehorende berekende gemiddelde waarde, $$\bar{m_n}$$. Als je de grafiek afleest bij n=2, dan is het de bedoeling dat je op de verticale as het gemiddelde afleest over de eerste twee punten van de dataset. Let goed op het goed leesbaar maken van de grafiek.<br><br>
 > 
-> - **M1.3d) Beschrijf wat er gebeurr in de grafiek. Is dit wat je verwacht had? Waarom wel of waarom niet?**
+> - **M1.3d) Beschrijf wat er gebeurd in de grafiek. Is dit wat je verwacht had? Waarom wel of waarom niet?**
 

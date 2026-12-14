@@ -94,7 +94,7 @@ def datsetHalfwaardedikteLoodVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N
         metingen.append(meting_i)
     return metingen,diktes,d_half
 
-def datasetVogels() :
+def datasetReigers() :
     span_br = (155+195)/2
     span_br_s = (195-155)/2
     span_br_v = m.pow((span_br_s),2)
