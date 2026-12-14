@@ -31,7 +31,7 @@ We gaan eerst de meetwaarden met foutenvlaggen in een grafiek plotten.
 >
 >		plt.errorbar(meettijden,counts, yerr=fouten, fmt='o', label='"data"')
 >     
-
+> 
 > - **M1.4b) Maak de grafiek met meetwaarden en foutenvlaggen.** Let goed op de leesbaarheid van de grafiek, gebruik hiervoor de richtlijnen.
 
 We gaan nu de halfwaardetijd bepalen met de volgende methode. We kijken eerst naar het punt $$N_0$$, dus het aantal counts in het eerste tijdsinterval. Nu zoeken we het eerste meetmoment, $$t$$, in de grafiek waarvoor geldt dat $$N \leq 0.5 \times N_0$$.
@@ -41,14 +41,14 @@ We gaan nu de halfwaardetijd bepalen met de volgende methode. We kijken eerst na
 Beantwoord nu de volgende vragen:
 
 > - **M1.4d) Hoe groot denk je dat de onzekerheid is op de bepaalde halfwaardetijd? Probeer dit te kwantificeren, schrijf niet alleen de geschatte waarde op maar leg ook uit hoe je tot die waarde bent gekomen.** Tip: wat is de grootste tijdsverschuiving die de methode kan maken als gevolg van het meetinterval van 30 seconden?<br><br>
-
+> 
 > - **M1.4e) Kun je bedenken wat voor soort kansverdeling de onzekerheid op de halfwaardetijd zal beschrijven? Leg uit hoe je tot je antwoord komt en als je het niet weet, beredeneer dan waarom je het niet weet.**<br><br>
-
+> 
 > - **M1.4f) Is de methode om de halfwaardetijd te meten zuiver, dat wil zeggen vind je niet steeds juist een te hoge of te lage waarde? Zo nee, waarom denk je dat dit niet zo is. Zo ja, kun je een manier bedenken om de onzuiverheid te verminderen?** <br>
 > Tip: de activiteit passeert de grens van $$0.5 \times N_0$$ op één specifiek moment dat niet precies samenvalt met een meetmoment. Bedenk hoe je dit zou kunnen corrigeren door tussen twee meetpunten te interpoleren.<br><br>
-
+> 
 > - **M1.4g) Stel dat de halfwaardetijd veel kleiner is dan de waarde die je nu gevonden hebt. Zou dit experiment dan nog hebben gewerkt? Wanneer wordt dit een probleem? Kwantificeer je antwoord.**<br><br>
-
+> 
 > - **M1.4h) Hoe zou je dit experiment kunnen verbeteren? Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
 
 Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op in **pdf-formaat** en lever deze in, samen met de Python-bestanden. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten)  over de inleveropdrachten voor de link naar ANS en de deadlines.

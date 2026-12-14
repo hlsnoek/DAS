@@ -22,7 +22,7 @@ We hebben eerst een functie nodig die de datapunten beschrijft en een set met st
 
 $${\displaystyle A(t; A_0, t_{\text{half}}) = A_0 \times \left( \frac{1}{2} \right) ^{t/t_{\text{half}}}}$$
 
-We zien dat de functie uiteindelijk afhangt van twee parameters: $$A_0$$ en $$t_{half}$$. De waarden $$A_0$$ en $$A(t)$$ zijn direct gerelateerd aan de gemeten waarden voor $$N_0$$ en $$N(t)$$, met de vergelijking $$A = N/(\DeltaT)$$. In principe is de parameter $$N_0$$ gemeten en kunnen we $$A_0$$ berekenen, maar de meting heeft een (bekende) onzekerheid en om die reden wil je deze parameter 'vrijlaten' in de fit.
+We zien dat de functie uiteindelijk afhangt van twee parameters: $$A_0$$ en $$t_{half}$$. De waarden $$A_0$$ en $$A(t)$$ zijn direct gerelateerd aan de gemeten waarden voor $$N_0$$ en $$N(t)$$, met de vergelijking $$A = N/(\Delta T)$$. In principe is de parameter $$N_0$$ gemeten en kunnen we $$A_0$$ berekenen, maar de meting heeft een (bekende) onzekerheid en om die reden wil je deze parameter 'vrijlaten' in de fit.
 
 De functie **`functie()`** die we straks gebruiken voor de fit ziet er in het algemeen als volgt uit:
 
@@ -48,7 +48,7 @@ We definiëren eerst **`ons_model`** en vervolgens gaan we deze fitten aan de da
 	result : deze vangt het fit resultaat op
 	counts : de lijst met counts
 	t=tijden : t is de variable in de functie, tijden is de lijst met meetmomenten
-	weights = N_inv_err : hier geef je de lijst met gewichten mee
+	weights = N_inv_err : hier geef je de lijst met gewichten mee	
 	N0 = startwaarde : hier moet je de startwaarde voor de fit meegeven op N0
 	thalf = startwaarde : hier moet je de startwaarde voor thalf meegeven
 
@@ -72,12 +72,12 @@ Het fitresultaat kun je als volgt toevoegen:
 **TIP** Pas op dat je de juiste waarden kiest voor de foutenvlaggen, deze zijn dus niet hetzelfde als de gewichten die je gebruikt hebt in de fit.
 
 > - **M3.2b) Maak een grafiek met de datapunten, foutenvlaggen en het gefitte resultaat. Maak de grafiek netjes af.**<br><br>
-
-> - **M3.2c) Bekijk de gereduceerde $$\chi^2_\nu$. Ziet deze waarde er goed uit? Beredeneer je antwoord. Wat is het aantal vrijheidsgraden in de fit?**<br><br>
-
+> 
+> - **M3.2c) Bekijk de gereduceerde $$\chi^2_\nu$$. Ziet deze waarde er goed uit? Beredeneer je antwoord. Wat is het aantal vrijheidsgraden in de fit?**<br><br>
+> 
 > - **M3.2d) Wat is de geschatte waarde $$\hat{t}_{half}$$? Vergelijk deze met de 'true' waarde `ttrue`.** Bedenk: in M2.3 concludeerde je dat de drempel-methode systematisch te hoge of lage waarden gaf. Verwacht je dat de fit-methode dit probleem oplost? Controleer dat.<br><br>
 > 
-> **M3.2e) De correlatiecoëfficiënt $$r$$ wordt ook uitgeprint. Hoe groot is deze en wat zegt dat?** Bedenk goed voor welke parameters deze correlatiecoëfficiënt berekend is.
+> - **M3.2e) De correlatiecoëfficiënt $$r$$ wordt ook uitgeprint. Hoe groot is deze en wat zegt dat?** Bedenk goed voor welke parameters deze correlatiecoëfficiënt berekend is.
 
 We kunnen natuurlijk ook eens een heel andere functie proberen, misschien beschrijft deze de datapunten nog wel beter dan onze eerdere functie.
 
@@ -91,7 +91,7 @@ Definieer een polynoom met de volgende code:
 Fit deze functie aan de datapunten, zorg dat de startwaarden zo worden ingesteld dat de fit convergeert. Meestal kies je eerst één als startwaarde voor de parameters, probeer andere waarden als de fit niet convergeert.
 
 > - **M3.2f) Maak een grafiek met de datapunten, foutenvlaggen en het gefitte resultaat. Maak de grafiek netjes af.**<br><br>
-
+> 
 > - **M3.2g) Presenteer de fitresultaten van de poly-fit in het inlevertemplate.**<br><br>
-
+> 
 > - **M3.2h) Vergelijk de twee fits met elkaar. Bekijk de uitkomsten van de gefitte exponentiële functie en vergelijk deze met de gefitte polynoom. Welke functie is het beste om te gebruiken om de data te beschrijven? Beredeneer je antwoord.**

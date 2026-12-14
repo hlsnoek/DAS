@@ -58,16 +58,16 @@ Hoe groter dit verschil, hoe meer vertekend (onzuiver) de meting is. In ons geva
 > Met deze dataset generator gaan we de onzuiverheid van onze meting bestuderen.
 >
 > - Kijk eerst eens naar wat de *true* waarde was in je datasets die je hierboven hebt gebruikt! Als je voor **`t_input`** -1 invult krijg je de halfwaardetijd terug die gebruikt is voor het genereren van de 500 datasets die je eerder in deze opdracht hebt gebruikt. Het maakt hierbij niet uit wat voor waarde je aan de seed meegeeft, maar je moet wel iets meegeven, gebruik bijvoorbeeld **`s=1`**.<br><br>
-
+> 
 > - **M2.3f) Hoe groot is de onzuiverheid van ons experiment? Vergelijk hiervoor het gemiddelde van de bepaalde halfwaardetijden van de 500 experimenten met de `t_true`.** Zorg dat je wel verschillende waarden voor de seed meegeeft, zoals je ook voor M2.3b hebt gedaan.
 
 Nu kun je het gedrag bekijken over meerdere waarden rond de **`t_true`** waarde.
 
 > - Pas je code aan en varieer de **`t_input`** waarde bijvoorbeeld met 5 of 10 procent rond de aanvankelijke waarde. Voor elke instelling van **`t_input`** bepaal je over 500 experimenten het gemiddelde van de bepaalde waarden van $$\text{t}_{\text{half}}.$$<br><br> 
-
+> 
 > - **M2.3g) Zet de gevonden gemiddelde waarden in een grafiek uit tegen de gekozen waarden van `t_input`. Let goed op de leesbaarheid van je grafiek.**<br>
 > Tip: Bedenk hoe je de lezer helpt om makkelijk af te lezen waar de zuivere meting zou liggen (als `t_half = t_input`).<br><br>
-
+> 
 > - **M2.3h) Beschrijf wat je ziet in de grafiek uit M2.3g, gebruik hiervoor de aanwijzingen in het hoofdstuk [Rapporteren](/module-2/rapporteren).**<br><br>
-
+> 
 > - **M2.3i) In dit geval simuleren we het experiment. Zou je een methode kunnen bedenken om de onzuiverheid van je experiment te onderzoeken bij een echte meting?**
