@@ -1,5 +1,4 @@
 ## M1.4 Halfwaardedikte I *
-<!--REF\label{/opdrachten-module-1/halfwaarde}-->
 
 We voeren een experiment uit waarbij de halfwaardedikte van lood wordt bepaald voor een bepaalde gamma-bron. De bron produceert gamma straling met een onbekende energie. Een halfwaardedikte is gedefinieerd als precies de dikte van het materiaal die je nodig hebt om de intensiteit van de bron te halveren. De halfwaardedikte hangt af van zowel het materiaal als van de energie van de straling. Dit is een belangrijke grootheid om te weten als je bijvoorbeeld ziekenhuispersoneel wil beschermen tegen straling die bij het maken van een röntgenfoto vrijkomt.
 
@@ -19,7 +18,7 @@ Hierbij is de intensiteit $$I$$ gelijk aan het aantal counts per seconde:
 
 $$I = \frac{N}{\Delta T}$$
 
-We gaan het experiment simuleren. Open het bestand M1.4_Halfwaardedikte.py in je vakmap.
+We gaan het experiment simuleren. Open het bestand `M1.4_Halfwaardedikte.py` in je vakmap.
 
 De volgende regel in de code maakt de dataset aan: 
 
@@ -44,11 +43,11 @@ Beantwoord nu de volgende vragen:
 >
 > - **M1.4e) Kun je bedenken wat voor soort kansverdeling de onzekerheid op de halfwaardedikte zal beschrijven? Leg uit hoe je tot je antwoord komt en als je het niet weet, beredeneer dan waarom je het niet weet.**<br><br>
 > 
-> - **M1.4f) Is de methode om de halfwaardedikte te meten zuiver, dat wil zeggen vind je niet steeds juist een te hoge of te lage waarde? Zo nee, waarom denk je dat dit niet zo is. Zo ja, kun je een manier bedenken om de onzuiverheid te verminderen?**<br><br>
+> - **M1.4f) Is de methode om de halfwaardedikte te meten zuiver, dat wil zeggen vind je niet steeds juist een te hoge of te lage waarde? Zo nee, waarom denk je dat dit niet zo is. Zo ja, kun je een manier bedenken om de onzuiverheid te verminderen?**<br>Tip: de activiteit passeert de grens van $$0.5 \times N_0$$ op één specifiek moment dat niet precies samenvalt met een meetmoment. Bedenk hoe je dit zou kunnen corrigeren door tussen twee meetpunten te interpoleren.<br><br>
 >
 > - **M1.4g) Stel dat de halfwaardedikte veel kleiner is dan de waarde die je nu gevonden hebt. Zou dit experiment dan nog hebben gewerkt? Wanneer wordt dit een probleem? Kwantificeer je antwoord.**<br><br>
 > 
-> - **M1.4h) Hoe zou je dit experiment kunnen verbeteren. Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
+> - **M1.4h) Hoe zou je dit experiment kunnen verbeteren? Noem minimaal één verbetering voor het experiment en één voor de data-analyse.**<br><br>
 
 
 Je hebt nu alle opdrachten van module 1 afgerond. Sla het ingevulde template nu op **in pdf-formaat** en lever deze in, samen met de Python-bestanden. Kijk nog eens bij de [informatie](/informatie/inleveropdrachten) over de inleveropdrachten voor de link naar ANS en de deadlines.

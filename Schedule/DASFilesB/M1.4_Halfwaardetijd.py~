@@ -1,0 +1,10 @@
+# Author: Hella Snoek
+# Date: Jan 2027
+# Code for Data Analyse en Statistiek course
+
+
+import DAS_DatasetGenerator as ds
+import numpy as np
+import matplotlib.pyplot as plt
+
+counts,tijden = ds.datasetHalfwaardetijd()

@@ -33,7 +33,7 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 > 
 > - **M2.3d) Bepaal het gemiddelde van de meetuitkomsten en de standaardafwijking van de verdeling.**<br><br>
 > 
-> - **M2.3e) Zeggen deze getallen ook iets of over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
+> - **M2.3e) Zeggen deze getallen ook iets over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
 
  
 We gaan nu bekijken hoe zuiver de meting is. Lees hiervoor eerst het hoofdstuk [Schatmethoden](/module-2/schatmethoden).
