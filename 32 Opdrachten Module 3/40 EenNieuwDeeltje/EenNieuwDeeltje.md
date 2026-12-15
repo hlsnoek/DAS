@@ -127,7 +127,7 @@ We zijn nu klaar om de zogeheten p-waarde scan uitvoeren. We kiezen steeds een w
 > 
 > 			result.chisqr
 >	
->  <br><br>
+> 
 > - **M3.3e) Hoeveel vrijheidsgraden heeft de signaal fit? Schrijf je berekening helemaal uit.**
 
 
@@ -150,18 +150,18 @@ We kunnen $$\Delta \chi^2$$  omrekenen naar een p-waarde. Lees hierover meer in 
 >			plt.yscale('log')
 >			plt.grid(True)
 >
->  <br>
+>  
 > - **M3.3g) Bij welke waarde van $$m_x$$ vind je de kleinste p-waarde in jouw massa-gebied? Leg uit hoe je dat bepaald hebt.**<br><br>
 > 
->  <br>
+>  
 > - **M3.3h) Maak een grafiek met de dataset en de gefitte modellen (achtergrond en signaal) voor deze waarde van $$\hat{m}_x$$.**<br><br>
 > 
->   <br>
+>   
 > - **M3.3i) Bereken voor $$\hat{m}_x$$ de p-waarde en de z-score.** De z-score kun je met het volgende statement uitrekenen:
 >
 >		    z_score = -stats.norm.ppf(p_waarde)
 >
->  <br>
+> 
 > - **M3.3j) Rapporteer de grafiek en je resultaten en volg hierbij de instructies uit [Rapporteren](/module-2/rapporteren). Denk je dat je de achtergrondhypothese kunt verwerpen? Zo ja, redeneer waarom. Zo nee, beredeneer waarom niet.**<br>
 > **Tip:** Kijk nog even naar de afspraken die hierover zijn gemaakt in de deeltjesfysica.
 

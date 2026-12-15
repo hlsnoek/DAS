@@ -26,14 +26,14 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 >     
 >
 > - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de Poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze datasets de halfwaardetijd met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.<br><br>
-
+> 
 > - **M2.3b) Maak een histogram waarin je de gevonden halfwaardetijden van de 500 verschillende experimenten laat zien.** Zorg dat het histogram de verdeling netjes laat zien en dat de as-labels goed zijn aangemaakt.<br>
 > **TIP:** De binning in het histogram luistert nauw doordat er alleen bepaalde uitkomsten van de halfwaardetijd mogelijk zijn: de meetmomenten liggen vast op een raster van 30 seconden. Reken precies uit wat de range en de binning moeten zijn in het histogram om te voorkomen dat je lege bins middenin krijgt, en de mogelijke uitkomsten gecentreerd zijn op de bin centra.<br><br>
-
+> 
 > - **M2.3c) Ziet de verdeling eruit zoals je verwacht had? Beredeneer je antwoord.**<br><br>
-
+> 
 > - **M2.3d) Bepaal het gemiddelde van de meetuitkomsten en de standaardafwijking van de verdeling.**<br><br>
-
+> 
 > - **M2.3e) Zeggen deze getallen ook iets over of de gemeten waarden systematisch te hoog of te laag uitkomen? Beredeneer je antwoord.**
 
 
