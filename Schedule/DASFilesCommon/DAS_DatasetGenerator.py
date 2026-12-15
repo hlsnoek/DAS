@@ -1,5 +1,5 @@
 # Author: Hella Snoek
-# Date: Jan 2023
+# Date: Jan 2027
 # Code for Data Analyse en Statistiek course
 
 from random import seed
