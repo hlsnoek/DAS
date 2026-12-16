@@ -7,4 +7,4 @@ import DAS_DatasetGenerator as ds
 import numpy as np
 import matplotlib.pyplot as plt
 
-counts,meettijden = ds.datasetHalfwaardetijd()
+counts,tijd = ds.datasetHalfwaardetijd()

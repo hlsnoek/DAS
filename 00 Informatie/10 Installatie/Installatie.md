@@ -48,9 +48,13 @@ Voor Windows:
 
 
 Het resultaat hoort er zo uit te zien.  <br>
-XXXX Voorbeeld<br>
-Ziet het er bij jou zo uit? <br>
-XXXX Voorbeeld fout<br> 
+
+![Bestanden staan goed.](goodSetup.png)
+
+Ziet het er bij jou zo uit?: <br>
+
+![Bestanden staan verkeerd.](wrongSetup.png)
+
 Sleep dan de bestanden die in DASFiles staan direct naar de DAS-vakmap. Voer de commando's nogmaals uit en controleer of het er nu wel goed uitziet.
 
 **4. Maak nu de DAS omgeving aan.** <br> Voer het volgende commando uit:
