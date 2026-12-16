@@ -1,4 +1,4 @@
-# M3.2 - Halfwaardedikte III van glas \*\*\* (Variant B)
+# M3.2 Halfwaardedikte III van glas \*\*\* (Variant B)
 
 *Drop-in vervanging van M3.2 voor de verversingscyclus, gespiegeld aan de lood-versie op de site: zelfde leergoals, zelfde vraagstructuur (a t/m h), zelfde datasetgenerator-stijl. De natuurkunde is gewisseld van gamma-absorptie naar foton-absorptie. Sluit aan op Variant B van M1.4 (Halfwaardedikte van glas) en M2.3 (Halfwaardedikte II).*
 

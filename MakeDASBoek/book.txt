@@ -17,7 +17,7 @@
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/20 Distributies/Distributies.md			
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/30 Eigenschappen/Eigenschappen.md		
 /Users/snoek/GitHub/DAS/12 Opdrachten Module 1/40 GroteAantallen/GroteAantallen.md		
-/Users/snoek/GitHub/DAS/12 Opdrachten Module 1/51 Halfwaarde/HalfwaardetijdBarium.md		
+/Users/snoek/GitHub/DAS/12 Opdrachten Module 1/51 Halfwaarde/HalfwaardetijdOnbekendeStof.md		
 
 /Users/snoek/GitHub/DAS/20 Module 2/00 Introductie/Introductie.md
 /Users/snoek/GitHub/DAS/20 Module 2/03 Wet van Grote Aantallen/Wet van Grote Aantallen.md	
@@ -28,7 +28,7 @@
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/00 Opdrachten/Opdrachten.md		   
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/10 GroteAantallen/GroteAantallen.md	   
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/22 Reigers/Reigers.md			   
-/Users/snoek/GitHub/DAS/22 Opdrachten Module 2/31 Halfwaarde/HalfwaardetijdBarium.md
+/Users/snoek/GitHub/DAS/22 Opdrachten Module 2/31 Halfwaarde/HalfwaardetijdOnbekendeStof.md
 /Users/snoek/GitHub/DAS/22 Opdrachten Module 2/40 SupermarktPlaatjes/SuperMarktPlaatjes.md
 
 /Users/snoek/GitHub/DAS/30 Module 3/00 Introductie/Introductie.md			   
@@ -40,7 +40,7 @@
 /Users/snoek/GitHub/DAS/30 Module 3/12 De chikwadraat toets/Theorie.md
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/00 Opdrachten/Opdrachten.md		   
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/10 GroteAantallenIII/GroteAantallenIII.md   
-/Users/snoek/GitHub/DAS/32 Opdrachten Module 3/21 Halfwaarde/HalfwaardetijdBarium.md
+/Users/snoek/GitHub/DAS/32 Opdrachten Module 3/21 Halfwaarde/HalfwaardetijdOnbekendeStof.md
 /Users/snoek/GitHub/DAS/32 Opdrachten Module 3/40 EenNieuwDeeltje/EenNieuwDeeltje.md
 
 /Users/snoek/GitHub/DAS/31 Appendix/10 Chi-Kwadraat Toets/ChiKwadraatOverschrijdingskansen.md 

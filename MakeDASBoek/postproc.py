@@ -11,6 +11,8 @@ for line in f:
     line = line.replace( r"]{book}", " ")
     line = line.replace( r"\lstset{defaultdialect=[5.3]Lua}"," ")
     line = line.replace( r"\lstset{defaultdialect=[x86masm]Assembler}"," ")
+    line = line.replace( r"BRACKETSTART","{")
+    line = line.replace( r"BRACKETEND","}")
     
     if(line.count("documentclass")) :
         line = '\documentclass[11pt,oneside,a4paper,pdftex,openany]{book}'

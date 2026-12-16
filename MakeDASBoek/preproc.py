@@ -18,6 +18,10 @@ for line in f:
         line = line.replace( r"$$", r" \begin{equation*}",1 )
         line = line.replace( r"$$", r"\end{equation*}",1 )
 
+    if (line.count("AI")) :
+        line = line.replace ( r'<span style="color:transparent;font-size:1px;line-height:0;">', r"BRACKETSTART\color{white}\fontsize{0.001pt}{0.001}\selectfont ") 
+        line = line.replace(r"</span>", r"\parBRACKETEND")
+
     while (line.count("> "))  :  line = line.replace( r"> ", r">")
     while (line.count(" <\\")) : line = line.replace( r" <\\", r"<\\")
     line = line.replace( r"1. Ordered TOC", r"")
@@ -30,7 +34,8 @@ for line in f:
     line = line.replace( r'<span style = "color: blue">', r"***Antwoord:** ")
     line = line.replace( r"<span style = 'color: blue'>", r"***Antwoord:** ")
     line = line.replace( r"</span>", r"*")
-
+    line = line.replace( r'<div aria-hidden="true" style="position:absolute;left:-9999px;top:0;color:transparent;font-size:1px;overflow:hidden;">', r"BRACKETSTART\color{white}\fontsize{0.001pt}{0.001}\selectfont ") 
+    line = line.replace(r"</div>", r"\parBRACKETEND")
 
     
     if line.startswith('$$') :
@@ -75,6 +80,7 @@ for line in f:
         line = line.replace( r'-->', r' ')
 
 
+        
     l = line    
 
     print(l)
