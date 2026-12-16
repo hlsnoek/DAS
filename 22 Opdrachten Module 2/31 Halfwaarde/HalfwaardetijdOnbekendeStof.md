@@ -20,9 +20,8 @@ We gaan het experiment 500 keer herhalen en kijken naar de verdeling van de gevo
 
 > - Schrijf een loop waarin je 500 keer een nieuwe dataset genereert. Uit elk van deze datasets bepaal je de halfwaardetijd met de ratio-methode. Om 500 unieke datasets te maken moet je steeds de *seed* veranderen. Dat kun je doen door deze mee te geven aan de DAS dataset generator:
 >
->     
->     	for j in range(0,500) :
->         	counts, meettijd = ds.datasetHalfwaardetijd(j)
+>		for j in range(0,500) :
+>         counts, tijd = ds.datasetHalfwaardetijd(j)
 >     
 >
 > - Met de bovenstaande loop maak je 500 unieke datasets aan waarbij de counts die gemeten worden steeds worden gevarieerd volgens de Poisson-statistiek. Bereken nu, binnen de loop, voor elk van deze datasets de halfwaardetijd met de ratio-methode. Zorg dat je dit getal bewaart in een lijst.<br><br>

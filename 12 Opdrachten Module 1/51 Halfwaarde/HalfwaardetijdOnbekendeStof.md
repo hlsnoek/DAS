@@ -2,7 +2,7 @@
 ## M1.4 Halfwaardetijd I * 
 <!--REF\label{/opdrachten-module-1/halfwaarde}-->
 
-We voeren een experiment uit waarbij de halfwaardetijd wordt bepaald van een onbekende radioactieve stof. Een halfwaardetijd is gedefinieerd als precies de tijd die nodig is om de activiteit van een bron te halveren. De halfwaardetijd is een eigenschap van het isotoop: elke radioactief isotoop heeft zijn eigen halfwaardetijd. Dit is een belangrijke grootheid om te weten: hij bepaalt hoe lang een radioactieve stof gevaarlijk blijft, van medische contrastmiddelen in een ziekenhuis tot de opslag van radioactief afval.
+We voeren een experiment uit waarbij de halfwaardetijd wordt bepaald van een onbekende radioactieve stof. Een halfwaardetijd is gedefinieerd als precies de tijd die nodig is om de activiteit van een bron te halveren. De halfwaardetijd is een eigenschap van het isotoop: elk radioactief isotoop heeft zijn eigen halfwaardetijd. Dit is een belangrijke grootheid om te weten: hij bepaalt hoe lang een radioactieve stof gevaarlijk blijft, van medische contrastmiddelen in een ziekenhuis tot de opslag van radioactief afval.
 
 We hebben een opstelling gemaakt waarmee we steeds per tijdsinterval van 5 seconden het aantal vervalreacties meten met een Geiger-Müller telbuis. We herhalen deze meting elke 30 seconden. De afstand tussen de bron en de telbuis is constant. De achtergrondstraling is te verwaarlozen in dit experiment, net als de onzekerheid op de lengte van de tijdsintervallen.
 
@@ -40,7 +40,7 @@ We gaan nu de halfwaardetijd bepalen met de volgende methode. We kijken eerst na
 
 Beantwoord nu de volgende vragen:
 
-> - **M1.4d) Hoe groot denk je dat de onzekerheid is op de bepaalde halfwaardetijd? Probeer dit te kwantificeren, schrijf niet alleen de geschatte waarde op maar leg ook uit hoe je tot die waarde bent gekomen.** Tip: wat is de grootste tijdsverschuiving die de methode kan maken als gevolg van het meetinterval van 5 seconden?<br><br>
+> - **M1.4d) Hoe groot denk je dat de onzekerheid is op de bepaalde halfwaardetijd? Probeer dit te kwantificeren, schrijf niet alleen de geschatte waarde op maar leg ook uit hoe je tot die waarde bent gekomen.** Tip: wat is de grootste tijdsverschuiving die de methode kan maken als gevolg van het meetinterval van 30 seconden?<br><br>
 > 
 > - **M1.4e) Kun je bedenken wat voor soort kansverdeling de onzekerheid op de halfwaardetijd zal beschrijven? Leg uit hoe je tot je antwoord komt en als je het niet weet, beredeneer dan waarom je het niet weet.**<br><br>
 > 

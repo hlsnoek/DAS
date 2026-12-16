@@ -40,14 +40,14 @@ Als we onze functie en de lijst met gewichten hebben gedefinieerd dan kunnen we 
 
 
 	ons_model = models.Model(functie)
-	result = ons_model.fit(counts, t=tijden, weights=N_inv_err, N0=startwaarde, thalf=startwaarde)
+	result = ons_model.fit(counts, t=tijd, weights=N_inv_err, N0=startwaarde, thalf=startwaarde)
 
 
 We definiëren eerst **`ons_model`** en vervolgens gaan we deze fitten aan de data. Je moet een aantal opties meegeven:
 
 	result : deze vangt het fit resultaat op
 	counts : de lijst met counts
-	t=tijden : t is de variable in de functie, tijden is de lijst met meetmomenten
+	t=tijd : t is de variable in de functie, tijd is hier de lijst met starttijden van de meetmomenten
 	weights = N_inv_err : hier geef je de lijst met gewichten mee	
 	N0 = startwaarde : hier moet je de startwaarde voor de fit meegeven op N0
 	thalf = startwaarde : hier moet je de startwaarde voor thalf meegeven
@@ -65,8 +65,8 @@ De gefitte curve kunnen we ook weergeven in een grafiek. Dan kunnen we ook zien 
 
 Het fitresultaat kun je als volgt toevoegen:
 
-	plt.plot(tijden, result.init_fit, 'k--', label='initial fit')
-	plt.plot(tijden, result.best_fit, 'r-', label='best fit')
+	plt.plot(tijd, result.init_fit, 'k--', label='initial fit')
+	plt.plot(tijd, result.best_fit, 'r-', label='best fit')
 	plt.legend(loc='best')
 
 **TIP** Pas op dat je de juiste waarden kiest voor de foutenvlaggen, deze zijn dus niet hetzelfde als de gewichten die je gebruikt hebt in de fit.
@@ -75,7 +75,7 @@ Het fitresultaat kun je als volgt toevoegen:
 > 
 > - **M3.2c) Bekijk de gereduceerde $$\chi^2_\nu$$. Ziet deze waarde er goed uit? Beredeneer je antwoord. Wat is het aantal vrijheidsgraden in de fit?**<br><br>
 > 
-> - **M3.2d) Wat is de geschatte waarde $$\hat{t}_{half}$$? Vergelijk deze met de 'true' waarde `ttrue`.** Bedenk: in M2.3 concludeerde je dat de drempel-methode systematisch te hoge of lage waarden gaf. Verwacht je dat de fit-methode dit probleem oplost? Controleer dat.<br><br>
+> - **M3.2d) Wat is de geschatte waarde $$\hat{t}_{half}$$? Vergelijk deze met de 'true' waarde `ttrue`.** Bedenk: in M2.3 concludeerde je dat de drempel-methode systematisch te hoge of juist te lage waarden gaf. Verwacht je dat de fit-methode dit probleem oplost? Controleer dat.<br><br>
 > 
 > - **M3.2e) De correlatiecoëfficiënt $$r$$ wordt ook uitgeprint. Hoe groot is deze en wat zegt dat?** Bedenk goed voor welke parameters deze correlatiecoëfficiënt berekend is.
 
