@@ -3,7 +3,7 @@
 import sys
 f = open( sys.argv[1] )
 
-base_url_website = "https://das.proglab.nl"
+base_url_website = "https://das.proglab.nl/"
 inExEnv = False
 
 for line in f:
@@ -159,6 +159,20 @@ for line in f:
     #dit werkt niet.. hoe moet hij uit de while loop komen als er een py template fo http is?
     #tel of er meer hrefs zijn dan py template en http...
 
+    go = line.count('/informatie/DASFiles.zip')
+    if (go) :
+        start = line.find('href{')
+        front_line = line[0:start+5]
+        end_line = line[start+6:]
+        line = front_line + base_url_website + end_line
+
+    go = line.count('/informatie/inleveropdrachten/ANSInstructie.pdf')
+    if (go) :
+        start = line.find('href{')
+        front_line = line[0:start+5]
+        end_line = line[start+6:]
+        line = front_line + base_url_website + end_line
+
     
     go = line.count('\\href')
     if (go) :
@@ -170,9 +184,7 @@ for line in f:
             fix_line = line[start:end+1]
             end_line = line[end+1:]
             go = end_line.count('\\href')
-            if (fix_line.count('zip')) :
-                line +=  front_line + 'zipzipzip' + temp_line + end_line
-            elif ((fix_line.count('http')==0) & (fix_line.count('.py')==0) & (fix_line.count('.docx')==0)) :
+            if ((fix_line.count('http')==0) & (fix_line.count('.py')==0) & (fix_line.count('.docx')==0)) :
                 temp_line = front_line
                 temp_line += line[mid+2:end]
                 if (fix_line.count('appendix')) : verw = 'Appendix'
