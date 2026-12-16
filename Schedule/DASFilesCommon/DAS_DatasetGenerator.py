@@ -1,5 +1,5 @@
 # Author: Hella Snoek
-# Date: Jan 2027
+# Date: Jan 2023
 # Code for Data Analyse en Statistiek course
 
 from random import seed
@@ -96,32 +96,32 @@ def datsetHalfwaardedikteLoodVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N
 
 def datasetHalfwaardetijd(s=1) :
     checkSD()
-    A_0 = random_getal%100 + 2000
-    t_half = (random_getal%100)/1000. + 100.5
+    A_0 = random_getal%100 + 200
+    t_half = (random_getal%100) + 100
     np.random.seed(s)
-    start_tijd_meting = 180 #(s) 120+30 dus 120 secondes tussen meting, 30 seconde meting
+    delta_start_tijd_meting = 30 #(s)
     metingen = []
     t_metingen = []
     for i in range(0,16) :
-        t_metingen.append(start_tijd_meting*i)
-        mu = BerekenExponent(start_tijd_meting*i, t_half,A_0)
+        t_metingen.append(delta_start_tijd_meting*i)
+        mu = BerekenExponent(delta_start_tijd_meting*i, t_half,A_0)
         meting_i = np.random.poisson(mu)
         metingen.append(meting_i)
     return metingen,t_metingen
 
 
-def datsetHalfwaardetijdVariatie(s=1,ttrue=-1,tussentijd=180,meettijd=30,N=16) :
+def datasetHalfwaardetijdVariatie(s=1,ttrue=-1,delta_tijd=30,meettijd=5.,N=16) :
     checkSD()
-    A_0 = (random_getal%100 + 100) * meettijd/30.
+    A_0 = (random_getal%100 + 200) * meettijd/5.
     if ttrue==-1 :
-        t_half = ((random_getal%100)/1000. + 100.5)
+        t_half = ((random_getal%100) + 100)
     else : t_half = ttrue
     np.random.seed(s)
     metingen = []
     t_metingen = []
     for i in range(0,N+1) :
-        t_metingen.append(tussentijd*i)
-        mu = BerekenExponent(lood_dikte*i, d_half,I_0)
+        t_metingen.append(delta_tijd*i)
+        mu = BerekenExponent(delta_tijd*i, t_half,A_0)
         meting_i = np.random.poisson(mu)
         metingen.append(meting_i)
     return metingen,t_metingen, t_half

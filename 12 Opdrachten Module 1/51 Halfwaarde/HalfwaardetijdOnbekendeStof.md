@@ -26,8 +26,7 @@ Deze lijsten bevatten de meetwaarden (in counts per interval van 5 s) en de star
 
 We gaan eerst de meetwaarden met foutenvlaggen in een grafiek plotten.
 
-> - Voor het plotten maak je een lijst aan met voor elk punt de onzekerheden op het gemeten aantal counts. De onzekerheden moet je dus zelf berekenen. <br>
-> Je kunt met de volgende code de foutenvlaggen plotten.
+> - Voor het plotten maak je een lijst aan met voor elk punt de onzekerheden op het gemeten aantal counts. De onzekerheden moet je dus zelf berekenen. Noem de lijst met fouten `fouten` en gebruik de volgende code om data met de foutenvlaggen plotten.
 >
 >		plt.errorbar(tijd,counts, yerr=fouten, fmt='o', label='"data"')
 >     
