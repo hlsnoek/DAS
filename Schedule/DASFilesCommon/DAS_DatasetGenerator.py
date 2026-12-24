@@ -78,7 +78,7 @@ def datasetHalfwaardedikteLood(s=1) :
     return metingen,diktes
 
 
-def datsetHalfwaardedikteLoodVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N=16) :
+def datasetHalfwaardedikteLoodVariatie(s=1,dtrue=-1,lood_dikte=0.3,meettijd=120,N=16) :
     checkSD()
     I_0 = (random_getal%100 + 100) * meettijd/120.
     if dtrue==-1 :
